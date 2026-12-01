@@ -48,3 +48,4 @@ con **silberg3d.com** sale sola en todos.
 
 ## Temas ya hechos
 (los 4 vídeos que vienen del bot de dibujo técnico son solo modelos de estilo: no publicarlos aquí)
+- impresion_espacio · (historia pura) 2014: la NASA imprime en 3D en la ISS; la primera pieza fue una tapa de la impresora y luego una llave cuyo archivo se envió desde la Tierra
