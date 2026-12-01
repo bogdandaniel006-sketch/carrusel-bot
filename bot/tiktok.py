@@ -11,7 +11,7 @@ from . import config
 
 API = "https://open.tiktokapis.com/v2"
 TOKEN_FILE = config.DATA / "tiktok_token.enc"
-SCOPES = "user.info.basic,video.upload,video.publish,video.list"
+SCOPES = __import__("os").getenv("TIKTOK_SCOPES", "user.info.basic,video.upload,video.list")  # sin video.publish: todo va a borradores
 
 
 # ---------- token (guardado cifrado en el repo para poder renovarlo en cada ejecución) ----------
