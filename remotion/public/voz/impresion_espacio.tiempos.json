@@ -1,0 +1,611 @@
+{
+ "duracion": 44.071,
+ "frases": [
+  {
+   "texto": "¿Sabías que ya se han impreso piezas en 3D en el espacio?",
+   "desde": 0.0,
+   "hasta": 3.692,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.534
+    },
+    {
+     "p": "que",
+     "desde": 0.592,
+     "hasta": 0.685
+    },
+    {
+     "p": "ya",
+     "desde": 0.766,
+     "hasta": 0.871
+    },
+    {
+     "p": "se",
+     "desde": 0.917,
+     "hasta": 1.01
+    },
+    {
+     "p": "han",
+     "desde": 1.045,
+     "hasta": 1.138
+    },
+    {
+     "p": "impreso",
+     "desde": 1.207,
+     "hasta": 1.614
+    },
+    {
+     "p": "piezas",
+     "desde": 1.66,
+     "hasta": 2.043
+    },
+    {
+     "p": "en",
+     "desde": 2.113,
+     "hasta": 2.183
+    },
+    {
+     "p": "3D",
+     "desde": 2.299,
+     "hasta": 2.601
+    },
+    {
+     "p": "en",
+     "desde": 2.717,
+     "hasta": 2.786
+    },
+    {
+     "p": "el",
+     "desde": 2.856,
+     "hasta": 2.914
+    },
+    {
+     "p": "espacio?",
+     "desde": 2.972,
+     "hasta": 3.692
+    }
+   ]
+  },
+  {
+   "texto": "En 2014, la NASA subió una pequeña impresora 3D a la Estación Espacial Internacional.",
+   "desde": 4.272,
+   "hasta": 10.693,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 4.272,
+     "hasta": 4.435
+    },
+    {
+     "p": "2014,",
+     "desde": 4.505,
+     "hasta": 5.573
+    },
+    {
+     "p": "la",
+     "desde": 5.77,
+     "hasta": 5.863
+    },
+    {
+     "p": "NASA",
+     "desde": 5.933,
+     "hasta": 6.188
+    },
+    {
+     "p": "subió",
+     "desde": 6.223,
+     "hasta": 6.548
+    },
+    {
+     "p": "una",
+     "desde": 6.594,
+     "hasta": 6.734
+    },
+    {
+     "p": "pequeña",
+     "desde": 6.78,
+     "hasta": 7.152
+    },
+    {
+     "p": "impresora",
+     "desde": 7.187,
+     "hasta": 7.79
+    },
+    {
+     "p": "3D",
+     "desde": 7.953,
+     "hasta": 8.313
+    },
+    {
+     "p": "a",
+     "desde": 8.51,
+     "hasta": 8.533
+    },
+    {
+     "p": "la",
+     "desde": 8.603,
+     "hasta": 8.673
+    },
+    {
+     "p": "Estación",
+     "desde": 8.719,
+     "hasta": 9.207
+    },
+    {
+     "p": "Espacial",
+     "desde": 9.265,
+     "hasta": 9.683
+    },
+    {
+     "p": "Internacional.",
+     "desde": 9.741,
+     "hasta": 10.693
+    }
+   ]
+  },
+  {
+   "texto": "Funcionaba casi como las de casa: derretía plástico y construía la pieza capa a capa.",
+   "desde": 11.18,
+   "hasta": 17.357,
+   "palabras": [
+    {
+     "p": "Funcionaba",
+     "desde": 11.18,
+     "hasta": 11.796
+    },
+    {
+     "p": "casi",
+     "desde": 11.854,
+     "hasta": 12.167
+    },
+    {
+     "p": "como",
+     "desde": 12.237,
+     "hasta": 12.423
+    },
+    {
+     "p": "las",
+     "desde": 12.469,
+     "hasta": 12.597
+    },
+    {
+     "p": "de",
+     "desde": 12.655,
+     "hasta": 12.713
+    },
+    {
+     "p": "casa:",
+     "desde": 12.759,
+     "hasta": 13.305
+    },
+    {
+     "p": "derretía",
+     "desde": 13.886,
+     "hasta": 14.362
+    },
+    {
+     "p": "plástico",
+     "desde": 14.408,
+     "hasta": 14.907
+    },
+    {
+     "p": "y",
+     "desde": 14.942,
+     "hasta": 14.977
+    },
+    {
+     "p": "construía",
+     "desde": 15.047,
+     "hasta": 15.604
+    },
+    {
+     "p": "la",
+     "desde": 15.662,
+     "hasta": 15.732
+    },
+    {
+     "p": "pieza",
+     "desde": 15.79,
+     "hasta": 16.138
+    },
+    {
+     "p": "capa",
+     "desde": 16.277,
+     "hasta": 16.695
+    },
+    {
+     "p": "a",
+     "desde": 16.73,
+     "hasta": 16.753
+    },
+    {
+     "p": "capa.",
+     "desde": 16.823,
+     "hasta": 17.357
+    }
+   ]
+  },
+  {
+   "texto": "La primera pieza impresa fuera de la Tierra fue una tapa para la propia impresora.",
+   "desde": 18.262,
+   "hasta": 23.289,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 18.262,
+     "hasta": 18.367
+    },
+    {
+     "p": "primera",
+     "desde": 18.402,
+     "hasta": 18.727
+    },
+    {
+     "p": "pieza",
+     "desde": 18.762,
+     "hasta": 18.994
+    },
+    {
+     "p": "impresa",
+     "desde": 19.029,
+     "hasta": 19.447
+    },
+    {
+     "p": "fuera",
+     "desde": 19.505,
+     "hasta": 19.76
+    },
+    {
+     "p": "de",
+     "desde": 19.806,
+     "hasta": 19.865
+    },
+    {
+     "p": "la",
+     "desde": 19.899,
+     "hasta": 19.969
+    },
+    {
+     "p": "Tierra",
+     "desde": 20.015,
+     "hasta": 20.399
+    },
+    {
+     "p": "fue",
+     "desde": 20.758,
+     "hasta": 20.956
+    },
+    {
+     "p": "una",
+     "desde": 21.014,
+     "hasta": 21.176
+    },
+    {
+     "p": "tapa",
+     "desde": 21.235,
+     "hasta": 21.548
+    },
+    {
+     "p": "para",
+     "desde": 21.618,
+     "hasta": 21.827
+    },
+    {
+     "p": "la",
+     "desde": 21.873,
+     "hasta": 21.943
+    },
+    {
+     "p": "propia",
+     "desde": 22.012,
+     "hasta": 22.395
+    },
+    {
+     "p": "impresora.",
+     "desde": 22.419,
+     "hasta": 23.289
+    }
+   ]
+  },
+  {
+   "texto": "Semanas después, en la Tierra diseñaron una llave de carraca y le enviaron el archivo a la estación.",
+   "desde": 24.067,
+   "hasta": 30.406,
+   "palabras": [
+    {
+     "p": "Semanas",
+     "desde": 24.067,
+     "hasta": 24.497
+    },
+    {
+     "p": "después,",
+     "desde": 24.543,
+     "hasta": 25.193
+    },
+    {
+     "p": "en",
+     "desde": 25.391,
+     "hasta": 25.461
+    },
+    {
+     "p": "la",
+     "desde": 25.507,
+     "hasta": 25.588
+    },
+    {
+     "p": "Tierra",
+     "desde": 25.635,
+     "hasta": 25.925
+    },
+    {
+     "p": "diseñaron",
+     "desde": 25.971,
+     "hasta": 26.505
+    },
+    {
+     "p": "una",
+     "desde": 26.587,
+     "hasta": 26.726
+    },
+    {
+     "p": "llave",
+     "desde": 26.749,
+     "hasta": 27.005
+    },
+    {
+     "p": "de",
+     "desde": 27.051,
+     "hasta": 27.109
+    },
+    {
+     "p": "carraca",
+     "desde": 27.156,
+     "hasta": 27.643
+    },
+    {
+     "p": "y",
+     "desde": 28.061,
+     "hasta": 28.142
+    },
+    {
+     "p": "le",
+     "desde": 28.235,
+     "hasta": 28.293
+    },
+    {
+     "p": "enviaron",
+     "desde": 28.317,
+     "hasta": 28.758
+    },
+    {
+     "p": "el",
+     "desde": 28.827,
+     "hasta": 28.909
+    },
+    {
+     "p": "archivo",
+     "desde": 28.967,
+     "hasta": 29.431
+    },
+    {
+     "p": "a",
+     "desde": 29.478,
+     "hasta": 29.501
+    },
+    {
+     "p": "la",
+     "desde": 29.536,
+     "hasta": 29.605
+    },
+    {
+     "p": "estación.",
+     "desde": 29.64,
+     "hasta": 30.406
+    }
+   ]
+  },
+  {
+   "texto": "Los astronautas la imprimieron allí mismo, en unas horas.",
+   "desde": 31.184,
+   "hasta": 34.713,
+   "palabras": [
+    {
+     "p": "Los",
+     "desde": 31.184,
+     "hasta": 31.358
+    },
+    {
+     "p": "astronautas",
+     "desde": 31.428,
+     "hasta": 32.09
+    },
+    {
+     "p": "la",
+     "desde": 32.159,
+     "hasta": 32.206
+    },
+    {
+     "p": "imprimieron",
+     "desde": 32.252,
+     "hasta": 32.775
+    },
+    {
+     "p": "allí",
+     "desde": 32.844,
+     "hasta": 32.972
+    },
+    {
+     "p": "mismo,",
+     "desde": 33.03,
+     "hasta": 33.541
+    },
+    {
+     "p": "en",
+     "desde": 33.68,
+     "hasta": 33.796
+    },
+    {
+     "p": "unas",
+     "desde": 33.912,
+     "hasta": 34.121
+    },
+    {
+     "p": "horas.",
+     "desde": 34.179,
+     "hasta": 34.713
+    }
+   ]
+  },
+  {
+   "texto": "Así no hace falta esperar meses a que llegue un cohete con repuestos.",
+   "desde": 35.201,
+   "hasta": 38.928,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 35.201,
+     "hasta": 35.491
+    },
+    {
+     "p": "no",
+     "desde": 35.573,
+     "hasta": 35.654
+    },
+    {
+     "p": "hace",
+     "desde": 35.677,
+     "hasta": 35.816
+    },
+    {
+     "p": "falta",
+     "desde": 35.863,
+     "hasta": 36.107
+    },
+    {
+     "p": "esperar",
+     "desde": 36.142,
+     "hasta": 36.513
+    },
+    {
+     "p": "meses",
+     "desde": 36.594,
+     "hasta": 36.966
+    },
+    {
+     "p": "a",
+     "desde": 37.035,
+     "hasta": 37.059
+    },
+    {
+     "p": "que",
+     "desde": 37.117,
+     "hasta": 37.198
+    },
+    {
+     "p": "llegue",
+     "desde": 37.221,
+     "hasta": 37.488
+    },
+    {
+     "p": "un",
+     "desde": 37.558,
+     "hasta": 37.616
+    },
+    {
+     "p": "cohete",
+     "desde": 37.686,
+     "hasta": 38.022
+    },
+    {
+     "p": "con",
+     "desde": 38.069,
+     "hasta": 38.185
+    },
+    {
+     "p": "repuestos.",
+     "desde": 38.255,
+     "hasta": 38.928
+    }
+   ]
+  },
+  {
+   "texto": "Y lo mejor: es la misma tecnología que puedes tener tú en tu escritorio.",
+   "desde": 39.125,
+   "hasta": 44.071,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 39.125,
+     "hasta": 39.195
+    },
+    {
+     "p": "lo",
+     "desde": 39.276,
+     "hasta": 39.334
+    },
+    {
+     "p": "mejor:",
+     "desde": 39.369,
+     "hasta": 39.926
+    },
+    {
+     "p": "es",
+     "desde": 40.286,
+     "hasta": 40.437
+    },
+    {
+     "p": "la",
+     "desde": 40.553,
+     "hasta": 40.635
+    },
+    {
+     "p": "misma",
+     "desde": 40.693,
+     "hasta": 41.018
+    },
+    {
+     "p": "tecnología",
+     "desde": 41.064,
+     "hasta": 41.761
+    },
+    {
+     "p": "que",
+     "desde": 41.807,
+     "hasta": 41.888
+    },
+    {
+     "p": "puedes",
+     "desde": 41.923,
+     "hasta": 42.237
+    },
+    {
+     "p": "tener",
+     "desde": 42.283,
+     "hasta": 42.562
+    },
+    {
+     "p": "tú",
+     "desde": 42.678,
+     "hasta": 42.864
+    },
+    {
+     "p": "en",
+     "desde": 42.945,
+     "hasta": 43.015
+    },
+    {
+     "p": "tu",
+     "desde": 43.073,
+     "hasta": 43.154
+    },
+    {
+     "p": "escritorio.",
+     "desde": 43.212,
+     "hasta": 44.071
+    }
+   ]
+  }
+ ]
+}
