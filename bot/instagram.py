@@ -104,3 +104,15 @@ def insights(token: str, media_id: str) -> dict:
         except Exception:
             pass
     return out
+
+
+def publish_reel(video_url: str, caption: str) -> dict:
+    """Publica un vídeo como Reel (Instagram lo descarga de video_url)."""
+    token = access_token()
+    uid = user_id(token)
+    c = _req("POST", f"{uid}/media", token, media_type="REELS", video_url=video_url,
+             caption=caption[:2200], share_to_feed="true")
+    _wait_container(token, c["id"], timeout_s=600)
+    pub = _req("POST", f"{uid}/media_publish", token, creation_id=c["id"])
+    info = _req("GET", pub["id"], token, fields="permalink")
+    return {"ig_id": pub["id"], "ig_url": info.get("permalink")}

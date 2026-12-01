@@ -2,6 +2,7 @@
 
   prepare [--force]   Si toca publicar hoy: decide, genera imágenes y monta las 3 slides en docs/media/<id>/
   upload              Envía el carrusel a la bandeja de TikTok (borrador) y lo publica en Instagram
+  upload-video MP4 GUION  Sube un vídeo de Remotion: borrador/privado en TikTok y Reel en Instagram
   metrics             Actualiza las estadísticas de TikTok e Instagram de cada post y aprende
   report              Escribe el informe semanal en report.md
   preview             Genera un carrusel de prueba en docs/preview/ (no sube nada)
@@ -156,6 +157,51 @@ def cmd_upload():
         raise RuntimeError(" | ".join(errors))
 
 
+def cmd_upload_video(video: str, guion: str):
+    """Sube un vídeo de Remotion: a TikTok (en privado si se puede, si no a borradores) y como Reel a Instagram
+    (desde docs/media/video/, ya publicado en GitHub Pages). Lo apunta en el historial para aprender de él."""
+    g = json.loads(Path(guion).read_text(encoding="utf-8"))
+    caption = g.get("descripcion_tiktok") or g.get("titulo", "")
+    now = datetime.now(ZoneInfo(config.TZ))
+    entry = {"id": now.strftime("%Y%m%d-%H%M") + "-video", "local_date": now.date().isoformat(),
+             "created_at": brain.now_iso(), "format": "video", "tipo": g.get("tipo", "dato"),
+             "guion": Path(guion).stem, "title": g.get("titulo", ""), "caption": caption,
+             "texts": g.get("frases", [])[:3], "metrics": None}
+    errors, modo = [], ""
+    if tiktok.TOKEN_FILE.exists():
+        try:
+            token = tiktok.access_token()
+            modo = "privado"
+            try:
+                pub = tiktok.post_video_private(token, Path(video), caption)
+            except RuntimeError as e:
+                print(f"No se pudo publicar en privado ({e}); lo mando a borradores.")
+                modo = "borrador"
+                pub = tiktok.upload_video_draft(token, Path(video))
+            st = tiktok.wait_status(token, pub, timeout_s=600)
+            print("Estado TikTok:", st, "· modo:", modo)
+            entry.update(publish_id=pub, status=st.get("status"), modo=modo)
+            if st.get("status") == "FAILED":
+                errors.append(f"TikTok rechazó el vídeo: {st}")
+        except Exception as e:
+            errors.append(f"TikTok: {e}")
+    if instagram.enabled():
+        try:
+            url = f"{config.PAGES_BASE}/media/video/{Path(video).name}"
+            _wait_online([url])
+            entry.update(instagram.publish_reel(url, caption))
+            print("Reel publicado en Instagram:", entry.get("ig_url"))
+        except Exception as e:
+            errors.append(f"Instagram: {e}")
+    history = load_history()
+    history.append(entry)
+    save_history(history)
+    gh_output("modo", modo)
+    gh_output("ig_url", entry.get("ig_url", ""))
+    if errors:
+        raise RuntimeError(" | ".join(errors))
+
+
 def _norm(s):
     return "".join(ch.lower() for ch in (s or "") if ch.isalnum())[:40]
 
@@ -264,6 +310,8 @@ def main(argv):
         cmd_prepare(force="--force" in argv)
     elif cmd == "upload":
         cmd_upload()
+    elif cmd == "upload-video":
+        cmd_upload_video(argv[2], argv[3])
     elif cmd == "metrics":
         cmd_metrics()
     elif cmd == "report":

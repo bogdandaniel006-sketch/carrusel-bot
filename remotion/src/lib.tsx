@@ -1,0 +1,399 @@
+import React from "react";
+import { interpolate, spring, useCurrentFrame, useVideoConfig, Easing, staticFile } from "remotion";
+
+export const FPS = 30;
+export const s2f = (s: number) => Math.round(s * FPS);
+
+/** Interpolación por tramos con suavizado. keys: [[segundo, valor], ...] */
+export const tramos = (t: number, keys: [number, number][], ease = Easing.inOut(Easing.cubic)) => {
+  if (t <= keys[0][0]) return keys[0][1];
+  for (let i = 0; i < keys.length - 1; i++) {
+    const [t0, v0] = keys[i];
+    const [t1, v1] = keys[i + 1];
+    if (t <= t1) return interpolate(t, [t0, t1], [v0, v1], { easing: ease });
+  }
+  return keys[keys.length - 1][1];
+};
+
+/** Reloj: convierte el tiempo real (el de la voz) al tiempo "de diseño" de la animación. */
+export const Reloj = React.createContext<(t: number) => number>((t) => t);
+export const useT = () => React.useContext(Reloj)(useCurrentFrame() / FPS);
+
+/** Mapa a tramos entre tiempos de diseño (D) y tiempos reales (R). */
+export const mapa = (D: number[], R: number[]) => {
+  const f = (a: number[], b: number[]) => (t: number) => {
+    if (t <= a[0]) return b[0] + (t - a[0]);
+    for (let i = 0; i < a.length - 1; i++) if (t <= a[i + 1]) return b[i] + ((t - a[i]) / (a[i + 1] - a[i])) * (b[i + 1] - b[i]);
+    return b[b.length - 1] + (t - a[a.length - 1]);
+  };
+  return { aDiseno: f(R, D), aReal: f(D, R) };
+};
+
+/** Valor 0→1 con rebote que empieza en el segundo `desde`. */
+export const usePop = (desde: number, damping = 11) => {
+  const t = useT();
+  const { fps } = useVideoConfig();
+  return spring({ frame: Math.round((t - desde) * FPS), fps, config: { damping, stiffness: 160, mass: 0.7 } });
+};
+
+export const fuentes = `
+@font-face { font-family: Rotulo; src: url(${staticFile("fuentes/Rotulo.ttf")}); }
+@font-face { font-family: Sans800; src: url(${staticFile("fuentes/Sans800.ttf")}); }
+@font-face { font-family: Subtitulo; src: url(${staticFile("fuentes/Subtitulo.ttf")}); }
+`;
+
+const TINTA = "#2b2233";
+
+/** Personaje ilustrado. Origen en los pies. */
+export const Personaje: React.FC<{
+  x: number; y: number; tipo: "tales" | "egipcio" | "ingeniero" | "obrero" | "nina"; mira?: 1 | -1; andando?: boolean;
+  brazo?: "abajo" | "señalar" | "arriba" | "baston"; boca?: "cerrada" | "hablando" | "sonrisa" | "o";
+  escala?: number; aparece?: number;
+}> = ({ x, y, tipo, mira = 1, andando = false, brazo = "abajo", boca = "cerrada", escala = 1, aparece }) => {
+  const frame = useCurrentFrame();
+  const t = frame / FPS;
+  const fase = t * 9;
+  const swing = andando ? Math.sin(fase) * 22 : 0;
+  const bob = andando ? Math.abs(Math.sin(fase)) * -7 : Math.sin(t * 2.2) * 1.5;
+  const parpadeo = (t % 3.3) < 0.12 ? 0.15 : 1;
+  const hablando = boca === "hablando" ? 0.4 + Math.abs(Math.sin(t * 14)) * 0.8 : 0;
+  const pop = aparece !== undefined ? spring({ frame: frame - s2f(aparece), fps: FPS, config: { damping: 12 } }) : 1;
+
+  const PIEL: Record<string, [string, string]> = {
+    tales: ["#eeb98f", "#d89b70"], egipcio: ["#b97a4b", "#9a6038"], ingeniero: ["#f1c6a0", "#d9a37c"],
+    obrero: ["#d79d6e", "#b97f52"], nina: ["#8d5a3b", "#6f4329"],
+  };
+  const [piel, sombraPiel] = PIEL[tipo];
+  const ropa = tipo === "tales" ? "#f4f1ea" : "#fbf7ee";
+  const MANGA: Record<string, string> = { tales: ropa, egipcio: piel, ingeniero: "#34384f", obrero: "#3d6fb6", nina: piel };
+  const PIERNA: Record<string, string> = { tales: piel, egipcio: piel, ingeniero: "#2b2e40", obrero: "#6b5a46", nina: piel };
+
+  const anguloDelantero =
+    brazo === "señalar" ? -100 : brazo === "arriba" ? -155 : brazo === "baston" ? -25 : -swing * 0.8 + 6;
+  const anguloTrasero = andando ? swing * 0.8 + 6 : 10;
+
+  const Brazo = ({ ang, delante }: { ang: number; delante: boolean }) => (
+    <g transform={`translate(${delante ? 22 : -18},-168) rotate(${ang})`}>
+      <path d="M-11,0 Q-14,40 -9,72 L9,72 Q14,40 11,0 Z" fill={MANGA[tipo]} stroke={TINTA} strokeWidth={4} />
+      <circle cx={0} cy={80} r={12} fill={piel} stroke={TINTA} strokeWidth={4} />
+    </g>
+  );
+
+  return (
+    <g transform={`translate(${x},${y + bob}) scale(${mira * escala * pop},${escala * pop})`}>
+      <ellipse cx={0} cy={4 - bob} rx={48} ry={9} fill="rgba(60,30,10,0.25)" />
+      {/* piernas */}
+      <g transform={`translate(-10,-62) rotate(${swing})`}>
+        <rect x={-8} y={0} width={16} height={58} rx={7} fill={PIERNA[tipo]} stroke={TINTA} strokeWidth={4} />
+        <path d="M-10,52 h28 a6,6 0 0 1 0,12 h-28 z" fill="#7a4a2a" stroke={TINTA} strokeWidth={4} />
+      </g>
+      <g transform={`translate(10,-62) rotate(${-swing})`}>
+        <rect x={-8} y={0} width={16} height={58} rx={7} fill={PIERNA[tipo]} stroke={TINTA} strokeWidth={4} />
+        <path d="M-10,52 h28 a6,6 0 0 1 0,12 h-28 z" fill="#7a4a2a" stroke={TINTA} strokeWidth={4} />
+      </g>
+      <Brazo ang={anguloTrasero} delante={false} />
+      {/* cuerpo */}
+      {tipo === "tales" && (
+        <g>
+          <path d="M-36,-178 Q-46,-110 -52,-48 Q0,-38 52,-48 Q46,-110 36,-178 Q0,-192 -36,-178 Z" fill={ropa} stroke={TINTA} strokeWidth={4} />
+          <path d="M-30,-176 Q8,-120 44,-60" fill="none" stroke="#3b6fd8" strokeWidth={16} strokeLinecap="round" />
+          <path d="M-20,-120 Q-24,-80 -30,-52 M10,-110 Q8,-80 12,-50" fill="none" stroke="#d8d2c4" strokeWidth={3} />
+        </g>
+      )}
+      {tipo === "egipcio" && (
+        <g>
+          <path d="M-30,-178 Q-34,-130 -30,-100 L30,-100 Q34,-130 30,-178 Q0,-188 -30,-178 Z" fill={piel} stroke={TINTA} strokeWidth={4} />
+          <path d="M-30,-104 L-42,-50 Q0,-42 42,-50 L30,-104 Z" fill={ropa} stroke={TINTA} strokeWidth={4} />
+          <path d="M-8,-102 L0,-52 L8,-102" fill="#e9d9b0" stroke={TINTA} strokeWidth={3} />
+          <path d="M-30,-176 Q0,-150 30,-176" fill="none" stroke="#e7b424" strokeWidth={13} />
+          <path d="M-30,-176 Q0,-150 30,-176" fill="none" stroke="#2e7dd1" strokeWidth={4} strokeDasharray="6 8" />
+        </g>
+      )}
+      {tipo === "ingeniero" && (
+        <g>
+          <path d="M-34,-178 Q-38,-120 -36,-56 L36,-56 Q38,-120 34,-178 Q0,-190 -34,-178 Z" fill="#34384f" stroke={TINTA} strokeWidth={4} />
+          <path d="M-12,-180 L0,-130 L12,-180 Z" fill="white" stroke={TINTA} strokeWidth={3} />
+          <path d="M-4,-170 L4,-170 L6,-136 L0,-128 L-6,-136 Z" fill="#c92a2a" stroke={TINTA} strokeWidth={2} />
+          <circle cx={0} cy={-110} r={3} fill="#e9ecef" /><circle cx={0} cy={-88} r={3} fill="#e9ecef" />
+          <path d="M-36,-60 L36,-60 L34,-52 L-34,-52 Z" fill="#2b2e40" />
+        </g>
+      )}
+      {tipo === "obrero" && (
+        <g>
+          <path d="M-34,-178 Q-38,-120 -34,-56 L34,-56 Q38,-120 34,-178 Q0,-190 -34,-178 Z" fill="#3d6fb6" stroke={TINTA} strokeWidth={4} />
+          <path d="M-24,-176 L-20,-120 M24,-176 L20,-120" stroke="#6b5a46" strokeWidth={9} />
+          <path d="M-26,-124 L26,-124 L32,-56 L-32,-56 Z" fill="#6b5a46" stroke={TINTA} strokeWidth={4} />
+          <rect x={-12} y={-112} width={24} height={16} rx={3} fill="#8a7458" stroke={TINTA} strokeWidth={2} />
+        </g>
+      )}
+      {tipo === "nina" && (
+        <g>
+          <path d="M-26,-178 Q-30,-140 -50,-56 Q0,-46 50,-56 Q30,-140 26,-178 Q0,-188 -26,-178 Z" fill="#e8384f" stroke={TINTA} strokeWidth={4} />
+          <path d="M-20,-180 Q0,-160 20,-180" fill="white" stroke={TINTA} strokeWidth={3} />
+          <path d="M-40,-80 Q0,-72 40,-80" fill="none" stroke="#ffd43b" strokeWidth={6} />
+        </g>
+      )}
+      {/* cabeza */}
+      <g transform="translate(0,-214)">
+        <rect x={-10} y={14} width={20} height={20} fill={piel} stroke={TINTA} strokeWidth={4} />
+        {tipo === "egipcio" && <path d="M-40,-8 Q-44,-48 0,-50 Q44,-48 40,-8 L42,30 L24,30 L22,-4 L-22,-4 L-24,30 L-42,30 Z" fill="#1d1a22" />}
+        <circle cx={0} cy={-6} r={36} fill={piel} stroke={TINTA} strokeWidth={4} />
+        <circle cx={-34} cy={-2} r={8} fill={sombraPiel} stroke={TINTA} strokeWidth={3} />
+        {tipo === "tales" && (
+          <>
+            <path d="M-34,-20 Q-40,-40 -22,-44 M34,-20 Q40,-38 26,-44" fill="none" stroke="#c9c9c9" strokeWidth={10} strokeLinecap="round" />
+            <path d="M-30,6 Q-30,52 0,58 Q30,52 30,6 Q16,20 0,18 Q-16,20 -30,6 Z" fill="#d9d9d9" stroke={TINTA} strokeWidth={4} />
+            <path d="M-18,-26 q8,-5 16,0 M6,-26 q8,-5 16,0" fill="none" stroke="#9c9c9c" strokeWidth={5} strokeLinecap="round" />
+          </>
+        )}
+        {tipo === "egipcio" && (
+          <path d="M-38,-14 Q-36,-46 0,-46 Q36,-46 38,-14 Q20,-30 0,-28 Q-20,-30 -38,-14 Z" fill="#1d1a22" />
+        )}
+        {tipo === "ingeniero" && (
+          <>
+            <path d="M-2,4 Q10,-2 26,4 Q30,12 22,10 Q12,6 10,8 Q4,12 -2,4 Z" fill="#5a3a22" stroke={TINTA} strokeWidth={2} />
+            <path d="M-48,-30 L48,-30 Q46,-24 0,-22 Q-46,-24 -48,-30 Z" fill="#1d1a22" />
+            <path d="M-30,-30 Q-32,-74 0,-74 Q32,-74 30,-30 Z" fill="#1d1a22" stroke={TINTA} strokeWidth={3} />
+            <rect x={-30} y={-40} width={60} height={8} fill="#7a4a2a" />
+          </>
+        )}
+        {tipo === "obrero" && (
+          <>
+            <path d="M-38,-18 Q-38,-50 0,-50 Q36,-50 40,-24 L62,-20 Q60,-14 38,-16 Z" fill="#6b4a2a" stroke={TINTA} strokeWidth={4} />
+            <path d="M-36,-6 Q-38,10 -30,18" fill="none" stroke="#3b2a1a" strokeWidth={6} />
+          </>
+        )}
+        {tipo === "nina" && (
+          <>
+            <path d="M-38,-6 Q-40,-46 0,-46 Q38,-46 38,-10 Q20,-30 -6,-26 Q-26,-24 -38,-6 Z" fill="#2a1a12" />
+            <circle cx={-44} cy={-2} r={16} fill="#2a1a12" stroke={TINTA} strokeWidth={3} />
+            <circle cx={42} cy={-26} r={15} fill="#2a1a12" stroke={TINTA} strokeWidth={3} />
+            <circle cx={-34} cy={-12} r={6} fill="#e8384f" /><circle cx={32} cy={-34} r={6} fill="#e8384f" />
+          </>
+        )}
+        {/* ojos */}
+        <ellipse cx={-6} cy={-10} rx={5} ry={7 * parpadeo} fill={TINTA} />
+        <ellipse cx={16} cy={-10} rx={5} ry={7 * parpadeo} fill={TINTA} />
+        {tipo === "egipcio" && <path d="M-14,-12 h-8 M24,-12 h8" stroke={TINTA} strokeWidth={3} />}
+        <path d="M30,-2 q8,6 0,10" fill="none" stroke={TINTA} strokeWidth={3} />
+        {/* boca */}
+        {boca === "sonrisa" && <path d="M0,12 Q10,22 22,12" fill="none" stroke={TINTA} strokeWidth={4} strokeLinecap="round" />}
+        {boca === "cerrada" && <path d="M2,14 h16" stroke={TINTA} strokeWidth={4} strokeLinecap="round" />}
+        {boca === "hablando" && <ellipse cx={11} cy={14} rx={8} ry={3 + hablando * 5} fill="#7a2a2a" stroke={TINTA} strokeWidth={3} />}
+        {boca === "o" && <ellipse cx={11} cy={15} rx={6} ry={8} fill="#7a2a2a" stroke={TINTA} strokeWidth={3} />}
+      </g>
+      <Brazo ang={anguloDelantero} delante />
+    </g>
+  );
+};
+
+/** Etiqueta tipo motion graphics con línea guía hacia un punto. */
+export const Etiqueta: React.FC<{
+  x: number; y: number; texto: string; desde: number; hasta?: number; color?: string;
+  hacia?: [number, number]; tam?: number; sub?: string;
+}> = ({ x, y, texto, desde, hasta, color = "#ffd43b", hacia, tam = 44, sub }) => {
+  const t = useT();
+  const p = usePop(desde);
+  const salida = hasta !== undefined ? interpolate(t, [hasta, hasta + 0.3], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) : 1;
+  if (t < desde || salida <= 0) return null;
+  const linea = interpolate(t, [desde, desde + 0.4], [0, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const ancho = texto.length * tam * 0.56 + 56;
+  const alto = tam + (sub ? tam * 0.75 : 0) + 34;
+  return (
+    <g opacity={salida}>
+      {hacia && (
+        <>
+          <line x1={x} y1={y} x2={x + (hacia[0] - x) * linea} y2={y + (hacia[1] - y) * linea} stroke="white" strokeWidth={5} strokeDasharray="10 9" />
+          <circle cx={hacia[0]} cy={hacia[1]} r={11 * linea} fill={color} stroke={TINTA} strokeWidth={4} />
+        </>
+      )}
+      <g transform={`translate(${x},${y}) scale(${p}) rotate(${(1 - p) * -8})`}>
+        <rect x={-ancho / 2 + 8} y={-alto / 2 + 10} width={ancho} height={alto} rx={22} fill={TINTA} opacity={0.35} />
+        <rect x={-ancho / 2} y={-alto / 2} width={ancho} height={alto} rx={22} fill={color} stroke={TINTA} strokeWidth={5} />
+        <text x={0} y={sub ? -alto / 2 + tam + 12 : tam * 0.36} textAnchor="middle" fontFamily="Rotulo" fontSize={tam} fill={TINTA}>{texto}</text>
+        {sub && <text x={0} y={alto / 2 - 22} textAnchor="middle" fontFamily="Sans800" fontSize={tam * 0.6} fill={TINTA}>{sub}</text>}
+      </g>
+    </g>
+  );
+};
+
+export type Frase = { desde: number; hasta: number; texto: string; destacar?: string[] };
+
+/** Subtítulos arriba: una sola línea corta; la palabra que se dice va resaltada con un recuadro. */
+const MAX_CHARS = 20;
+const trozos = (palabras: string[]) => {
+  const out: number[][] = [];
+  let cur: number[] = [], len = 0;
+  palabras.forEach((p, i) => {
+    if (cur.length && len + 1 + p.length > MAX_CHARS) { out.push(cur); cur = []; len = 0; }
+    cur.push(i); len += (len ? 1 : 0) + p.length;
+  });
+  if (cur.length) out.push(cur);
+  // evita una palabra suelta al final: la junta con la línea anterior
+  if (out.length > 1 && out[out.length - 1].length === 1) out[out.length - 2].push(...out.pop()!);
+  return out;
+};
+
+export type Palabra = { p: string; desde: number; hasta: number };
+export type FraseVoz = { texto: string; desde: number; hasta: number; palabras: Palabra[] };
+
+export const Subtitulos: React.FC<{ frases: FraseVoz[]; destacar?: string[] }> = ({ frases, destacar = [] }) => {
+  const t = useCurrentFrame() / FPS; // tiempo real de la voz
+  const k = frases.findIndex((f, i) => t >= f.desde - 0.05 && t < (i + 1 < frases.length ? frases[i + 1].desde - 0.05 : f.hasta + 0.6));
+  if (k < 0) return null;
+  const f = frases[k];
+  const palabras = f.palabras.map((w) => w.p);
+  let actual = -1;
+  f.palabras.forEach((w, i) => { if (t >= w.desde - 0.03) actual = i; });
+  if (actual < 0) actual = 0;
+  const grupo = trozos(palabras).find((g) => g.includes(actual))!;
+  const tg = f.palabras[grupo[0]].desde;
+  const entrada = interpolate(t, [tg - 0.05, tg + 0.08], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <div style={{ position: "absolute", top: 300, left: 40, right: 40, display: "flex", justifyContent: "center", whiteSpace: "nowrap",
+      transform: `scale(${0.92 + 0.08 * entrada})`, opacity: entrada }}>
+      {grupo.map((i) => {
+        const p = palabras[i];
+        const es = i === actual && t <= f.palabras[i].hasta + 0.25;
+        const clave = destacar.some((d) => p.toLowerCase().includes(d.toLowerCase()));
+        return (
+          <span key={i} style={{
+            display: "inline-block", margin: "0 5px", padding: "4px 14px", borderRadius: 16,
+            fontFamily: "Subtitulo", fontSize: 60, lineHeight: 1.1,
+            background: es ? "#ffd43b" : "transparent",
+            color: es ? "#1d1a22" : clave ? "#ffd43b" : "white",
+            transform: `scale(${es ? 1.08 : 1}) rotate(${es ? -2 : 0}deg)`,
+            WebkitTextStroke: es ? "0px" : "10px #1d1a22", paintOrder: "stroke fill",
+            boxShadow: es ? "6px 6px 0 #1d1a22" : "none",
+          }}>{p}</span>
+        );
+      })}
+    </div>
+  );
+};
+
+/**
+ * Portátil con la web Lámina (danidemiguel.com) abierta: barra superior, pestañas de ejercicios, herramientas a la
+ * izquierda y una lámina blanca donde se dibuja `children` (coordenadas de la lámina: 0..300 x 0..380).
+ * Para los finales que conectan con la web. Aparece con rebote en `desde`.
+ */
+export const PortatilLamina: React.FC<{
+  x: number; y: number; escala?: number; desde: number; pestana?: string; children?: React.ReactNode;
+}> = ({ x, y, escala = 1, desde, pestana = "Ejercicios PAU", children }) => {
+  const t = useT();
+  const p = usePop(desde);
+  if (t < desde) return null;
+  const herramientas = ["M0,10 L10,0", "M0,10 h12 M6,4 v12", "M2,12 L8,0 L14,12", "M0,8 a7,7 0 0 1 14,0", "M0,12 L12,12 L0,0 Z", "M0,6 h14", "M3,0 h8 M7,0 v12"];
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * p})`}>
+      {/* pantalla */}
+      <rect x={-390} y={-500} width={780} height={500} rx={24} fill="#2b2233" />
+      <rect x={-372} y={-482} width={744} height={464} rx={10} fill="#1e1f24" />
+      <rect x={-372} y={-482} width={744} height={34} fill="#16171b" />
+      <path d="M-356,-458 l10,-12 l10,12 z" fill="#4dabf7" />
+      <text x={-330} y={-458} fontFamily="Sans800" fontSize={17} fill="white">Lámina</text>
+      <rect x={-250} y={-476} width={120} height={22} rx={6} fill="#25324a" />
+      <text x={-190} y={-460} textAnchor="middle" fontFamily="Sans800" fontSize={13} fill="#74c0fc">Ejercicios</text>
+      <text x={-100} y={-460} fontFamily="Sans800" fontSize={13} fill="#74c0fc">✦ Hecho por Dani de Miguel</text>
+      <rect x={-372} y={-448} width={744} height={24} fill="#1a1b20" />
+      {["homología", "afinidad", "inversión", "tangencias", pestana].map((s, i) => (
+        <text key={i} x={-350 + i * 140} y={-431} fontFamily="Sans800" fontSize={13} fill={i === 4 ? "white" : "#adb5bd"}>{s}</text>
+      ))}
+      {/* herramientas */}
+      <rect x={-358} y={-410} width={56} height={300} rx={12} fill="#26272d" />
+      {herramientas.map((d, i) => (
+        <g key={i} transform={`translate(-338,${-396 + i * 40})`}>
+          {i === 3 && <rect x={-8} y={-8} width={30} height={30} rx={7} fill="#2f6fd6" />}
+          <path d={d} fill="none" stroke="white" strokeWidth={2.5} />
+        </g>
+      ))}
+      {/* lámina */}
+      <g transform="translate(-150,-412)">
+        <rect x={0} y={0} width={300} height={380} fill="white" />
+        <rect x={12} y={12} width={276} height={356} fill="none" stroke="#adb5bd" strokeWidth={1.5} />
+        {children}
+      </g>
+      <rect x={110} y={-60} width={240} height={26} rx={13} fill="#26272d" />
+      <text x={230} y={-42} textAnchor="middle" fontFamily="Sans800" fontSize={13} fill="#adb5bd">LÁPIZ 0,25 · 2H  H  HB</text>
+      {/* teclado */}
+      <path d="M-430,0 L430,0 L470,40 L-470,40 Z" fill="#c9ccd3" stroke="#2b2233" strokeWidth={5} />
+      <rect x={-60} y={6} width={120} height={10} rx={5} fill="#a5a9b2" />
+      {/* URL */}
+      <g transform="translate(0,-530)">
+        <rect x={-170} y={-28} width={340} height={50} rx={25} fill="#ffd43b" stroke="#2b2233" strokeWidth={5} />
+        <text x={0} y={8} textAnchor="middle" fontFamily="Rotulo" fontSize={32} fill="#2b2233">danidemiguel.com</text>
+      </g>
+    </g>
+  );
+};
+
+/**
+ * Bobina de filamento SILBERG (vista de frente). `color` = color del filamento. Aparece con rebote en `desde`.
+ * Si `girar`, la bobina rota despacio (como si se desenrollara).
+ */
+export const Bobina: React.FC<{
+  x: number; y: number; escala?: number; desde: number; color?: string; etiqueta?: string; girar?: boolean;
+}> = ({ x, y, escala = 1, desde, color = "#2b2233", etiqueta = "SILBERG", girar = false }) => {
+  const t = useT();
+  const p = usePop(desde);
+  if (t < desde) return null;
+  const rot = girar ? (t - desde) * 40 : 0;
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * p})`}>
+      <g transform={`rotate(${rot})`}>
+        <circle r={150} fill="#e9ecef" stroke="#2b2233" strokeWidth={6} />
+        <circle r={128} fill={color} stroke="#2b2233" strokeWidth={4} />
+        {[110, 92, 74].map((r) => <circle key={r} r={r} fill="none" stroke="rgba(255,255,255,0.18)" strokeWidth={3} />)}
+        <circle r={58} fill="#e9ecef" stroke="#2b2233" strokeWidth={5} />
+        {[0, 120, 240].map((a) => <circle key={a} cx={36 * Math.cos((a * Math.PI) / 180)} cy={36 * Math.sin((a * Math.PI) / 180)} r={9} fill="#2b2233" />)}
+        <circle r={20} fill="#2b2233" />
+      </g>
+      <rect x={-92} y={-26} width={184} height={52} rx={10} fill="white" stroke="#2b2233" strokeWidth={4} transform="translate(0,-88)" />
+      <text x={0} y={-79} textAnchor="middle" fontFamily="Rotulo" fontSize={30} fill="#1f6feb">{etiqueta}</text>
+    </g>
+  );
+};
+
+/**
+ * Impresora 3D FDM de marco abierto que imprime una pieza capa a capa entre `desde` y `hasta`
+ * (la boquilla va de lado a lado y la pieza crece). `pieza` = color del filamento.
+ */
+export const Impresora3D: React.FC<{
+  x: number; y: number; escala?: number; desde: number; hasta: number; pieza?: string; forma?: "cubo" | "jarron" | "figura";
+}> = ({ x, y, escala = 1, desde, hasta, pieza = "#ff922b", forma = "jarron" }) => {
+  const t = useT();
+  const p = usePop(desde - 0.4);
+  if (t < desde - 0.4) return null;
+  const k = Math.max(0, Math.min(1, (t - desde) / Math.max(0.1, hasta - desde)));
+  const alto = 220 * k;
+  const vaiven = Math.sin(t * 14) * 70;
+  const anchoA = (yy: number) => (forma === "cubo" ? 90 : forma === "jarron" ? 60 + 35 * Math.sin((yy / 220) * Math.PI) : 70 - 40 * (yy / 220));
+  const capas = [];
+  for (let yy = 0; yy < alto; yy += 12) {
+    const w = anchoA(yy);
+    capas.push(<rect key={yy} x={-w} y={-yy - 12} width={w * 2} height={11} rx={5} fill={pieza} stroke="#2b2233" strokeWidth={2} />);
+  }
+  const yBoq = -alto - 30;
+  return (
+    <g transform={`translate(${x},${y}) scale(${escala * p})`}>
+      {/* marco */}
+      <rect x={-230} y={-430} width={26} height={430} fill="#495057" stroke="#2b2233" strokeWidth={4} />
+      <rect x={204} y={-430} width={26} height={430} fill="#495057" stroke="#2b2233" strokeWidth={4} />
+      <rect x={-240} y={-450} width={480} height={30} rx={6} fill="#343a40" stroke="#2b2233" strokeWidth={4} />
+      {/* base y cama */}
+      <rect x={-260} y={0} width={520} height={60} rx={10} fill="#343a40" stroke="#2b2233" strokeWidth={4} />
+      <rect x={-190} y={-12} width={380} height={14} rx={4} fill="#1f6feb" stroke="#2b2233" strokeWidth={3} />
+      {/* pieza */}
+      <g transform="translate(0,-12)">{capas}</g>
+      {/* eje X y cabezal */}
+      <rect x={-210} y={yBoq - 56} width={420} height={16} fill="#868e96" stroke="#2b2233" strokeWidth={3} />
+      <g transform={`translate(${k > 0 && k < 1 ? vaiven : 0},${yBoq})`}>
+        <rect x={-38} y={-70} width={76} height={56} rx={8} fill="#f8f9fa" stroke="#2b2233" strokeWidth={4} />
+        <path d="M-14,-14 L14,-14 L6,6 L-6,6 Z" fill="#ffd43b" stroke="#2b2233" strokeWidth={3} />
+      </g>
+      {/* pantalla */}
+      <rect x={-60} y={14} width={120} height={32} rx={6} fill="#2b2233" />
+      <text x={0} y={38} textAnchor="middle" fontFamily="Sans800" fontSize={22} fill="#69db7c">{Math.round(k * 100)}%</text>
+    </g>
+  );
+};
