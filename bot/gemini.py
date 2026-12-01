@@ -47,7 +47,7 @@ def _try_models(models, fn, kind="text"):
     models = list(models) + [m for m in _discover(kind) if m not in models]
     for m in models:
         m = m.strip()
-        for attempt in range(2):
+        for attempt in range(5):
             try:
                 return fn(m)
             except Exception as e:  # modelo inexistente, saturado, etc.
@@ -55,7 +55,7 @@ def _try_models(models, fn, kind="text"):
                 msg = str(e).lower()
                 if "not found" in msg or "404" in msg or "not supported" in msg or "no longer available" in msg:
                     break
-                time.sleep(5 * (attempt + 1))
+                time.sleep(15 * (attempt + 1))  # saturación (503) o límite: esperar y reintentar
     raise RuntimeError(f"Ningún modelo funcionó: {last}")
 
 
