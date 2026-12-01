@@ -8,7 +8,19 @@ REFS = ROOT / "assets" / "refs"
 
 TZ = "Europe/Madrid"
 # Días de publicación (0=lunes ... 6=domingo) y hora a partir de la cual se prepara el borrador
-POST_WEEKDAYS = [int(x) for x in os.getenv("POST_WEEKDAYS", "0,1,2,3,4,5,6").split(",")]  # todos los días
+POST_WEEKDAYS = [int(x) for x in os.getenv("POST_WEEKDAYS", "0,1,2,3,4,5,6").split(",")]
+
+# Calendario en ciclo de 5 días: vídeo, descanso, vídeo, carrusel, descanso (y vuelta a empezar).
+# Se alterna con lamina-bot para no gastar a la vez los créditos de ElevenLabs.
+CICLO_INICIO = os.getenv("CICLO_INICIO", "2026-12-02")  # este día es el primero del ciclo (vídeo)
+CICLO = os.getenv("CICLO", "video,descanso,video,carrusel,descanso").split(",")
+
+
+def que_toca(d) -> str:
+    """'video', 'carrusel' o 'descanso' para la fecha d (date)."""
+    from datetime import date
+    n = (d - date.fromisoformat(CICLO_INICIO)).days
+    return CICLO[n % len(CICLO)] if n >= 0 else "descanso"
 POST_HOUR = int(os.getenv("POST_HOUR", "17"))
 POST_MINUTE = int(os.getenv("POST_MINUTE", "30"))
 SLIDES = 3

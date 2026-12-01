@@ -29,7 +29,8 @@ CAPTION_HINT = ("descripción: 1-2 frases + 'silberg3d.com' + 5 hashtags (#impre
 VISUAL_HINT = """Las descripciones visuales: foto vertical realista hecha con el móvil, ambiente maker en el escenario indicado,
 con impresoras 3D FDM genéricas (sin logos de marcas), bobinas de filamento, piezas impresas, herramientas.
 Sin personas de frente (como mucho manos), sin texto ni logos inventados en la imagen. En las slides de producto
-(con bobina SILBERG), describe la bobina bien visible y nítida, pero sin escribir texto en la etiqueta."""
+(con bobina SILBERG), describe la bobina (carrete gris translúcido, filamento negro o blanco, en su caja de cartón kraft
+o en la mano/impresora) bien visible y nítida, sin escribir texto ni logos."""
 
 FORMATS = {
     "ahorro_precio": {
@@ -150,6 +151,8 @@ IMAGE_BASE = (
     "Deja una zona despejada en el {zona} de la imagen para poner texto encima. "
 )
 SCREEN_RULE = (
-    "Debe aparecer bien visible una bobina de filamento de SILBERG igual que la de las fotos de referencia adjuntas "
-    "(misma bobina y etiqueta, sin inventar texto). Si no hay foto de referencia, una bobina de filamento sin texto en la etiqueta. "
+    "Debe aparecer bien visible una bobina de filamento EXACTAMENTE como la de las fotos de referencia adjuntas: carrete de "
+    "plástico gris oscuro translúcido con 8 radios, filamento bien enrollado, envuelta en plástico al vacío con un sobre de "
+    "gel de sílice en el centro, etiqueta blanca pequeña en un hueco del carrete, y si sale caja, caja de cartón kraft. "
+    "No añadas logos ni marcas, ni cambies el diseño del carrete. "
 )

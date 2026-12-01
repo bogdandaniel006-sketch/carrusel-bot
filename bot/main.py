@@ -46,7 +46,7 @@ def gh_output(key, value):
 
 
 def screen_refs() -> list[Image.Image]:
-    return [Image.open(p).convert("RGB") for p in sorted(config.REFS.glob("app_*.*"))][:2]
+    return [Image.open(p).convert("RGB") for p in sorted(config.REFS.glob("app_*.*"))][:3]
 
 
 def style_refs() -> list[Image.Image]:
@@ -54,7 +54,7 @@ def style_refs() -> list[Image.Image]:
 
 
 def due_today(history, now_local) -> bool:
-    if now_local.weekday() not in config.POST_WEEKDAYS:
+    if config.que_toca(now_local.date()) != "carrusel":
         return False
     if (now_local.hour, now_local.minute) < (config.POST_HOUR, config.POST_MINUTE - 10):
         return False
@@ -312,6 +312,10 @@ def main(argv):
         cmd_upload()
     elif cmd == "upload-video":
         cmd_upload_video(argv[2], argv[3])
+    elif cmd == "que-toca":
+        hoy = datetime.now(ZoneInfo(config.TZ)).date()
+        print(config.que_toca(hoy))
+        gh_output("toca", config.que_toca(hoy))
     elif cmd == "metrics":
         cmd_metrics()
     elif cmd == "report":
