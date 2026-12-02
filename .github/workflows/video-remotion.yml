@@ -72,9 +72,12 @@ jobs:
       - if: always() && inputs.modo == 'publicar'
         run: git add data && (git diff --cached --quiet || git commit -m "Vídeo enviado a TikTok e Instagram"); git pull --rebase && git push
       - if: success() && inputs.modo == 'publicar'
-        name: Avisar por email (issue de GitHub)
+        name: Avisar por email (correo + issue de GitHub)
         env:
           GH_TOKEN: ${{ github.token }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           {
             if [ "${{ steps.subir.outputs.modo }}" = "privado" ]; then
@@ -90,4 +93,6 @@ jobs:
             python3 -c "import json;g=json.load(open('voz/guiones/$VIDEO.json'));print(g.get('descripcion_tiktok') or g.get('titulo',''))"
             echo '```'
           } > aviso.md
-          printf '\n\ncc @CarlosWCX\n' >> aviso.md && gh issue create --title "🎬 Vídeo nuevo - $(TZ=Europe/Madrid date +%d/%m)" --body-file aviso.md --assignee CarlosWCX
+          T="🎬 Vídeo nuevo - $(TZ=Europe/Madrid date +%d/%m)"
+          python3 -m bot.correo "$T" aviso.md || echo "No se pudo enviar el correo"
+          printf '\n\ncc @CarlosWCX\n' >> aviso.md && gh issue create --title "$T" --body-file aviso.md --assignee CarlosWCX

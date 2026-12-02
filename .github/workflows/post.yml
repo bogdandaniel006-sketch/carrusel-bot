@@ -45,9 +45,12 @@ jobs:
       - if: always() && steps.prep.outputs.prepared == 'true'
         run: git add -A && (git diff --cached --quiet || git commit -m "Carrusel enviado a TikTok e Instagram"); git pull --rebase && git push
       - if: success() && steps.prep.outputs.prepared == 'true'
-        name: Avisar por email (issue de GitHub)
+        name: Avisar por email (correo + issue de GitHub)
         env:
           GH_TOKEN: ${{ github.token }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
         run: |
           python - <<'PY'
           import json, os
@@ -61,4 +64,6 @@ jobs:
                   f"\n\n_Formato {h['format']} · escena {h['scene']} · gancho {h['hook']}_")
           open("aviso.md", "w").write(body)
           PY
-          printf '\n\ncc @CarlosWCX\n' >> aviso.md && gh issue create --title "📲 Carrusel listo para publicar - $(TZ=Europe/Madrid date +%d/%m)" --body-file aviso.md --assignee CarlosWCX
+          T="📲 Carrusel listo para publicar - $(TZ=Europe/Madrid date +%d/%m)"
+          python3 -m bot.correo "$T" aviso.md || echo "No se pudo enviar el correo"
+          printf '\n\ncc @CarlosWCX\n' >> aviso.md && gh issue create --title "$T" --body-file aviso.md --assignee CarlosWCX
