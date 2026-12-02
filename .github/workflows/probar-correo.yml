@@ -1,0 +1,29 @@
+name: Probar correo
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: "Número del aviso (issue) a reenviar por correo"
+        required: true
+        default: "4"
+permissions:
+  issues: read
+jobs:
+  correo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reenviar el aviso por correo
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          ISSUE: ${{ inputs.issue }}
+        run: |
+          gh api "repos/${{ github.repository }}/issues/$ISSUE" --jq .body > aviso.md
+          T="$(gh api "repos/${{ github.repository }}/issues/$ISSUE" --jq .title)"
+          python3 -m bot.correo "$T" aviso.md
