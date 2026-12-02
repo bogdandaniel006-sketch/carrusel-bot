@@ -5,5 +5,6 @@ import { torre_eiffel } from "./torre_eiffel";
 import { abejas_hexagono } from "./abejas_hexagono";
 import { eratostenes_tierra } from "./eratostenes_tierra";
 import { impresion_espacio } from "./impresion_espacio";
+import { secar_filamento } from "./secar_filamento";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento];

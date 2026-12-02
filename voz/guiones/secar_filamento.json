@@ -1,0 +1,18 @@
+{
+  "titulo": "Por qué hay que secar el filamento",
+  "tipo": "tip",
+  "descripcion_tiktok": "¿Chasquidos e hilos al imprimir? El culpable puede ser el agua del filamento 💧 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "producto": true,
+  "frases": [
+    "¿Tu impresora hace chasquidos y deja hilos? El culpable puede ser el agua.",
+    "Muchos filamentos absorben la humedad del aire, y el PETG la coge con facilidad.",
+    "Si la bobina pasa semanas fuera de su bolsa, se va cargando de agua.",
+    "Al llegar a la boquilla caliente, esa agua hierve y se convierte en vapor.",
+    "Por eso oyes chasquidos y salen burbujas, hilos y una superficie rugosa.",
+    "La solución: sécalo unas horas a baja temperatura y guárdalo cerrado con gel de sílice.",
+    "Si imprimes mucho, en silberg3d.com tienes PETG negro de un kilo a 7,99 €.",
+    "Y el envío en España es gratis a partir de 79,99 €."
+  ]
+}
