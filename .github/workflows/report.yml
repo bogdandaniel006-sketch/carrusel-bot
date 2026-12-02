@@ -27,6 +27,6 @@ jobs:
           git config user.name "carrusel-bot"
           git config user.email "carrusel-bot@users.noreply.github.com"
       - run: python -m bot.main report
-      - run: gh issue create --title "Informe semanal TikTok - $(date +%d/%m/%Y)" --body-file report.md --assignee CarlosWCX
+      - run: printf '\n\ncc @CarlosWCX\n' >> report.md && gh issue create --title "Informe semanal TikTok - $(date +%d/%m/%Y)" --body-file report.md --assignee CarlosWCX
         env:
           GH_TOKEN: ${{ github.token }}

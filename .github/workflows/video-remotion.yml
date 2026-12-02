@@ -90,4 +90,4 @@ jobs:
             python3 -c "import json;g=json.load(open('voz/guiones/$VIDEO.json'));print(g.get('descripcion_tiktok') or g.get('titulo',''))"
             echo '```'
           } > aviso.md
-          gh issue create --title "🎬 Vídeo nuevo - $(TZ=Europe/Madrid date +%d/%m)" --body-file aviso.md --assignee CarlosWCX
+          printf '\n\ncc @CarlosWCX\n' >> aviso.md && gh issue create --title "🎬 Vídeo nuevo - $(TZ=Europe/Madrid date +%d/%m)" --body-file aviso.md --assignee CarlosWCX
