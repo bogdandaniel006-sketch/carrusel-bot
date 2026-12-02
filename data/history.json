@@ -35,5 +35,24 @@
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador"
+ },
+ {
+  "id": "20261202-1752-video",
+  "local_date": "2026-12-02",
+  "created_at": "2026-12-02T16:52:18+00:00",
+  "format": "video",
+  "tipo": "tip",
+  "guion": "secar_filamento",
+  "title": "Por qué hay que secar el filamento",
+  "caption": "¿Chasquidos e hilos al imprimir? El culpable puede ser el agua del filamento 💧 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Tu impresora hace chasquidos y deja hilos? El culpable puede ser el agua.",
+   "Muchos filamentos absorben la humedad del aire, y el PETG la coge con facilidad.",
+   "Si la bobina pasa semanas fuera de su bolsa, se va cargando de agua."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7714750486141929494",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador"
  }
 ]
