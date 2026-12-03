@@ -62,6 +62,10 @@ jobs:
                   f"Notificaciones del sistema → *Edita tu vídeo antes de compartirlo*, y publícalo.{ig}\n\n"
                   f"**Título:** {h['title']}\n\n{imgs}\n\n**Textos:** " + " / ".join(h["texts"]) +
                   f"\n\n_Formato {h['format']} · escena {h['scene']} · gancho {h['hook']}_")
+          if not h.get("ig_url"):
+              links = " · ".join(f'[Foto {i}]({base}/media/{h["id"]}/{i}.jpg)' for i in (1, 2, 3))
+              body += ("\n\n---\n📸 **Para Instagram (súbelo tú con una canción):** descarga las 3 fotos en orden → "
+                       f"{links}\n\nTexto para copiar:\n\n```\n{h['title']}\n\n{h['caption']}\n```")
           open("aviso.md", "w").write(body)
           PY
           T="📲 Carrusel listo para publicar - $(TZ=Europe/Madrid date +%d/%m)"

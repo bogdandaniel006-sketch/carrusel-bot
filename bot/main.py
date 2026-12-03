@@ -139,7 +139,7 @@ def cmd_upload():
     else:
         print("TikTok sin conectar todavía: me lo salto")
     # Instagram: publicación directa
-    if instagram.enabled():
+    if instagram.enabled() and config.IG_CARRUSEL_AUTO:
         try:
             caption = (c["title"] + "\n\n" + c["caption"]).strip()
             entry.update(instagram.publish_carousel(urls, caption))
@@ -147,7 +147,7 @@ def cmd_upload():
         except Exception as e:
             errors.append(f"Instagram: {e}")
     else:
-        print("Instagram sin conectar todavía: me lo salto")
+        print("Instagram: el carrusel no se publica solo (se manda por correo para subirlo a mano con música)")
     history = load_history()
     history.append(entry)
     save_history(history)

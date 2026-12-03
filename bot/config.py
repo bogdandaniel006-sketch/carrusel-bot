@@ -40,4 +40,6 @@ REDIRECT_URI = os.getenv("TIKTOK_REDIRECT_URI", f"{PAGES_BASE}/callback.html")
 
 # Instagram (API de Instagram con inicio de sesión de Instagram). Si no hay token, no se publica en Instagram.
 IG_ACCESS_TOKEN = os.getenv("IG_ACCESS_TOKEN", "")
+# Carruseles en Instagram: "no" = se mandan por correo para subirlos a mano con canción (la API no tiene borradores)
+IG_CARRUSEL_AUTO = os.getenv("IG_CARRUSEL_AUTO", "no").lower() in ("1", "si", "sí", "true", "yes")
 IG_API = "https://graph.instagram.com/v23.0"
