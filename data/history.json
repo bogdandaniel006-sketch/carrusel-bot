@@ -13,9 +13,24 @@
   "format": "envio_espana",
   "scene": "salon_noche",
   "hook": "humor",
-  "metrics": null,
+  "metrics": {
+   "views": 1336,
+   "likes": 19,
+   "comments": 3,
+   "shares": 3,
+   "saves": 0,
+   "updated": "2026-12-03T08:56:20+00:00"
+  },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
-  "status": "SEND_TO_USER_INBOX"
+  "status": "SEND_TO_USER_INBOX",
+  "tiktok_id": "7714395703811869974",
+  "url": "https://www.tiktok.com/@silberg3d/video/7714395703811869974?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
+  "tiktok": {
+   "views": 1336,
+   "likes": 19,
+   "comments": 3,
+   "shares": 3
+  }
  },
  {
   "id": "20261201-1853-video",
@@ -31,10 +46,25 @@
    "En 2014, la NASA subió una pequeña impresora 3D a la Estación Espacial Internacional.",
    "Funcionaba casi como las de casa: derretía plástico y construía la pieza capa a capa."
   ],
-  "metrics": null,
+  "metrics": {
+   "views": 251,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "updated": "2026-12-03T08:56:20+00:00"
+  },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
-  "modo": "borrador"
+  "modo": "borrador",
+  "tiktok_id": "7714402226910858518",
+  "url": "https://www.tiktok.com/@silberg3d/video/7714402226910858518?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
+  "tiktok": {
+   "views": 251,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0
+  }
  },
  {
   "id": "20261202-1752-video",
