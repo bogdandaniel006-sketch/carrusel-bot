@@ -1,0 +1,30 @@
+name: Subir carrusel a Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      carrusel:
+        description: "Identificador del carrusel (carpeta en docs/media)"
+        required: true
+        default: "20261201-1850"
+permissions:
+  contents: write
+concurrency: { group: bot-data, cancel-in-progress: false }
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    env:
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Publicar carrusel
+        run: python -m bot.main ig-carrusel "${{ inputs.carrusel }}"
+      - name: Guardar historial
+        if: always()
+        run: |
+          git config user.name "carrusel-bot"; git config user.email "carrusel-bot@users.noreply.github.com"
+          git add data && (git diff --cached --quiet || git commit -m "Carrusel en Instagram: ${{ inputs.carrusel }}"); git pull --rebase && git push

@@ -304,6 +304,19 @@ def cmd_preview():
     print(json.dumps(c, ensure_ascii=False, indent=1))
 
 
+def cmd_ig_carrusel(cid: str):
+    """Publica en Instagram (solo ahí) un carrusel que ya salió en TikTok (docs/media/<id>/)."""
+    history = load_history()
+    e = next(h for h in history if h.get("id") == cid)
+    folder = config.ROOT / "docs" / "media" / cid
+    urls = [f"{config.PAGES_BASE}/media/{cid}/{f.name}" for f in sorted(folder.glob("*.jpg"))]
+    _wait_online(urls)
+    res = instagram.publish_carousel(urls, (e.get("title", "") + "\n\n" + e.get("caption", "")).strip())
+    print("Carrusel publicado en Instagram:", res.get("ig_url"))
+    e.update(res)
+    save_history(history)
+
+
 def cmd_ig_reel(video_name: str, guion: str):
     """Publica en Instagram (solo ahí) un vídeo ya subido a docs/media/video/ y lo apunta en su entrada del historial."""
     g = json.loads(Path(guion).read_text(encoding="utf-8"))
@@ -329,6 +342,8 @@ def main(argv):
         cmd_upload()
     elif cmd == "upload-video":
         cmd_upload_video(argv[2], argv[3])
+    elif cmd == "ig-carrusel":
+        cmd_ig_carrusel(argv[2])
     elif cmd == "ig-reel":
         cmd_ig_reel(argv[2], argv[3])
     elif cmd == "que-toca":
