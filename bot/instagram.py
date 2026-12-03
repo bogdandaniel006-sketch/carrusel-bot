@@ -41,7 +41,7 @@ def access_token() -> str:
     if not tok:
         raise RuntimeError("No hay token de Instagram (secreto IG_ACCESS_TOKEN)")
     # Renovar si tiene más de 1 día (el token dura 60 días; renovarlo lo alarga otros 60)
-    if time.time() - tok.get("saved_at", 0) > 86400:
+    if time.time() - tok.get("saved_at", 0) > 86400 and _base(tok["access_token"]) == config.IG_API:
         r = requests.get("https://graph.instagram.com/refresh_access_token",
                          params={"grant_type": "ig_refresh_token", "access_token": tok["access_token"]}, timeout=30)
         j = r.json()
@@ -53,8 +53,22 @@ def access_token() -> str:
     return tok["access_token"]
 
 
+_BASE = {}
+FB_API = "https://graph.facebook.com/v23.0"
+IG_USER_ID = __import__("os").getenv("IG_USER_ID", "17841479708363290")  # silberg3d
+
+
+def _base(token: str) -> str:
+    """Token de 'inicio de sesión con Instagram' → graph.instagram.com;
+    token de 'inicio de sesión unificado' (usuario del sistema, no caduca) → graph.facebook.com."""
+    if token not in _BASE:
+        r = requests.get(f"{config.IG_API}/me", params={"fields": "user_id", "access_token": token}, timeout=30).json()
+        _BASE[token] = (config.IG_API, str(r["user_id"])) if "user_id" in r else (FB_API, IG_USER_ID)
+    return _BASE[token][0]
+
+
 def _req(method: str, path: str, token: str, **params) -> dict:
-    r = requests.request(method, f"{config.IG_API}/{path.lstrip('/')}",
+    r = requests.request(method, f"{_base(token)}/{path.lstrip('/')}",
                          params={**params, "access_token": token}, timeout=60)
     j = r.json()
     if "error" in j:
@@ -63,7 +77,8 @@ def _req(method: str, path: str, token: str, **params) -> dict:
 
 
 def user_id(token: str) -> str:
-    return str(_req("GET", "me", token, fields="user_id,username")["user_id"])
+    _base(token)
+    return _BASE[token][1]
 
 
 def _wait_container(token: str, cid: str, timeout_s: int = 180):
