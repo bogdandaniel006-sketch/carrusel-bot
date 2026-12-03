@@ -304,6 +304,23 @@ def cmd_preview():
     print(json.dumps(c, ensure_ascii=False, indent=1))
 
 
+def cmd_ig_reel(video_name: str, guion: str):
+    """Publica en Instagram (solo ahí) un vídeo ya subido a docs/media/video/ y lo apunta en su entrada del historial."""
+    g = json.loads(Path(guion).read_text(encoding="utf-8"))
+    caption = g.get("descripcion_tiktok") or g.get("titulo", "")
+    url = f"{config.PAGES_BASE}/media/video/{video_name}"
+    _wait_online([url])
+    res = instagram.publish_reel(url, caption)
+    print("Reel publicado en Instagram:", res.get("ig_url"))
+    history = load_history()
+    for h in reversed(history):
+        if h.get("guion") == Path(guion).stem:
+            h.update(res)
+            break
+    save_history(history)
+    gh_output("ig_url", res.get("ig_url", ""))
+
+
 def main(argv):
     cmd = argv[1] if len(argv) > 1 else ""
     if cmd == "prepare":
@@ -312,6 +329,8 @@ def main(argv):
         cmd_upload()
     elif cmd == "upload-video":
         cmd_upload_video(argv[2], argv[3])
+    elif cmd == "ig-reel":
+        cmd_ig_reel(argv[2], argv[3])
     elif cmd == "que-toca":
         hoy = datetime.now(ZoneInfo(config.TZ)).date()
         print(config.que_toca(hoy))

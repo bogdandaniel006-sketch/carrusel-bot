@@ -1,0 +1,30 @@
+name: Subir vídeo a Instagram
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Nombre del vídeo (sin .mp4) ya publicado en docs/media/video"
+        required: true
+        default: "impresion_espacio"
+permissions:
+  contents: write
+concurrency: { group: bot-data, cancel-in-progress: false }
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    env:
+      TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.txt
+      - name: Publicar Reel
+        run: python -m bot.main ig-reel "${{ inputs.video }}.mp4" "voz/guiones/${{ inputs.video }}.json"
+      - name: Guardar historial
+        if: always()
+        run: |
+          git config user.name "carrusel-bot"; git config user.email "carrusel-bot@users.noreply.github.com"
+          git add data && (git diff --cached --quiet || git commit -m "Reel en Instagram: ${{ inputs.video }}"); git pull --rebase && git push
