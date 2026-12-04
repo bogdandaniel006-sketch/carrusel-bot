@@ -108,5 +108,24 @@
   "ig_id": "18002141505104565",
   "ig_url": "https://www.instagram.com/reel/DgfwOJAAaVJ/",
   "instagram": {}
+ },
+ {
+  "id": "20261204-1752-video",
+  "local_date": "2026-12-04",
+  "created_at": "2026-12-04T16:52:47+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "primera_impresion_3d",
+  "title": "La primera pieza impresa en 3D",
+  "caption": "¿Sabías que la impresión 3D nació en 1983 con una pequeña taza? ☕ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que la primera pieza impresa en 3D fue una pequeña taza?",
+   "Pasó en 1983, en el taller de un ingeniero estadounidense llamado Chuck Hull.",
+   "Su empresa usaba luz ultravioleta para endurecer barnices sobre las mesas."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7715492658252974102",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador"
  }
 ]
