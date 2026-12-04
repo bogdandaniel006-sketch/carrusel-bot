@@ -1,0 +1,17 @@
+{
+  "titulo": "La primera pieza impresa en 3D",
+  "tipo": "dato",
+  "descripcion_tiktok": "¿Sabías que la impresión 3D nació en 1983 con una pequeña taza? ☕ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "frases": [
+    "¿Sabías que la primera pieza impresa en 3D fue una pequeña taza?",
+    "Pasó en 1983, en el taller de un ingeniero estadounidense llamado Chuck Hull.",
+    "Su empresa usaba luz ultravioleta para endurecer barnices sobre las mesas.",
+    "Y él pensó: ¿y si endurezco capas finísimas, una encima de otra?",
+    "Así que iluminó un baño de resina líquida, capa a capa, y la taza fue creciendo.",
+    "Llamó al invento estereolitografía y en 1986 consiguió la patente.",
+    "Además, su equipo creó el formato STL, el mismo que hoy abres en tu laminador.",
+    "Tu impresora derrite filamento en vez de endurecer resina, pero la idea es la misma: capa a capa."
+  ]
+}

@@ -50,3 +50,4 @@ con **silberg3d.com** sale sola en todos.
 (los 4 vídeos que vienen del bot de dibujo técnico son solo modelos de estilo: no publicarlos aquí)
 - impresion_espacio · (historia pura) 2014: la NASA imprime en 3D en la ISS; la primera pieza fue una tapa de la impresora y luego una llave cuyo archivo se envió desde la Tierra
 - secar_filamento · (conectado con SILBERG) tip: el filamento (sobre todo PETG) absorbe humedad; en la boquilla el agua hierve → chasquidos, burbujas, hilos; secarlo y guardarlo con gel de sílice
+- primera_impresion_3d · (historia pura) 1983: Chuck Hull endurece resina con luz UV capa a capa y la primera pieza es una pequeña taza; estereolitografía, patente 1986 y formato STL
