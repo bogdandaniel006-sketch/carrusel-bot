@@ -1,0 +1,596 @@
+{
+ "duracion": 47.787,
+ "frases": [
+  {
+   "texto": "¿Sabías que la primera pieza impresa en 3D fue una pequeña taza?",
+   "desde": 0.0,
+   "hasta": 3.82,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.488
+    },
+    {
+     "p": "que",
+     "desde": 0.557,
+     "hasta": 0.627
+    },
+    {
+     "p": "la",
+     "desde": 0.673,
+     "hasta": 0.731
+    },
+    {
+     "p": "primera",
+     "desde": 0.778,
+     "hasta": 1.115
+    },
+    {
+     "p": "pieza",
+     "desde": 1.161,
+     "hasta": 1.451
+    },
+    {
+     "p": "impresa",
+     "desde": 1.486,
+     "hasta": 1.881
+    },
+    {
+     "p": "en",
+     "desde": 1.904,
+     "hasta": 1.962
+    },
+    {
+     "p": "3D",
+     "desde": 2.078,
+     "hasta": 2.334
+    },
+    {
+     "p": "fue",
+     "desde": 2.473,
+     "hasta": 2.635
+    },
+    {
+     "p": "una",
+     "desde": 2.705,
+     "hasta": 2.868
+    },
+    {
+     "p": "pequeña",
+     "desde": 2.914,
+     "hasta": 3.286
+    },
+    {
+     "p": "taza?",
+     "desde": 3.332,
+     "hasta": 3.82
+    }
+   ]
+  },
+  {
+   "texto": "Pasó en 1983, en el taller de un ingeniero estadounidense llamado Chuck Hull.",
+   "desde": 4.481,
+   "hasta": 10.449,
+   "palabras": [
+    {
+     "p": "Pasó",
+     "desde": 4.481,
+     "hasta": 4.865
+    },
+    {
+     "p": "en",
+     "desde": 4.934,
+     "hasta": 5.004
+    },
+    {
+     "p": "1983,",
+     "desde": 5.097,
+     "hasta": 6.769
+    },
+    {
+     "p": "en",
+     "desde": 6.885,
+     "hasta": 6.966
+    },
+    {
+     "p": "el",
+     "desde": 7.047,
+     "hasta": 7.117
+    },
+    {
+     "p": "taller",
+     "desde": 7.187,
+     "hasta": 7.5
+    },
+    {
+     "p": "de",
+     "desde": 7.57,
+     "hasta": 7.616
+    },
+    {
+     "p": "un",
+     "desde": 7.663,
+     "hasta": 7.709
+    },
+    {
+     "p": "ingeniero",
+     "desde": 7.767,
+     "hasta": 8.243
+    },
+    {
+     "p": "estadounidense",
+     "desde": 8.266,
+     "hasta": 9.033
+    },
+    {
+     "p": "llamado",
+     "desde": 9.056,
+     "hasta": 9.451
+    },
+    {
+     "p": "Chuck",
+     "desde": 9.52,
+     "hasta": 9.834
+    },
+    {
+     "p": "Hull.",
+     "desde": 9.95,
+     "hasta": 10.449
+    }
+   ]
+  },
+  {
+   "texto": "Su empresa usaba luz ultravioleta para endurecer barnices sobre las mesas.",
+   "desde": 11.227,
+   "hasta": 15.964,
+   "palabras": [
+    {
+     "p": "Su",
+     "desde": 11.227,
+     "hasta": 11.366
+    },
+    {
+     "p": "empresa",
+     "desde": 11.413,
+     "hasta": 11.807
+    },
+    {
+     "p": "usaba",
+     "desde": 11.854,
+     "hasta": 12.144
+    },
+    {
+     "p": "luz",
+     "desde": 12.19,
+     "hasta": 12.388
+    },
+    {
+     "p": "ultravioleta",
+     "desde": 12.423,
+     "hasta": 13.166
+    },
+    {
+     "p": "para",
+     "desde": 13.212,
+     "hasta": 13.386
+    },
+    {
+     "p": "endurecer",
+     "desde": 13.41,
+     "hasta": 13.967
+    },
+    {
+     "p": "barnices",
+     "desde": 14.025,
+     "hasta": 14.64
+    },
+    {
+     "p": "sobre",
+     "desde": 14.838,
+     "hasta": 15.151
+    },
+    {
+     "p": "las",
+     "desde": 15.197,
+     "hasta": 15.325
+    },
+    {
+     "p": "mesas.",
+     "desde": 15.383,
+     "hasta": 15.964
+    }
+   ]
+  },
+  {
+   "texto": "Y él pensó: ¿y si endurezco capas finísimas, una encima de otra?",
+   "desde": 16.451,
+   "hasta": 21.641,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 16.451,
+     "hasta": 16.544
+    },
+    {
+     "p": "él",
+     "desde": 16.625,
+     "hasta": 16.718
+    },
+    {
+     "p": "pensó:",
+     "desde": 16.776,
+     "hasta": 17.542
+    },
+    {
+     "p": "¿y",
+     "desde": 17.902,
+     "hasta": 18.181
+    },
+    {
+     "p": "si",
+     "desde": 18.297,
+     "hasta": 18.425
+    },
+    {
+     "p": "endurezco",
+     "desde": 18.483,
+     "hasta": 18.982
+    },
+    {
+     "p": "capas",
+     "desde": 19.04,
+     "hasta": 19.319
+    },
+    {
+     "p": "finísimas,",
+     "desde": 19.365,
+     "hasta": 20.143
+    },
+    {
+     "p": "una",
+     "desde": 20.282,
+     "hasta": 20.514
+    },
+    {
+     "p": "encima",
+     "desde": 20.549,
+     "hasta": 20.967
+    },
+    {
+     "p": "de",
+     "desde": 21.014,
+     "hasta": 21.083
+    },
+    {
+     "p": "otra?",
+     "desde": 21.13,
+     "hasta": 21.641
+    }
+   ]
+  },
+  {
+   "texto": "Así que iluminó un baño de resina líquida, capa a capa, y la taza fue creciendo.",
+   "desde": 22.418,
+   "hasta": 27.887,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 22.418,
+     "hasta": 22.72
+    },
+    {
+     "p": "que",
+     "desde": 22.79,
+     "hasta": 22.895
+    },
+    {
+     "p": "iluminó",
+     "desde": 22.941,
+     "hasta": 23.359
+    },
+    {
+     "p": "un",
+     "desde": 23.405,
+     "hasta": 23.463
+    },
+    {
+     "p": "baño",
+     "desde": 23.521,
+     "hasta": 23.823
+    },
+    {
+     "p": "de",
+     "desde": 23.881,
+     "hasta": 23.951
+    },
+    {
+     "p": "resina",
+     "desde": 24.044,
+     "hasta": 24.439
+    },
+    {
+     "p": "líquida,",
+     "desde": 24.485,
+     "hasta": 25.112
+    },
+    {
+     "p": "capa",
+     "desde": 25.17,
+     "hasta": 25.507
+    },
+    {
+     "p": "a",
+     "desde": 25.553,
+     "hasta": 25.576
+    },
+    {
+     "p": "capa,",
+     "desde": 25.634,
+     "hasta": 26.169
+    },
+    {
+     "p": "y",
+     "desde": 26.366,
+     "hasta": 26.436
+    },
+    {
+     "p": "la",
+     "desde": 26.517,
+     "hasta": 26.586
+    },
+    {
+     "p": "taza",
+     "desde": 26.645,
+     "hasta": 26.912
+    },
+    {
+     "p": "fue",
+     "desde": 26.97,
+     "hasta": 27.155
+    },
+    {
+     "p": "creciendo.",
+     "desde": 27.19,
+     "hasta": 27.887
+    }
+   ]
+  },
+  {
+   "texto": "Llamó al invento estereolitografía y en 1986 consiguió la patente.",
+   "desde": 28.467,
+   "hasta": 34.25,
+   "palabras": [
+    {
+     "p": "Llamó",
+     "desde": 28.467,
+     "hasta": 28.781
+    },
+    {
+     "p": "al",
+     "desde": 28.827,
+     "hasta": 28.885
+    },
+    {
+     "p": "invento",
+     "desde": 28.955,
+     "hasta": 29.373
+    },
+    {
+     "p": "estereolitografía",
+     "desde": 29.443,
+     "hasta": 30.708
+    },
+    {
+     "p": "y",
+     "desde": 31.021,
+     "hasta": 31.103
+    },
+    {
+     "p": "en",
+     "desde": 31.172,
+     "hasta": 31.219
+    },
+    {
+     "p": "1986",
+     "desde": 31.277,
+     "hasta": 32.612
+    },
+    {
+     "p": "consiguió",
+     "desde": 32.926,
+     "hasta": 33.448
+    },
+    {
+     "p": "la",
+     "desde": 33.495,
+     "hasta": 33.553
+    },
+    {
+     "p": "patente.",
+     "desde": 33.599,
+     "hasta": 34.25
+    }
+   ]
+  },
+  {
+   "texto": "Además, su equipo creó el formato STL, el mismo que hoy abres en tu laminador.",
+   "desde": 34.667,
+   "hasta": 40.763,
+   "palabras": [
+    {
+     "p": "Además,",
+     "desde": 34.667,
+     "hasta": 35.26
+    },
+    {
+     "p": "su",
+     "desde": 35.376,
+     "hasta": 35.527
+    },
+    {
+     "p": "equipo",
+     "desde": 35.596,
+     "hasta": 35.933
+    },
+    {
+     "p": "creó",
+     "desde": 35.979,
+     "hasta": 36.258
+    },
+    {
+     "p": "el",
+     "desde": 36.316,
+     "hasta": 36.374
+    },
+    {
+     "p": "formato",
+     "desde": 36.444,
+     "hasta": 36.978
+    },
+    {
+     "p": "STL,",
+     "desde": 37.175,
+     "hasta": 38.15
+    },
+    {
+     "p": "el",
+     "desde": 38.348,
+     "hasta": 38.499
+    },
+    {
+     "p": "mismo",
+     "desde": 38.557,
+     "hasta": 38.905
+    },
+    {
+     "p": "que",
+     "desde": 38.963,
+     "hasta": 39.079
+    },
+    {
+     "p": "hoy",
+     "desde": 39.126,
+     "hasta": 39.311
+    },
+    {
+     "p": "abres",
+     "desde": 39.393,
+     "hasta": 39.695
+    },
+    {
+     "p": "en",
+     "desde": 39.764,
+     "hasta": 39.834
+    },
+    {
+     "p": "tu",
+     "desde": 39.904,
+     "hasta": 39.996
+    },
+    {
+     "p": "laminador.",
+     "desde": 40.055,
+     "hasta": 40.763
+    }
+   ]
+  },
+  {
+   "texto": "Tu impresora derrite filamento en vez de endurecer resina, pero la idea es la misma: capa a capa.",
+   "desde": 41.181,
+   "hasta": 47.787,
+   "palabras": [
+    {
+     "p": "Tu",
+     "desde": 41.181,
+     "hasta": 41.308
+    },
+    {
+     "p": "impresora",
+     "desde": 41.355,
+     "hasta": 41.866
+    },
+    {
+     "p": "derrite",
+     "desde": 41.924,
+     "hasta": 42.307
+    },
+    {
+     "p": "filamento",
+     "desde": 42.365,
+     "hasta": 42.864
+    },
+    {
+     "p": "en",
+     "desde": 42.922,
+     "hasta": 42.992
+    },
+    {
+     "p": "vez",
+     "desde": 43.061,
+     "hasta": 43.224
+    },
+    {
+     "p": "de",
+     "desde": 43.27,
+     "hasta": 43.398
+    },
+    {
+     "p": "endurecer",
+     "desde": 43.433,
+     "hasta": 43.979
+    },
+    {
+     "p": "resina,",
+     "desde": 44.06,
+     "hasta": 44.629
+    },
+    {
+     "p": "pero",
+     "desde": 44.745,
+     "hasta": 44.977
+    },
+    {
+     "p": "la",
+     "desde": 45.035,
+     "hasta": 45.105
+    },
+    {
+     "p": "idea",
+     "desde": 45.151,
+     "hasta": 45.465
+    },
+    {
+     "p": "es",
+     "desde": 45.523,
+     "hasta": 45.604
+    },
+    {
+     "p": "la",
+     "desde": 45.674,
+     "hasta": 45.732
+    },
+    {
+     "p": "misma:",
+     "desde": 45.778,
+     "hasta": 46.289
+    },
+    {
+     "p": "capa",
+     "desde": 46.603,
+     "hasta": 47.02
+    },
+    {
+     "p": "a",
+     "desde": 47.044,
+     "hasta": 47.067
+    },
+    {
+     "p": "capa.",
+     "desde": 47.137,
+     "hasta": 47.787
+    }
+   ]
+  }
+ ]
+}
