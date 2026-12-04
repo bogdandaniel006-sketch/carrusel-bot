@@ -14,25 +14,26 @@
   "scene": "salon_noche",
   "hook": "humor",
   "metrics": {
-   "views": 1342,
+   "views": 1358,
    "likes": 19,
    "comments": 3,
    "shares": 3,
    "saves": 0,
-   "updated": "2026-12-03T15:17:18+00:00"
+   "updated": "2026-12-04T15:51:10+00:00"
   },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
   "status": "SEND_TO_USER_INBOX",
   "tiktok_id": "7714395703811869974",
   "url": "https://www.tiktok.com/@silberg3d/video/7714395703811869974?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 1342,
+   "views": 1358,
    "likes": 19,
    "comments": 3,
    "shares": 3
   },
   "ig_id": "18156334360540598",
-  "ig_url": "https://www.instagram.com/p/DgfxTOBEZco/"
+  "ig_url": "https://www.instagram.com/p/DgfxTOBEZco/",
+  "instagram": {}
  },
  {
   "id": "20261201-1853-video",
@@ -54,7 +55,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-03T15:17:18+00:00"
+   "updated": "2026-12-04T15:51:10+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
@@ -68,7 +69,8 @@
    "shares": 0
   },
   "ig_id": "18133170046881691",
-  "ig_url": "https://www.instagram.com/reel/DgfwEYctXZq/"
+  "ig_url": "https://www.instagram.com/reel/DgfwEYctXZq/",
+  "instagram": {}
  },
  {
   "id": "20261202-1752-video",
@@ -85,12 +87,12 @@
    "Si la bobina pasa semanas fuera de su bolsa, se va cargando de agua."
   ],
   "metrics": {
-   "views": 71,
-   "likes": 0,
+   "views": 261,
+   "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-03T15:17:18+00:00"
+   "updated": "2026-12-04T15:51:10+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714750486141929494",
   "status": "SEND_TO_USER_INBOX",
@@ -98,12 +100,13 @@
   "tiktok_id": "7715085665490226454",
   "url": "https://www.tiktok.com/@silberg3d/video/7715085665490226454?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 71,
-   "likes": 0,
+   "views": 261,
+   "likes": 3,
    "comments": 0,
    "shares": 0
   },
   "ig_id": "18002141505104565",
-  "ig_url": "https://www.instagram.com/reel/DgfwOJAAaVJ/"
+  "ig_url": "https://www.instagram.com/reel/DgfwOJAAaVJ/",
+  "instagram": {}
  }
 ]
