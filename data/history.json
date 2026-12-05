@@ -127,5 +127,25 @@
   "publish_id": "v_inbox_file~v2.7715492658252974102",
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador"
+ },
+ {
+  "id": "20261205-1748",
+  "local_date": "2026-12-05",
+  "created_at": "2026-12-05T16:48:53+00:00",
+  "texts": [
+   "¿Sabes cuánto cuesta imprimir esta pieza? 🤔",
+   "Pieza de 50 g en PLA: solo 0,45 € de material 🤯",
+   "Bobinas de 1 kg desde 7,99 €. Imprime más gastando menos 📦🚀"
+  ],
+  "title": "¿Cuánto cuesta imprimir una pieza de 50 g? 💸🤯",
+  "caption": "Con bobinas de PLA a 8,99 € y PETG a 7,99 €, tus impresiones salen por céntimos. Pásate por silberg3d.com #impresion3d #impresora3d #filamento #maker #pla",
+  "format": "coste_pieza",
+  "scene": "paquete",
+  "hook": "ahorro",
+  "metrics": null,
+  "publish_id": "p_inbox_url~v2.7715862802937710614",
+  "status": "SEND_TO_USER_INBOX",
+  "ig_id": "18134154382868775",
+  "ig_url": "https://www.instagram.com/p/Dgkv1DCoJt_/"
  }
 ]
