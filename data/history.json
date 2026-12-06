@@ -19,7 +19,7 @@
    "comments": 3,
    "shares": 3,
    "saves": 0,
-   "updated": "2026-12-06T16:19:00+00:00"
+   "updated": "2026-12-06T20:53:20+00:00"
   },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
   "status": "SEND_TO_USER_INBOX",
@@ -50,12 +50,12 @@
    "Funcionaba casi como las de casa: derretía plástico y construía la pieza capa a capa."
   ],
   "metrics": {
-   "views": 256,
+   "views": 258,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T16:19:00+00:00"
+   "updated": "2026-12-06T20:53:20+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
@@ -63,7 +63,7 @@
   "tiktok_id": "7714402226910858518",
   "url": "https://www.tiktok.com/@silberg3d/video/7714402226910858518?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 256,
+   "views": 258,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -87,12 +87,12 @@
    "Si la bobina pasa semanas fuera de su bolsa, se va cargando de agua."
   ],
   "metrics": {
-   "views": 283,
+   "views": 285,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T16:19:00+00:00"
+   "updated": "2026-12-06T20:53:20+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714750486141929494",
   "status": "SEND_TO_USER_INBOX",
@@ -100,7 +100,7 @@
   "tiktok_id": "7715085665490226454",
   "url": "https://www.tiktok.com/@silberg3d/video/7715085665490226454?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 283,
+   "views": 285,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -124,12 +124,12 @@
    "Su empresa usaba luz ultravioleta para endurecer barnices sobre las mesas."
   ],
   "metrics": {
-   "views": 304,
+   "views": 331,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T16:19:00+00:00"
+   "updated": "2026-12-06T20:53:20+00:00"
   },
   "publish_id": "v_inbox_file~v2.7715492658252974102",
   "status": "SEND_TO_USER_INBOX",
@@ -139,7 +139,7 @@
   "tiktok_id": "7715899498425290006",
   "url": "https://www.tiktok.com/@silberg3d/video/7715899498425290006?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 304,
+   "views": 331,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -160,11 +160,26 @@
   "format": "coste_pieza",
   "scene": "paquete",
   "hook": "ahorro",
-  "metrics": null,
+  "metrics": {
+   "views": 162,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "updated": "2026-12-06T20:53:20+00:00"
+  },
   "publish_id": "p_inbox_url~v2.7715862802937710614",
   "status": "SEND_TO_USER_INBOX",
   "ig_id": "18134154382868775",
   "ig_url": "https://www.instagram.com/p/Dgkv1DCoJt_/",
-  "instagram": {}
+  "instagram": {},
+  "tiktok_id": "7716254247158844694",
+  "url": "https://www.tiktok.com/@silberg3d/video/7716254247158844694?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
+  "tiktok": {
+   "views": 162,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0
+  }
  }
 ]
