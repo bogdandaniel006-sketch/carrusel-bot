@@ -181,5 +181,26 @@
    "comments": 0,
    "shares": 0
   }
+ },
+ {
+  "id": "20261207-1752-video",
+  "local_date": "2026-12-07",
+  "created_at": "2026-12-07T16:52:27+00:00",
+  "format": "video",
+  "tipo": "tip",
+  "guion": "relleno_interior",
+  "title": "Tus piezas impresas están casi huecas",
+  "caption": "Lo que hay dentro de una pieza impresa en 3D te va a sorprender 🐝 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que casi todas las piezas impresas en 3D están medio huecas por dentro?",
+   "La impresora hace primero las paredes y las capas de arriba y de abajo, que son macizas.",
+   "Pero el interior lo rellena con una malla que a menudo ocupa solo un 15 o un 20 por ciento."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7716605772578228246",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18026245253944683",
+  "ig_url": "https://www.instagram.com/reel/Dgp54irh1ru/"
  }
 ]
