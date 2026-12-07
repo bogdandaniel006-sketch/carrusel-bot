@@ -1,0 +1,18 @@
+{
+  "titulo": "Tus piezas impresas están casi huecas",
+  "tipo": "tip",
+  "descripcion_tiktok": "Lo que hay dentro de una pieza impresa en 3D te va a sorprender 🐝 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "producto": true,
+  "frases": [
+    "¿Sabías que casi todas las piezas impresas en 3D están medio huecas por dentro?",
+    "La impresora hace primero las paredes y las capas de arriba y de abajo, que son macizas.",
+    "Pero el interior lo rellena con una malla que a menudo ocupa solo un 15 o un 20 por ciento.",
+    "Esa malla puede ser una rejilla, un giroide o un panal, como los hexágonos de una colmena.",
+    "Y aquí está el truco: casi toda la resistencia la dan las paredes, no el relleno.",
+    "Así ahorras plástico y horas de impresión, y la pieza pesa mucho menos.",
+    "Y con el filamento que ahorras, imprimes más: en silberg3d.com tienes PLA de un kilo a 8,99 €.",
+    "Y tu pedido sale preparado en 72 horas."
+  ]
+}
