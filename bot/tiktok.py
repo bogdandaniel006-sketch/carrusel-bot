@@ -32,7 +32,7 @@ def save_token(tok: dict):
 
 def load_token() -> dict:
     if not TOKEN_FILE.exists():
-        raise RuntimeError("No hay token de TikTok: ejecuta primero el workflow 'Autorizar TikTok'")
+        raise RuntimeError("No hay token de TikTok: ejecuta primero el workflow 'Autorizar' (red: tiktok)")
     return json.loads(_fernet().decrypt(TOKEN_FILE.read_bytes()))
 
 

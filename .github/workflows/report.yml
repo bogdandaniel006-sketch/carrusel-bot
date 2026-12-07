@@ -15,6 +15,14 @@ jobs:
       TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_ACTIVO: ${{ vars.YT_ACTIVO }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+      PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+      PINTEREST_BOARD: ${{ vars.PINTEREST_BOARD }}
+      PINTEREST_CARRUSELES: ${{ vars.PINTEREST_CARRUSELES }}
       PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
     steps:
       - uses: actions/checkout@v4

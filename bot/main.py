@@ -2,12 +2,14 @@
 
   prepare [--force]   Si toca publicar hoy: decide, genera imágenes y monta las 3 slides en docs/media/<id>/
   upload              Envía el carrusel a la bandeja de TikTok (borrador) y lo publica en Instagram
-  upload-video MP4 GUION  Sube un vídeo de Remotion: borrador/privado en TikTok y Reel en Instagram
+  upload-video MP4 GUION  Sube un vídeo de Remotion: borrador/privado en TikTok, Reel en Instagram,
+                      Short en YouTube y Pin de vídeo en Pinterest
   metrics             Actualiza las estadísticas de TikTok e Instagram de cada post y aprende
   report              Escribe el informe semanal en report.md
   preview             Genera un carrusel de prueba en docs/preview/ (no sube nada)
   auth-url            Muestra el enlace para autorizar la cuenta de TikTok
   auth-code CODE      Canjea el código de autorización y guarda el token cifrado
+  auth-url youtube|pinterest / auth-code CODE youtube|pinterest   Igual, para YouTube o Pinterest
 """
 from __future__ import annotations
 
@@ -22,7 +24,7 @@ from zoneinfo import ZoneInfo
 import requests
 from PIL import Image
 
-from . import brain, compose, config, gemini, instagram, tiktok
+from . import brain, compose, config, gemini, instagram, pinterest, tiktok, youtube
 
 HISTORY = config.DATA / "history.json"
 PENDING = config.DATA / "pending.json"
@@ -148,11 +150,19 @@ def cmd_upload():
             errors.append(f"Instagram: {e}")
     else:
         print("Instagram: el carrusel no se publica solo (se manda por correo para subirlo a mano con música)")
+    # Pinterest: Pin de carrusel con enlace a la tienda
+    if pinterest.enabled() and config.PINTEREST_CARRUSELES:
+        try:
+            entry.update(pinterest.pin_carrusel(urls, c["title"], c["caption"]))
+            print("Pin publicado en Pinterest:", entry.get("pin_url"))
+        except Exception as e:
+            errors.append(f"Pinterest: {e}")
     history = load_history()
     history.append(entry)
     save_history(history)
     PENDING.unlink()
     gh_output("ig_url", entry.get("ig_url", ""))
+    gh_output("pin_url", entry.get("pin_url", ""))
     if errors:
         raise RuntimeError(" | ".join(errors))
 
@@ -193,11 +203,27 @@ def cmd_upload_video(video: str, guion: str):
             print("Reel publicado en Instagram:", entry.get("ig_url"))
         except Exception as e:
             errors.append(f"Instagram: {e}")
+    if youtube.enabled():
+        try:
+            entry.update(youtube.upload_short(Path(video), g.get("titulo", ""), caption))
+            print("Short subido a YouTube:", entry.get("yt_url"))
+        except Exception as e:
+            errors.append(f"YouTube: {e}")
+    elif config.YT_CLIENT_ID and not config.YT_ACTIVO:
+        print("YouTube: conectado pero sin activar (YT_ACTIVO=si cuando aprueben la auditoría)")
+    if pinterest.enabled():
+        try:
+            entry.update(pinterest.pin_video(Path(video), g.get("titulo", ""), caption))
+            print("Pin de vídeo publicado en Pinterest:", entry.get("pin_url"))
+        except Exception as e:
+            errors.append(f"Pinterest: {e}")
     history = load_history()
     history.append(entry)
     save_history(history)
     gh_output("modo", modo)
     gh_output("ig_url", entry.get("ig_url", ""))
+    gh_output("yt_url", entry.get("yt_url", ""))
+    gh_output("pin_url", entry.get("pin_url", ""))
     if errors:
         raise RuntimeError(" | ".join(errors))
 
@@ -208,12 +234,12 @@ def _norm(s):
 
 def _combine(h):
     """Suma TikTok + Instagram en h['metrics'], que es lo que usa el cerebro para aprender."""
-    t, i = h.get("tiktok") or {}, h.get("instagram") or {}
-    if not t and not i:
+    t, i, y = h.get("tiktok") or {}, h.get("instagram") or {}, h.get("youtube") or {}
+    if not t and not i and not y:
         return
-    h["metrics"] = {"views": (t.get("views") or 0) + (i.get("views") or i.get("reach") or 0),
-                    "likes": (t.get("likes") or 0) + (i.get("likes") or 0),
-                    "comments": (t.get("comments") or 0) + (i.get("comments") or 0),
+    h["metrics"] = {"views": (t.get("views") or 0) + (i.get("views") or i.get("reach") or 0) + (y.get("views") or 0),
+                    "likes": (t.get("likes") or 0) + (i.get("likes") or 0) + (y.get("likes") or 0),
+                    "comments": (t.get("comments") or 0) + (i.get("comments") or 0) + (y.get("comments") or 0),
                     "shares": (t.get("shares") or 0) + (i.get("shares") or 0),
                     "saves": i.get("saved") or 0,
                     "updated": brain.now_iso()}
@@ -252,6 +278,15 @@ def cmd_metrics():
                     h["instagram"] = instagram.insights(token, h["ig_id"])
                 except Exception as e:
                     print(f"Instagram {h['ig_id']}: {e}")
+    yt_ids = [h["yt_id"] for h in history if h.get("yt_id")]
+    if yt_ids and config.YT_CLIENT_ID and youtube.tokens.exists("youtube"):
+        try:
+            st = youtube.stats(yt_ids)
+            for h in history:
+                if h.get("yt_id") in st:
+                    h["youtube"] = st[h["yt_id"]]
+        except Exception as e:
+            print(f"YouTube: {e}")
     for h in history:
         _combine(h)
     save_history(history)
@@ -357,14 +392,16 @@ def main(argv):
     elif cmd == "preview":
         cmd_preview()
     elif cmd == "auth-url":
-        url = tiktok.auth_url()
+        red = argv[2] if len(argv) > 2 else "tiktok"
+        url = {"tiktok": tiktok.auth_url, "youtube": youtube.auth_url, "pinterest": pinterest.auth_url}[red]()
         # Página que redirige a TikTok (el client key es público en el flujo OAuth; el secret nunca sale)
         (config.ROOT / "docs" / "authorize.html").write_text(
-            f'<meta charset="utf-8"><meta http-equiv="refresh" content="0;url={url}"><a href="{url}">Autorizar TikTok</a>')
+            f'<meta charset="utf-8"><meta http-equiv="refresh" content="0;url={url}"><a href="{url}">Autorizar {red}</a>')
         print("Abre: " + config.PAGES_BASE + "/authorize.html")
     elif cmd == "auth-code":
-        tiktok.exchange_code(argv[2])
-        print("Token guardado ✅")
+        red = argv[3] if len(argv) > 3 else "tiktok"
+        {"tiktok": tiktok.exchange_code, "youtube": youtube.exchange_code, "pinterest": pinterest.exchange_code}[red](argv[2])
+        print(f"Token de {red} guardado ✅")
     else:
         print(__doc__)
 

@@ -43,3 +43,26 @@ IG_ACCESS_TOKEN = os.getenv("IG_ACCESS_TOKEN", "")
 # Carruseles en Instagram: "no" = se mandan por correo para subirlos a mano con canción (la API no tiene borradores)
 IG_CARRUSEL_AUTO = os.getenv("IG_CARRUSEL_AUTO", "si").lower() in ("1", "si", "sí", "true", "yes")
 IG_API = "https://graph.instagram.com/v23.0"
+
+SHOP_URL = os.getenv("SHOP_URL", "https://silberg3d.com")
+
+
+def _si(v: str) -> bool:
+    return v.strip().lower() in ("1", "si", "sí", "true", "yes")
+
+
+# YouTube Shorts. Hasta que Google apruebe la auditoría del proyecto, lo subido por la API queda bloqueado en
+# privado, así que no se sube nada hasta poner la variable YT_ACTIVO=si.
+YT_CLIENT_ID = os.getenv("YT_CLIENT_ID", "")
+YT_CLIENT_SECRET = os.getenv("YT_CLIENT_SECRET", "")
+YT_ACTIVO = _si(os.getenv("YT_ACTIVO", "no"))
+YT_PRIVACY = os.getenv("YT_PRIVACY", "public") or "public"  # public, unlisted o private
+
+# Pinterest (app con acceso Standard). Los Pins enlazan a SHOP_URL.
+PINTEREST_APP_ID = os.getenv("PINTEREST_APP_ID", "")
+PINTEREST_APP_SECRET = os.getenv("PINTEREST_APP_SECRET", "")
+PINTEREST_API = os.getenv("PINTEREST_API", "https://api.pinterest.com/v5").rstrip("/")
+PINTEREST_BOARD = os.getenv("PINTEREST_BOARD", "") or "Impresión 3D · trucos y filamento"
+PINTEREST_BOARD_ID = os.getenv("PINTEREST_BOARD_ID", "")
+PINTEREST_PORTADA_SEG = int(os.getenv("PINTEREST_PORTADA_SEG", "") or "2")  # fotograma de portada del Pin de vídeo
+PINTEREST_CARRUSELES = _si(os.getenv("PINTEREST_CARRUSELES", "si") or "si")  # los carruseles también como Pin

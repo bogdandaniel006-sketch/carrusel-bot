@@ -6,7 +6,7 @@ on:
         description: "Id del vídeo (remotion/src/videos/<id>.tsx y voz/guiones/<id>.json)"
         required: true
       modo:
-        description: "vista_previa = solo generar · publicar = TikTok (privado/borrador) + Reel en Instagram"
+        description: "vista_previa = solo generar · publicar = TikTok (privado/borrador) + Reel de Instagram + YouTube Shorts + Pinterest"
         type: choice
         options: [vista_previa, publicar]
         default: vista_previa
@@ -24,6 +24,14 @@ jobs:
       TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_ACTIVO: ${{ vars.YT_ACTIVO }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+      PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+      PINTEREST_BOARD: ${{ vars.PINTEREST_BOARD }}
+      PINTEREST_CARRUSELES: ${{ vars.PINTEREST_CARRUSELES }}
       PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
     steps:
       - uses: actions/checkout@v4
@@ -70,7 +78,7 @@ jobs:
         name: Enviar a TikTok
         run: python -m bot.main upload-video "remotion/out/$VIDEO.mp4" "voz/guiones/$VIDEO.json"
       - if: always() && inputs.modo == 'publicar'
-        run: git add data && (git diff --cached --quiet || git commit -m "Vídeo enviado a TikTok e Instagram"); git pull --rebase && git push
+        run: git add data && (git diff --cached --quiet || git commit -m "Vídeo enviado a TikTok, Instagram, YouTube y Pinterest"); git pull --rebase && git push
       - if: success() && inputs.modo == 'publicar'
         name: Avisar por email (correo + issue de GitHub)
         env:
@@ -86,6 +94,8 @@ jobs:
               echo "🎬 **Tienes un vídeo nuevo en la bandeja de TikTok** (borrador). Abre la app con la cuenta del bot → Bandeja de entrada → Notificaciones del sistema, pega el texto de abajo y publícalo."
             fi
             if [ -n "${{ steps.subir.outputs.ig_url }}" ]; then echo; echo "📸 Ya publicado en Instagram: ${{ steps.subir.outputs.ig_url }}"; fi
+            if [ -n "${{ steps.subir.outputs.yt_url }}" ]; then echo; echo "▶️ Ya en YouTube Shorts: ${{ steps.subir.outputs.yt_url }}"; fi
+            if [ -n "${{ steps.subir.outputs.pin_url }}" ]; then echo; echo "📌 Ya en Pinterest: ${{ steps.subir.outputs.pin_url }}"; fi
             echo
             echo "**Texto de la publicación:**"
             echo

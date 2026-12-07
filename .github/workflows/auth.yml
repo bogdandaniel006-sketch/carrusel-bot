@@ -1,7 +1,12 @@
-name: Autorizar TikTok
+name: Autorizar (TikTok, YouTube, Pinterest)
 on:
   workflow_dispatch:
     inputs:
+      red:
+        description: "Qué cuenta conectar"
+        type: choice
+        options: [tiktok, youtube, pinterest]
+        default: tiktok
       code:
         description: "Código de la página de callback (déjalo vacío para ver el enlace de autorización)"
         required: false
@@ -17,6 +22,14 @@ jobs:
       TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       TOKEN_KEY: ${{ secrets.TOKEN_KEY }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_ACTIVO: ${{ vars.YT_ACTIVO }}
+      YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+      PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+      PINTEREST_BOARD: ${{ vars.PINTEREST_BOARD }}
+      PINTEREST_CARRUSELES: ${{ vars.PINTEREST_CARRUSELES }}
       PAGES_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
     steps:
       - uses: actions/checkout@v4
@@ -29,10 +42,10 @@ jobs:
           git config user.name "carrusel-bot"
           git config user.email "carrusel-bot@users.noreply.github.com"
       - if: inputs.code == ''
-        run: python -m bot.main auth-url && git add -A && git commit -m "Enlace de autorización" && git push
+        run: python -m bot.main auth-url "${{ inputs.red }}" && git add -A && (git diff --cached --quiet || git commit -m "Enlace de autorización (${{ inputs.red }})"); git pull --rebase && git push
       - if: inputs.code != ''
-        run: python -m bot.main auth-code "$CODE"
+        run: python -m bot.main auth-code "$CODE" "${{ inputs.red }}"
         env:
           CODE: ${{ inputs.code }}
       - if: inputs.code != ''
-        run: git add -A && (git diff --cached --quiet || git commit -m "Token de TikTok guardado"); git pull --rebase && git push
+        run: git add -A && (git diff --cached --quiet || git commit -m "Token de ${{ inputs.red }} guardado"); git pull --rebase && git push

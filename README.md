@@ -1,4 +1,4 @@
-# carrusel-bot · carruseles automáticos para TikTok e Instagram
+# carrusel-bot · carruseles automáticos para TikTok, Instagram, YouTube Shorts y Pinterest
 
 Bot de **SILBERG (silberg3d.com)**, copia de lamina-bot con temática propia: carruseles con Gemini y vídeos animados con Remotion. Cada día a partir de las 17:30 (hora de Madrid):
 
@@ -30,9 +30,44 @@ Si falta TikTok o Instagram, el bot se salta esa red y sigue con la otra.
 | Métricas y aprendizaje | 2 veces al día | Estadísticas de TikTok e Instagram |
 | Informe semanal | Domingo | Resumen por email (issue) |
 | Vista previa (sin subir) | Manual | Carrusel de prueba en `docs/preview/` |
-| Autorizar TikTok | Manual, una vez | Conecta la cuenta de TikTok |
-| Hacer vídeo (Remotion + ElevenLabs) | Manual | Renderiza un vídeo de `remotion/src/videos/` y lo publica en TikTok + Reel de Instagram |
+| Autorizar (TikTok, YouTube, Pinterest) | Manual, una vez por red | Conecta la cuenta elegida en *red* |
+| Hacer vídeo (Remotion + ElevenLabs) | Manual | Renderiza un vídeo de `remotion/src/videos/` y lo publica en TikTok, Reel de Instagram, YouTube Shorts y Pinterest |
 
 ## Vídeos
 Datos curiosos y tips de impresión 3D en vídeo animado (mismo motor que lamina-bot). Cómo hacer uno nuevo:
 **`remotion/GUIA.md`**. Piezas nuevas para impresión 3D en `remotion/src/lib.tsx`: `Bobina` (SILBERG) e `Impresora3D`.
+
+## YouTube Shorts y Pinterest
+Los **vídeos** se suben también como **Short de YouTube** y como **Pin de vídeo en Pinterest**; los **carruseles**, como
+**Pin de carrusel**. Todos los Pins enlazan a silberg3d.com. Si una red no está conectada, el bot se la salta.
+
+### YouTube (una vez)
+1. [console.cloud.google.com](https://console.cloud.google.com) → proyecto nuevo → *APIs y servicios* → activa **YouTube Data API v3**.
+2. *Pantalla de consentimiento de OAuth*: tipo **Externo**, añade el permiso `youtube.upload` y pulsa **Publicar la app**
+   (pasarla a *En producción*). Si se queda en *Prueba*, el permiso caduca cada 7 días.
+3. *Credenciales* → *Crear ID de cliente de OAuth* → **Aplicación web**, con URI de redirección
+   `https://<usuario>.github.io/carrusel-bot/callback.html`. Guarda el ID y el secreto en los secretos `YT_CLIENT_ID` y `YT_CLIENT_SECRET`.
+4. Workflow **Autorizar** con red = `youtube` y sin código → abre `…/authorize.html`, entra con la cuenta del canal
+   (Google avisará de que la app no está verificada: *Configuración avanzada → Ir a…*), copia el código y vuelve a lanzar
+   **Autorizar** con red = `youtube` y el código.
+5. **Auditoría:** lo que se sube por la API desde un proyecto sin auditar queda **bloqueado en privado para siempre**.
+   Pide la auditoría en el [formulario de YouTube API Services](https://support.google.com/youtube/contact/yt_api_form)
+   (uso: «subir los vídeos de nuestra propia marca a nuestro propio canal»). Cuando la aprueben, crea la **variable**
+   `YT_ACTIVO` = `si` (Settings → Secrets and variables → Actions → *Variables*). Hasta entonces el bot no sube nada a YouTube.
+
+### Pinterest (una vez)
+1. Cuenta de **empresa** de Pinterest para SILBERG (con silberg3d.com verificada, mejor).
+2. [developers.pinterest.com](https://developers.pinterest.com) → *My apps* → *Connect app*, con política de privacidad
+   `https://<usuario>.github.io/carrusel-bot/privacy.html` y URI de redirección `…/callback.html`.
+   Guarda el App ID y el secreto en `PINTEREST_APP_ID` y `PINTEREST_APP_SECRET`.
+3. Workflow **Autorizar** con red = `pinterest` (igual que YouTube: primero sin código, luego con el código).
+4. Pide el acceso **Standard** (*Upgrade*) con un vídeo corto: el inicio de sesión con Pinterest y un Pin creándose.
+   Con acceso Trial los Pins solo los ves tú y los de vídeo no funcionan.
+
+### Variables opcionales
+| Variable | Por defecto | Para qué |
+|---|---|---|
+| `YT_ACTIVO` | `no` | `si` para subir a YouTube (tras la auditoría) |
+| `YT_PRIVACY` | `public` | `public`, `unlisted` o `private` |
+| `PINTEREST_BOARD` | `Impresión 3D · trucos y filamento` | Tablero de los Pins (se crea solo si no existe) |
+| `PINTEREST_CARRUSELES` | `si` | `no` para subir solo los vídeos a Pinterest |
