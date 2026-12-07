@@ -19,7 +19,7 @@
    "comments": 3,
    "shares": 3,
    "saves": 0,
-   "updated": "2026-12-06T20:53:20+00:00"
+   "updated": "2026-12-07T20:42:03+00:00"
   },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
   "status": "SEND_TO_USER_INBOX",
@@ -50,12 +50,12 @@
    "Funcionaba casi como las de casa: derretía plástico y construía la pieza capa a capa."
   ],
   "metrics": {
-   "views": 258,
+   "views": 259,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T20:53:20+00:00"
+   "updated": "2026-12-07T20:42:03+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
@@ -63,7 +63,7 @@
   "tiktok_id": "7714402226910858518",
   "url": "https://www.tiktok.com/@silberg3d/video/7714402226910858518?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 258,
+   "views": 259,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -87,12 +87,12 @@
    "Si la bobina pasa semanas fuera de su bolsa, se va cargando de agua."
   ],
   "metrics": {
-   "views": 285,
+   "views": 287,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T20:53:20+00:00"
+   "updated": "2026-12-07T20:42:03+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714750486141929494",
   "status": "SEND_TO_USER_INBOX",
@@ -100,7 +100,7 @@
   "tiktok_id": "7715085665490226454",
   "url": "https://www.tiktok.com/@silberg3d/video/7715085665490226454?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 285,
+   "views": 287,
    "likes": 3,
    "comments": 0,
    "shares": 0
@@ -124,12 +124,12 @@
    "Su empresa usaba luz ultravioleta para endurecer barnices sobre las mesas."
   ],
   "metrics": {
-   "views": 331,
-   "likes": 2,
+   "views": 338,
+   "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T20:53:20+00:00"
+   "updated": "2026-12-07T20:42:03+00:00"
   },
   "publish_id": "v_inbox_file~v2.7715492658252974102",
   "status": "SEND_TO_USER_INBOX",
@@ -139,8 +139,8 @@
   "tiktok_id": "7715899498425290006",
   "url": "https://www.tiktok.com/@silberg3d/video/7715899498425290006?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 331,
-   "likes": 2,
+   "views": 338,
+   "likes": 3,
    "comments": 0,
    "shares": 0
   },
@@ -161,12 +161,12 @@
   "scene": "paquete",
   "hook": "ahorro",
   "metrics": {
-   "views": 162,
-   "likes": 3,
+   "views": 323,
+   "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-06T20:53:20+00:00"
+   "updated": "2026-12-07T20:42:03+00:00"
   },
   "publish_id": "p_inbox_url~v2.7715862802937710614",
   "status": "SEND_TO_USER_INBOX",
@@ -176,8 +176,8 @@
   "tiktok_id": "7716254247158844694",
   "url": "https://www.tiktok.com/@silberg3d/video/7716254247158844694?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 162,
-   "likes": 3,
+   "views": 323,
+   "likes": 9,
    "comments": 0,
    "shares": 0
   }
@@ -196,11 +196,27 @@
    "La impresora hace primero las paredes y las capas de arriba y de abajo, que son macizas.",
    "Pero el interior lo rellena con una malla que a menudo ocupa solo un 15 o un 20 por ciento."
   ],
-  "metrics": null,
+  "metrics": {
+   "views": 67,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "updated": "2026-12-07T20:42:03+00:00"
+  },
   "publish_id": "v_inbox_file~v2.7716605772578228246",
   "status": "SEND_TO_USER_INBOX",
   "modo": "borrador",
   "ig_id": "18026245253944683",
-  "ig_url": "https://www.instagram.com/reel/Dgp54irh1ru/"
+  "ig_url": "https://www.instagram.com/reel/Dgp54irh1ru/",
+  "tiktok_id": "7716623078238801174",
+  "url": "https://www.tiktok.com/@silberg3d/video/7716623078238801174?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
+  "tiktok": {
+   "views": 67,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0
+  },
+  "instagram": {}
  }
 ]
