@@ -1,0 +1,676 @@
+{
+ "duracion": 49.505,
+ "frases": [
+  {
+   "texto": "¿Sabías que casi todas las piezas impresas en 3D están medio huecas por dentro?",
+   "desde": 0.0,
+   "hasta": 5.306,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.441
+    },
+    {
+     "p": "que",
+     "desde": 0.499,
+     "hasta": 0.58
+    },
+    {
+     "p": "casi",
+     "desde": 0.639,
+     "hasta": 0.871
+    },
+    {
+     "p": "todas",
+     "desde": 0.929,
+     "hasta": 1.184
+    },
+    {
+     "p": "las",
+     "desde": 1.242,
+     "hasta": 1.37
+    },
+    {
+     "p": "piezas",
+     "desde": 1.428,
+     "hasta": 1.73
+    },
+    {
+     "p": "impresas",
+     "desde": 1.8,
+     "hasta": 2.241
+    },
+    {
+     "p": "en",
+     "desde": 2.31,
+     "hasta": 2.368
+    },
+    {
+     "p": "3D",
+     "desde": 2.485,
+     "hasta": 2.74
+    },
+    {
+     "p": "están",
+     "desde": 3.228,
+     "hasta": 3.622
+    },
+    {
+     "p": "medio",
+     "desde": 3.704,
+     "hasta": 4.063
+    },
+    {
+     "p": "huecas",
+     "desde": 4.087,
+     "hasta": 4.481
+    },
+    {
+     "p": "por",
+     "desde": 4.528,
+     "hasta": 4.656
+    },
+    {
+     "p": "dentro?",
+     "desde": 4.725,
+     "hasta": 5.306
+    }
+   ]
+  },
+  {
+   "texto": "La impresora hace primero las paredes y las capas de arriba y de abajo, que son macizas.",
+   "desde": 6.362,
+   "hasta": 11.622,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 6.362,
+     "hasta": 6.455
+    },
+    {
+     "p": "impresora",
+     "desde": 6.478,
+     "hasta": 6.978
+    },
+    {
+     "p": "hace",
+     "desde": 7.024,
+     "hasta": 7.21
+    },
+    {
+     "p": "primero",
+     "desde": 7.268,
+     "hasta": 7.628
+    },
+    {
+     "p": "las",
+     "desde": 7.674,
+     "hasta": 7.814
+    },
+    {
+     "p": "paredes",
+     "desde": 7.872,
+     "hasta": 8.313
+    },
+    {
+     "p": "y",
+     "desde": 8.359,
+     "hasta": 8.394
+    },
+    {
+     "p": "las",
+     "desde": 8.452,
+     "hasta": 8.568
+    },
+    {
+     "p": "capas",
+     "desde": 8.626,
+     "hasta": 8.893
+    },
+    {
+     "p": "de",
+     "desde": 8.94,
+     "hasta": 9.009
+    },
+    {
+     "p": "arriba",
+     "desde": 9.056,
+     "hasta": 9.392
+    },
+    {
+     "p": "y",
+     "desde": 9.439,
+     "hasta": 9.474
+    },
+    {
+     "p": "de",
+     "desde": 9.543,
+     "hasta": 9.59
+    },
+    {
+     "p": "abajo,",
+     "desde": 9.625,
+     "hasta": 10.205
+    },
+    {
+     "p": "que",
+     "desde": 10.472,
+     "hasta": 10.577
+    },
+    {
+     "p": "son",
+     "desde": 10.635,
+     "hasta": 10.762
+    },
+    {
+     "p": "macizas.",
+     "desde": 10.809,
+     "hasta": 11.622
+    }
+   ]
+  },
+  {
+   "texto": "Pero el interior lo rellena con una malla que a menudo ocupa solo un 15 o un 20 por ciento.",
+   "desde": 11.935,
+   "hasta": 18.239,
+   "palabras": [
+    {
+     "p": "Pero",
+     "desde": 11.935,
+     "hasta": 12.202
+    },
+    {
+     "p": "el",
+     "desde": 12.26,
+     "hasta": 12.33
+    },
+    {
+     "p": "interior",
+     "desde": 12.411,
+     "hasta": 12.945
+    },
+    {
+     "p": "lo",
+     "desde": 13.433,
+     "hasta": 13.584
+    },
+    {
+     "p": "rellena",
+     "desde": 13.677,
+     "hasta": 14.025
+    },
+    {
+     "p": "con",
+     "desde": 14.071,
+     "hasta": 14.211
+    },
+    {
+     "p": "una",
+     "desde": 14.28,
+     "hasta": 14.408
+    },
+    {
+     "p": "malla",
+     "desde": 14.478,
+     "hasta": 14.733
+    },
+    {
+     "p": "que",
+     "desde": 14.803,
+     "hasta": 14.907
+    },
+    {
+     "p": "a",
+     "desde": 14.942,
+     "hasta": 14.965
+    },
+    {
+     "p": "menudo",
+     "desde": 15.012,
+     "hasta": 15.36
+    },
+    {
+     "p": "ocupa",
+     "desde": 15.406,
+     "hasta": 15.743
+    },
+    {
+     "p": "solo",
+     "desde": 15.801,
+     "hasta": 16.033
+    },
+    {
+     "p": "un",
+     "desde": 16.08,
+     "hasta": 16.149
+    },
+    {
+     "p": "15",
+     "desde": 16.242,
+     "hasta": 16.521
+    },
+    {
+     "p": "o",
+     "desde": 16.753,
+     "hasta": 16.869
+    },
+    {
+     "p": "un",
+     "desde": 16.95,
+     "hasta": 17.055
+    },
+    {
+     "p": "20",
+     "desde": 17.113,
+     "hasta": 17.392
+    },
+    {
+     "p": "por",
+     "desde": 17.508,
+     "hasta": 17.635
+    },
+    {
+     "p": "ciento.",
+     "desde": 17.682,
+     "hasta": 18.239
+    }
+   ]
+  },
+  {
+   "texto": "Esa malla puede ser una rejilla, un giroide o un panal, como los hexágonos de una colmena.",
+   "desde": 18.599,
+   "hasta": 24.845,
+   "palabras": [
+    {
+     "p": "Esa",
+     "desde": 18.599,
+     "hasta": 18.831
+    },
+    {
+     "p": "malla",
+     "desde": 18.889,
+     "hasta": 19.156
+    },
+    {
+     "p": "puede",
+     "desde": 19.214,
+     "hasta": 19.481
+    },
+    {
+     "p": "ser",
+     "desde": 19.539,
+     "hasta": 19.725
+    },
+    {
+     "p": "una",
+     "desde": 19.795,
+     "hasta": 19.934
+    },
+    {
+     "p": "rejilla,",
+     "desde": 20.004,
+     "hasta": 20.642
+    },
+    {
+     "p": "un",
+     "desde": 20.84,
+     "hasta": 20.967
+    },
+    {
+     "p": "giroide",
+     "desde": 21.025,
+     "hasta": 21.664
+    },
+    {
+     "p": "o",
+     "desde": 21.896,
+     "hasta": 21.954
+    },
+    {
+     "p": "un",
+     "desde": 22.012,
+     "hasta": 22.082
+    },
+    {
+     "p": "panal,",
+     "desde": 22.152,
+     "hasta": 22.721
+    },
+    {
+     "p": "como",
+     "desde": 22.86,
+     "hasta": 23.069
+    },
+    {
+     "p": "los",
+     "desde": 23.104,
+     "hasta": 23.231
+    },
+    {
+     "p": "hexágonos",
+     "desde": 23.278,
+     "hasta": 23.87
+    },
+    {
+     "p": "de",
+     "desde": 23.916,
+     "hasta": 23.986
+    },
+    {
+     "p": "una",
+     "desde": 24.067,
+     "hasta": 24.218
+    },
+    {
+     "p": "colmena.",
+     "desde": 24.276,
+     "hasta": 24.845
+    }
+   ]
+  },
+  {
+   "texto": "Y aquí está el truco: casi toda la resistencia la dan las paredes, no el relleno.",
+   "desde": 25.205,
+   "hasta": 31.126,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 25.205,
+     "hasta": 25.298
+    },
+    {
+     "p": "aquí",
+     "desde": 25.414,
+     "hasta": 25.646
+    },
+    {
+     "p": "está",
+     "desde": 25.693,
+     "hasta": 25.89
+    },
+    {
+     "p": "el",
+     "desde": 25.96,
+     "hasta": 26.029
+    },
+    {
+     "p": "truco:",
+     "desde": 26.111,
+     "hasta": 26.703
+    },
+    {
+     "p": "casi",
+     "desde": 27.121,
+     "hasta": 27.446
+    },
+    {
+     "p": "toda",
+     "desde": 27.527,
+     "hasta": 27.783
+    },
+    {
+     "p": "la",
+     "desde": 27.829,
+     "hasta": 27.899
+    },
+    {
+     "p": "resistencia",
+     "desde": 27.968,
+     "hasta": 28.781
+    },
+    {
+     "p": "la",
+     "desde": 28.827,
+     "hasta": 28.909
+    },
+    {
+     "p": "dan",
+     "desde": 28.955,
+     "hasta": 29.106
+    },
+    {
+     "p": "las",
+     "desde": 29.176,
+     "hasta": 29.315
+    },
+    {
+     "p": "paredes,",
+     "desde": 29.373,
+     "hasta": 29.988
+    },
+    {
+     "p": "no",
+     "desde": 30.186,
+     "hasta": 30.29
+    },
+    {
+     "p": "el",
+     "desde": 30.36,
+     "hasta": 30.43
+    },
+    {
+     "p": "relleno.",
+     "desde": 30.522,
+     "hasta": 31.126
+    }
+   ]
+  },
+  {
+   "texto": "Así ahorras plástico y horas de impresión, y la pieza pesa mucho menos.",
+   "desde": 31.358,
+   "hasta": 36.246,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 31.358,
+     "hasta": 31.649
+    },
+    {
+     "p": "ahorras",
+     "desde": 31.73,
+     "hasta": 32.113
+    },
+    {
+     "p": "plástico",
+     "desde": 32.171,
+     "hasta": 32.751
+    },
+    {
+     "p": "y",
+     "desde": 33.018,
+     "hasta": 33.111
+    },
+    {
+     "p": "horas",
+     "desde": 33.158,
+     "hasta": 33.413
+    },
+    {
+     "p": "de",
+     "desde": 33.46,
+     "hasta": 33.506
+    },
+    {
+     "p": "impresión,",
+     "desde": 33.552,
+     "hasta": 34.272
+    },
+    {
+     "p": "y",
+     "desde": 34.47,
+     "hasta": 34.539
+    },
+    {
+     "p": "la",
+     "desde": 34.621,
+     "hasta": 34.69
+    },
+    {
+     "p": "pieza",
+     "desde": 34.737,
+     "hasta": 35.015
+    },
+    {
+     "p": "pesa",
+     "desde": 35.085,
+     "hasta": 35.34
+    },
+    {
+     "p": "mucho",
+     "desde": 35.387,
+     "hasta": 35.677
+    },
+    {
+     "p": "menos.",
+     "desde": 35.712,
+     "hasta": 36.246
+    }
+   ]
+  },
+  {
+   "texto": "Y con el filamento que ahorras, imprimes más: en silberg3d.com tienes PLA de un kilo a 8,99 €.",
+   "desde": 36.664,
+   "hasta": 46.532,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 36.664,
+     "hasta": 36.745
+    },
+    {
+     "p": "con",
+     "desde": 36.838,
+     "hasta": 36.966
+    },
+    {
+     "p": "el",
+     "desde": 37.012,
+     "hasta": 37.07
+    },
+    {
+     "p": "filamento",
+     "desde": 37.128,
+     "hasta": 37.593
+    },
+    {
+     "p": "que",
+     "desde": 37.639,
+     "hasta": 37.72
+    },
+    {
+     "p": "ahorras,",
+     "desde": 37.767,
+     "hasta": 38.382
+    },
+    {
+     "p": "imprimes",
+     "desde": 38.58,
+     "hasta": 39.09
+    },
+    {
+     "p": "más:",
+     "desde": 39.16,
+     "hasta": 39.59
+    },
+    {
+     "p": "en",
+     "desde": 39.857,
+     "hasta": 40.008
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 40.124,
+     "hasta": 41.877
+    },
+    {
+     "p": "tienes",
+     "desde": 42.109,
+     "hasta": 42.469
+    },
+    {
+     "p": "PLA",
+     "desde": 42.666,
+     "hasta": 43.131
+    },
+    {
+     "p": "de",
+     "desde": 43.247,
+     "hasta": 43.34
+    },
+    {
+     "p": "un",
+     "desde": 43.421,
+     "hasta": 43.491
+    },
+    {
+     "p": "kilo",
+     "desde": 43.56,
+     "hasta": 43.932
+    },
+    {
+     "p": "a",
+     "desde": 44.094,
+     "hasta": 44.176
+    },
+    {
+     "p": "8,99",
+     "desde": 44.338,
+     "hasta": 45.859
+    },
+    {
+     "p": "€.",
+     "desde": 46.022,
+     "hasta": 46.532
+    }
+   ]
+  },
+  {
+   "texto": "Y tu pedido sale preparado en 72 horas.",
+   "desde": 46.846,
+   "hasta": 49.505,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 46.846,
+     "hasta": 46.927
+    },
+    {
+     "p": "tu",
+     "desde": 47.008,
+     "hasta": 47.078
+    },
+    {
+     "p": "pedido",
+     "desde": 47.125,
+     "hasta": 47.45
+    },
+    {
+     "p": "sale",
+     "desde": 47.496,
+     "hasta": 47.693
+    },
+    {
+     "p": "preparado",
+     "desde": 47.728,
+     "hasta": 48.169
+    },
+    {
+     "p": "en",
+     "desde": 48.204,
+     "hasta": 48.262
+    },
+    {
+     "p": "72",
+     "desde": 48.332,
+     "hasta": 48.878
+    },
+    {
+     "p": "horas.",
+     "desde": 48.936,
+     "hasta": 49.505
+    }
+   ]
+  }
+ ]
+}
