@@ -1,0 +1,586 @@
+{
+ "duracion": 43.281,
+ "frases": [
+  {
+   "texto": "¿Sabías que tu impresora 3D desciende de una máquina que se imprimía a sí misma?",
+   "desde": 0.0,
+   "hasta": 4.841,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.488
+    },
+    {
+     "p": "que",
+     "desde": 0.557,
+     "hasta": 0.627
+    },
+    {
+     "p": "tu",
+     "desde": 0.685,
+     "hasta": 0.755
+    },
+    {
+     "p": "impresora",
+     "desde": 0.801,
+     "hasta": 1.3
+    },
+    {
+     "p": "3D",
+     "desde": 1.382,
+     "hasta": 1.637
+    },
+    {
+     "p": "desciende",
+     "desde": 1.904,
+     "hasta": 2.461
+    },
+    {
+     "p": "de",
+     "desde": 2.519,
+     "hasta": 2.589
+    },
+    {
+     "p": "una",
+     "desde": 2.659,
+     "hasta": 2.81
+    },
+    {
+     "p": "máquina",
+     "desde": 2.868,
+     "hasta": 3.239
+    },
+    {
+     "p": "que",
+     "desde": 3.286,
+     "hasta": 3.367
+    },
+    {
+     "p": "se",
+     "desde": 3.425,
+     "hasta": 3.495
+    },
+    {
+     "p": "imprimía",
+     "desde": 3.541,
+     "hasta": 4.075
+    },
+    {
+     "p": "a",
+     "desde": 4.11,
+     "hasta": 4.133
+    },
+    {
+     "p": "sí",
+     "desde": 4.203,
+     "hasta": 4.296
+    },
+    {
+     "p": "misma?",
+     "desde": 4.354,
+     "hasta": 4.841
+    }
+   ]
+  },
+  {
+   "texto": "En 2005, Adrian Bowyer, profesor de la Universidad de Bath, tuvo una idea loca.",
+   "desde": 5.329,
+   "hasta": 11.204,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 5.329,
+     "hasta": 5.492
+    },
+    {
+     "p": "2005,",
+     "desde": 5.55,
+     "hasta": 6.351
+    },
+    {
+     "p": "Adrian",
+     "desde": 6.513,
+     "hasta": 6.92
+    },
+    {
+     "p": "Bowyer,",
+     "desde": 6.978,
+     "hasta": 7.605
+    },
+    {
+     "p": "profesor",
+     "desde": 7.767,
+     "hasta": 8.208
+    },
+    {
+     "p": "de",
+     "desde": 8.29,
+     "hasta": 8.336
+    },
+    {
+     "p": "la",
+     "desde": 8.382,
+     "hasta": 8.452
+    },
+    {
+     "p": "Universidad",
+     "desde": 8.51,
+     "hasta": 9.137
+    },
+    {
+     "p": "de",
+     "desde": 9.16,
+     "hasta": 9.218
+    },
+    {
+     "p": "Bath,",
+     "desde": 9.276,
+     "hasta": 9.671
+    },
+    {
+     "p": "tuvo",
+     "desde": 9.868,
+     "hasta": 10.147
+    },
+    {
+     "p": "una",
+     "desde": 10.217,
+     "hasta": 10.356
+    },
+    {
+     "p": "idea",
+     "desde": 10.391,
+     "hasta": 10.646
+    },
+    {
+     "p": "loca.",
+     "desde": 10.693,
+     "hasta": 11.204
+    }
+   ]
+  },
+  {
+   "texto": "Una impresora capaz de fabricar la mayoría de sus propias piezas de plástico.",
+   "desde": 11.471,
+   "hasta": 15.847,
+   "palabras": [
+    {
+     "p": "Una",
+     "desde": 11.471,
+     "hasta": 11.68
+    },
+    {
+     "p": "impresora",
+     "desde": 11.714,
+     "hasta": 12.249
+    },
+    {
+     "p": "capaz",
+     "desde": 12.307,
+     "hasta": 12.62
+    },
+    {
+     "p": "de",
+     "desde": 12.655,
+     "hasta": 12.713
+    },
+    {
+     "p": "fabricar",
+     "desde": 12.783,
+     "hasta": 13.27
+    },
+    {
+     "p": "la",
+     "desde": 13.34,
+     "hasta": 13.41
+    },
+    {
+     "p": "mayoría",
+     "desde": 13.456,
+     "hasta": 13.851
+    },
+    {
+     "p": "de",
+     "desde": 13.909,
+     "hasta": 13.978
+    },
+    {
+     "p": "sus",
+     "desde": 14.025,
+     "hasta": 14.222
+    },
+    {
+     "p": "propias",
+     "desde": 14.28,
+     "hasta": 14.652
+    },
+    {
+     "p": "piezas",
+     "desde": 14.71,
+     "hasta": 15.058
+    },
+    {
+     "p": "de",
+     "desde": 15.116,
+     "hasta": 15.174
+    },
+    {
+     "p": "plástico.",
+     "desde": 15.22,
+     "hasta": 15.847
+    }
+   ]
+  },
+  {
+   "texto": "La llamó RepRap, y compartió todos sus planos gratis en internet.",
+   "desde": 16.265,
+   "hasta": 21.165,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 16.265,
+     "hasta": 16.404
+    },
+    {
+     "p": "llamó",
+     "desde": 16.428,
+     "hasta": 16.764
+    },
+    {
+     "p": "RepRap,",
+     "desde": 17.078,
+     "hasta": 17.937
+    },
+    {
+     "p": "y",
+     "desde": 18.076,
+     "hasta": 18.146
+    },
+    {
+     "p": "compartió",
+     "desde": 18.227,
+     "hasta": 18.715
+    },
+    {
+     "p": "todos",
+     "desde": 18.831,
+     "hasta": 19.168
+    },
+    {
+     "p": "sus",
+     "desde": 19.191,
+     "hasta": 19.4
+    },
+    {
+     "p": "planos",
+     "desde": 19.458,
+     "hasta": 19.818
+    },
+    {
+     "p": "gratis",
+     "desde": 19.876,
+     "hasta": 20.271
+    },
+    {
+     "p": "en",
+     "desde": 20.34,
+     "hasta": 20.398
+    },
+    {
+     "p": "internet.",
+     "desde": 20.468,
+     "hasta": 21.165
+    }
+   ]
+  },
+  {
+   "texto": "En 2008, una RepRap imprimió las piezas de su primera hija.",
+   "desde": 21.745,
+   "hasta": 26.679,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 21.745,
+     "hasta": 21.931
+    },
+    {
+     "p": "2008,",
+     "desde": 22.012,
+     "hasta": 22.767
+    },
+    {
+     "p": "una",
+     "desde": 23.034,
+     "hasta": 23.231
+    },
+    {
+     "p": "RepRap",
+     "desde": 23.347,
+     "hasta": 23.835
+    },
+    {
+     "p": "imprimió",
+     "desde": 24.253,
+     "hasta": 24.787
+    },
+    {
+     "p": "las",
+     "desde": 24.845,
+     "hasta": 24.961
+    },
+    {
+     "p": "piezas",
+     "desde": 25.019,
+     "hasta": 25.379
+    },
+    {
+     "p": "de",
+     "desde": 25.449,
+     "hasta": 25.53
+    },
+    {
+     "p": "su",
+     "desde": 25.576,
+     "hasta": 25.704
+    },
+    {
+     "p": "primera",
+     "desde": 25.762,
+     "hasta": 26.157
+    },
+    {
+     "p": "hija.",
+     "desde": 26.192,
+     "hasta": 26.679
+    }
+   ]
+  },
+  {
+   "texto": "Mientras tanto, en 2009 caducó la patente de la impresión con filamento fundido.",
+   "desde": 27.167,
+   "hasta": 32.136,
+   "palabras": [
+    {
+     "p": "Mientras",
+     "desde": 27.167,
+     "hasta": 27.55
+    },
+    {
+     "p": "tanto,",
+     "desde": 27.597,
+     "hasta": 27.968
+    },
+    {
+     "p": "en",
+     "desde": 27.991,
+     "hasta": 28.049
+    },
+    {
+     "p": "2009",
+     "desde": 28.131,
+     "hasta": 28.699
+    },
+    {
+     "p": "caducó",
+     "desde": 29.117,
+     "hasta": 29.512
+    },
+    {
+     "p": "la",
+     "desde": 29.57,
+     "hasta": 29.628
+    },
+    {
+     "p": "patente",
+     "desde": 29.675,
+     "hasta": 30.093
+    },
+    {
+     "p": "de",
+     "desde": 30.139,
+     "hasta": 30.209
+    },
+    {
+     "p": "la",
+     "desde": 30.244,
+     "hasta": 30.29
+    },
+    {
+     "p": "impresión",
+     "desde": 30.325,
+     "hasta": 30.789
+    },
+    {
+     "p": "con",
+     "desde": 30.836,
+     "hasta": 30.952
+    },
+    {
+     "p": "filamento",
+     "desde": 31.01,
+     "hasta": 31.474
+    },
+    {
+     "p": "fundido.",
+     "desde": 31.521,
+     "hasta": 32.136
+    }
+   ]
+  },
+  {
+   "texto": "Miles de makers copiaron y mejoraron esas máquinas, y los precios se desplomaron.",
+   "desde": 32.716,
+   "hasta": 37.836,
+   "palabras": [
+    {
+     "p": "Miles",
+     "desde": 32.716,
+     "hasta": 33.088
+    },
+    {
+     "p": "de",
+     "desde": 33.146,
+     "hasta": 33.204
+    },
+    {
+     "p": "makers",
+     "desde": 33.262,
+     "hasta": 33.68
+    },
+    {
+     "p": "copiaron",
+     "desde": 33.761,
+     "hasta": 34.249
+    },
+    {
+     "p": "y",
+     "desde": 34.295,
+     "hasta": 34.319
+    },
+    {
+     "p": "mejoraron",
+     "desde": 34.365,
+     "hasta": 34.864
+    },
+    {
+     "p": "esas",
+     "desde": 34.934,
+     "hasta": 35.143
+    },
+    {
+     "p": "máquinas,",
+     "desde": 35.201,
+     "hasta": 35.758
+    },
+    {
+     "p": "y",
+     "desde": 35.921,
+     "hasta": 35.99
+    },
+    {
+     "p": "los",
+     "desde": 36.06,
+     "hasta": 36.211
+    },
+    {
+     "p": "precios",
+     "desde": 36.269,
+     "hasta": 36.722
+    },
+    {
+     "p": "se",
+     "desde": 36.861,
+     "hasta": 37.0
+    },
+    {
+     "p": "desplomaron.",
+     "desde": 37.082,
+     "hasta": 37.836
+    }
+   ]
+  },
+  {
+   "texto": "Por eso hoy puedes tener en casa una impresora 3D que cabe en tu escritorio.",
+   "desde": 38.196,
+   "hasta": 43.281,
+   "palabras": [
+    {
+     "p": "Por",
+     "desde": 38.196,
+     "hasta": 38.37
+    },
+    {
+     "p": "eso",
+     "desde": 38.428,
+     "hasta": 38.719
+    },
+    {
+     "p": "hoy",
+     "desde": 38.765,
+     "hasta": 39.021
+    },
+    {
+     "p": "puedes",
+     "desde": 39.113,
+     "hasta": 39.45
+    },
+    {
+     "p": "tener",
+     "desde": 39.508,
+     "hasta": 39.764
+    },
+    {
+     "p": "en",
+     "desde": 39.81,
+     "hasta": 39.868
+    },
+    {
+     "p": "casa",
+     "desde": 39.926,
+     "hasta": 40.158
+    },
+    {
+     "p": "una",
+     "desde": 40.228,
+     "hasta": 40.367
+    },
+    {
+     "p": "impresora",
+     "desde": 40.414,
+     "hasta": 40.994
+    },
+    {
+     "p": "3D",
+     "desde": 41.11,
+     "hasta": 41.389
+    },
+    {
+     "p": "que",
+     "desde": 41.702,
+     "hasta": 41.83
+    },
+    {
+     "p": "cabe",
+     "desde": 41.888,
+     "hasta": 42.12
+    },
+    {
+     "p": "en",
+     "desde": 42.144,
+     "hasta": 42.202
+    },
+    {
+     "p": "tu",
+     "desde": 42.26,
+     "hasta": 42.341
+    },
+    {
+     "p": "escritorio.",
+     "desde": 42.376,
+     "hasta": 43.281
+    }
+   ]
+  }
+ ]
+}
