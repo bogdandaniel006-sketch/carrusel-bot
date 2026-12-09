@@ -52,3 +52,4 @@ con **silberg3d.com** sale sola en todos.
 - secar_filamento · (conectado con SILBERG) tip: el filamento (sobre todo PETG) absorbe humedad; en la boquilla el agua hierve → chasquidos, burbujas, hilos; secarlo y guardarlo con gel de sílice
 - primera_impresion_3d · (historia pura) 1983: Chuck Hull endurece resina con luz UV capa a capa y la primera pieza es una pequeña taza; estereolitografía, patente 1986 y formato STL
 - relleno_interior · (conectado con SILBERG) tip: las piezas impresas van casi huecas; paredes y capas superior/inferior macizas, interior con malla del 15-20 % (rejilla, giroide, panal); la resistencia la dan sobre todo las paredes; ahorro de plástico, tiempo y peso
+- reprap_autorreplicante · (historia pura) 2005: Adrian Bowyer (Univ. de Bath) crea RepRap, impresora que fabrica la mayoría de sus piezas de plástico, planos libres; 2008 primera «hija»; 2009 caduca la patente FDM → makers, precios bajan, impresora en casa

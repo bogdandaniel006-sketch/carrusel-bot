@@ -8,5 +8,6 @@ import { impresion_espacio } from "./impresion_espacio";
 import { secar_filamento } from "./secar_filamento";
 import { primera_impresion_3d } from "./primera_impresion_3d";
 import { relleno_interior } from "./relleno_interior";
+import { reprap_autorreplicante } from "./reprap_autorreplicante";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior, reprap_autorreplicante];
