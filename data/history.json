@@ -14,19 +14,19 @@
   "scene": "salon_noche",
   "hook": "humor",
   "metrics": {
-   "views": 1370,
+   "views": 1371,
    "likes": 20,
    "comments": 3,
    "shares": 3,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
   "status": "SEND_TO_USER_INBOX",
   "tiktok_id": "7714395703811869974",
   "url": "https://www.tiktok.com/@silberg3d/video/7714395703811869974?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 1370,
+   "views": 1371,
    "likes": 20,
    "comments": 3,
    "shares": 3
@@ -55,7 +55,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
@@ -92,7 +92,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714750486141929494",
   "status": "SEND_TO_USER_INBOX",
@@ -129,7 +129,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "v_inbox_file~v2.7715492658252974102",
   "status": "SEND_TO_USER_INBOX",
@@ -161,12 +161,12 @@
   "scene": "paquete",
   "hook": "ahorro",
   "metrics": {
-   "views": 341,
+   "views": 342,
    "likes": 11,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "p_inbox_url~v2.7715862802937710614",
   "status": "SEND_TO_USER_INBOX",
@@ -176,7 +176,7 @@
   "tiktok_id": "7716254247158844694",
   "url": "https://www.tiktok.com/@silberg3d/video/7716254247158844694?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 341,
+   "views": 342,
    "likes": 11,
    "comments": 0,
    "shares": 0
@@ -202,7 +202,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "v_inbox_file~v2.7716605772578228246",
   "status": "SEND_TO_USER_INBOX",
@@ -234,12 +234,12 @@
    "Una impresora capaz de fabricar la mayoría de sus propias piezas de plástico."
   ],
   "metrics": {
-   "views": 274,
-   "likes": 4,
+   "views": 348,
+   "likes": 5,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-09T22:19:25+00:00"
+   "updated": "2026-12-10T03:34:33+00:00"
   },
   "publish_id": "v_inbox_file~v2.7717348035667413014",
   "status": "SEND_TO_USER_INBOX",
@@ -249,8 +249,8 @@
   "tiktok_id": "7717360608156421398",
   "url": "https://www.tiktok.com/@silberg3d/video/7717360608156421398?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 274,
-   "likes": 4,
+   "views": 348,
+   "likes": 5,
    "comments": 0,
    "shares": 0
   },
