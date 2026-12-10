@@ -14,19 +14,19 @@
   "scene": "salon_noche",
   "hook": "humor",
   "metrics": {
-   "views": 1371,
+   "views": 1373,
    "likes": 20,
    "comments": 3,
    "shares": 3,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "p_inbox_url~v2.7714394621564143638",
   "status": "SEND_TO_USER_INBOX",
   "tiktok_id": "7714395703811869974",
   "url": "https://www.tiktok.com/@silberg3d/video/7714395703811869974?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 1371,
+   "views": 1373,
    "likes": 20,
    "comments": 3,
    "shares": 3
@@ -55,7 +55,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714395162721437718",
   "status": "SEND_TO_USER_INBOX",
@@ -92,7 +92,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "v_inbox_file~v2.7714750486141929494",
   "status": "SEND_TO_USER_INBOX",
@@ -129,7 +129,7 @@
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "v_inbox_file~v2.7715492658252974102",
   "status": "SEND_TO_USER_INBOX",
@@ -161,12 +161,12 @@
   "scene": "paquete",
   "hook": "ahorro",
   "metrics": {
-   "views": 342,
-   "likes": 11,
+   "views": 347,
+   "likes": 12,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "p_inbox_url~v2.7715862802937710614",
   "status": "SEND_TO_USER_INBOX",
@@ -176,8 +176,8 @@
   "tiktok_id": "7716254247158844694",
   "url": "https://www.tiktok.com/@silberg3d/video/7716254247158844694?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 342,
-   "likes": 11,
+   "views": 347,
+   "likes": 12,
    "comments": 0,
    "shares": 0
   }
@@ -197,12 +197,12 @@
    "Pero el interior lo rellena con una malla que a menudo ocupa solo un 15 o un 20 por ciento."
   ],
   "metrics": {
-   "views": 126,
+   "views": 127,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "v_inbox_file~v2.7716605772578228246",
   "status": "SEND_TO_USER_INBOX",
@@ -212,7 +212,7 @@
   "tiktok_id": "7716623078238801174",
   "url": "https://www.tiktok.com/@silberg3d/video/7716623078238801174?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 126,
+   "views": 127,
    "likes": 2,
    "comments": 0,
    "shares": 0
@@ -234,12 +234,12 @@
    "Una impresora capaz de fabricar la mayoría de sus propias piezas de plástico."
   ],
   "metrics": {
-   "views": 348,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0,
+   "views": 587,
+   "likes": 10,
+   "comments": 1,
+   "shares": 1,
    "saves": 0,
-   "updated": "2026-12-10T03:34:33+00:00"
+   "updated": "2026-12-10T23:59:13+00:00"
   },
   "publish_id": "v_inbox_file~v2.7717348035667413014",
   "status": "SEND_TO_USER_INBOX",
@@ -249,10 +249,10 @@
   "tiktok_id": "7717360608156421398",
   "url": "https://www.tiktok.com/@silberg3d/video/7717360608156421398?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
   "tiktok": {
-   "views": 348,
-   "likes": 5,
-   "comments": 0,
-   "shares": 0
+   "views": 587,
+   "likes": 10,
+   "comments": 1,
+   "shares": 1
   },
   "instagram": {}
  },
@@ -270,10 +270,26 @@
   "format": "pla_vs_petg",
   "scene": "salon_noche",
   "hook": "ahorro",
-  "metrics": null,
+  "metrics": {
+   "views": 233,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "updated": "2026-12-10T23:59:13+00:00"
+  },
   "publish_id": "p_inbox_url~v2.7717718781179037718",
   "status": "SEND_TO_USER_INBOX",
   "ig_id": "17940269280420120",
-  "ig_url": "https://www.instagram.com/p/DgxoBFYj5DH/"
+  "ig_url": "https://www.instagram.com/p/DgxoBFYj5DH/",
+  "tiktok_id": "7717725132688477462",
+  "url": "https://www.tiktok.com/@silberg3d/video/7717725132688477462?utm_campaign=tt4d_open_api&utm_source=sbawgx1k9g3f7inzyc",
+  "tiktok": {
+   "views": 233,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  },
+  "instagram": {}
  }
 ]
