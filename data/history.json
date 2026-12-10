@@ -255,5 +255,25 @@
    "shares": 0
   },
   "instagram": {}
+ },
+ {
+  "id": "20261210-1748",
+  "local_date": "2026-12-10",
+  "created_at": "2026-12-10T16:49:12+00:00",
+  "texts": [
+   "¿Tiras dinero eligiendo mal tu filamento? 💸🤔",
+   "PLA a 8,99 €: el más fácil para figuras y prototipos. Se ablanda con calor. 🎯",
+   "PETG a 7,99 €: resistente y aguanta temperatura. Ambos en silberg3d.com para ahorrar. 💰"
+  ],
+  "title": "¿PLA o PETG para gastar menos? 🤔💸",
+  "caption": "Ahorra eligiendo el filamento justo para cada proyecto sin pagar de más. Consigue tu PLA y PETG desde 7,99 € en silberg3d.com #impresion3d #impresora3d #filamento #maker #pla",
+  "format": "pla_vs_petg",
+  "scene": "salon_noche",
+  "hook": "ahorro",
+  "metrics": null,
+  "publish_id": "p_inbox_url~v2.7717718781179037718",
+  "status": "SEND_TO_USER_INBOX",
+  "ig_id": "17940269280420120",
+  "ig_url": "https://www.instagram.com/p/DgxoBFYj5DH/"
  }
 ]
