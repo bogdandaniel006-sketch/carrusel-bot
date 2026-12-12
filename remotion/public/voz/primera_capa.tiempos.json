@@ -1,0 +1,621 @@
+{
+ "duracion": 43.422,
+ "frases": [
+  {
+   "texto": "¿Sabías que una impresión 3D se gana o se pierde en la primera capa?",
+   "desde": 0.0,
+   "hasta": 4.389,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.522
+    },
+    {
+     "p": "que",
+     "desde": 0.58,
+     "hasta": 0.65
+    },
+    {
+     "p": "una",
+     "desde": 0.708,
+     "hasta": 0.824
+    },
+    {
+     "p": "impresión",
+     "desde": 0.848,
+     "hasta": 1.312
+    },
+    {
+     "p": "3D",
+     "desde": 1.393,
+     "hasta": 1.718
+    },
+    {
+     "p": "se",
+     "desde": 2.136,
+     "hasta": 2.345
+    },
+    {
+     "p": "gana",
+     "desde": 2.392,
+     "hasta": 2.624
+    },
+    {
+     "p": "o",
+     "desde": 2.67,
+     "hasta": 2.694
+    },
+    {
+     "p": "se",
+     "desde": 2.752,
+     "hasta": 2.856
+    },
+    {
+     "p": "pierde",
+     "desde": 2.902,
+     "hasta": 3.216
+    },
+    {
+     "p": "en",
+     "desde": 3.239,
+     "hasta": 3.286
+    },
+    {
+     "p": "la",
+     "desde": 3.367,
+     "hasta": 3.448
+    },
+    {
+     "p": "primera",
+     "desde": 3.495,
+     "hasta": 3.866
+    },
+    {
+     "p": "capa?",
+     "desde": 3.913,
+     "hasta": 4.389
+    }
+   ]
+  },
+  {
+   "texto": "Si la boquilla está muy alta, el plástico cae redondo y no se pega.",
+   "desde": 4.807,
+   "hasta": 8.986,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 4.807,
+     "hasta": 4.934
+    },
+    {
+     "p": "la",
+     "desde": 4.992,
+     "hasta": 5.05
+    },
+    {
+     "p": "boquilla",
+     "desde": 5.085,
+     "hasta": 5.445
+    },
+    {
+     "p": "está",
+     "desde": 5.503,
+     "hasta": 5.724
+    },
+    {
+     "p": "muy",
+     "desde": 5.793,
+     "hasta": 6.026
+    },
+    {
+     "p": "alta,",
+     "desde": 6.084,
+     "hasta": 6.536
+    },
+    {
+     "p": "el",
+     "desde": 6.699,
+     "hasta": 6.827
+    },
+    {
+     "p": "plástico",
+     "desde": 6.885,
+     "hasta": 7.361
+    },
+    {
+     "p": "cae",
+     "desde": 7.419,
+     "hasta": 7.651
+    },
+    {
+     "p": "redondo",
+     "desde": 7.732,
+     "hasta": 8.115
+    },
+    {
+     "p": "y",
+     "desde": 8.15,
+     "hasta": 8.173
+    },
+    {
+     "p": "no",
+     "desde": 8.243,
+     "hasta": 8.336
+    },
+    {
+     "p": "se",
+     "desde": 8.382,
+     "hasta": 8.475
+    },
+    {
+     "p": "pega.",
+     "desde": 8.522,
+     "hasta": 8.986
+    }
+   ]
+  },
+  {
+   "texto": "Si está muy baja, lo aplasta, casi no sale y la boquilla rasca la cama.",
+   "desde": 9.218,
+   "hasta": 13.862,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 9.218,
+     "hasta": 9.346
+    },
+    {
+     "p": "está",
+     "desde": 9.404,
+     "hasta": 9.601
+    },
+    {
+     "p": "muy",
+     "desde": 9.671,
+     "hasta": 9.88
+    },
+    {
+     "p": "baja,",
+     "desde": 9.938,
+     "hasta": 10.414
+    },
+    {
+     "p": "lo",
+     "desde": 10.577,
+     "hasta": 10.67
+    },
+    {
+     "p": "aplasta,",
+     "desde": 10.716,
+     "hasta": 11.355
+    },
+    {
+     "p": "casi",
+     "desde": 11.494,
+     "hasta": 11.796
+    },
+    {
+     "p": "no",
+     "desde": 11.854,
+     "hasta": 11.935
+    },
+    {
+     "p": "sale",
+     "desde": 12.005,
+     "hasta": 12.26
+    },
+    {
+     "p": "y",
+     "desde": 12.307,
+     "hasta": 12.33
+    },
+    {
+     "p": "la",
+     "desde": 12.399,
+     "hasta": 12.457
+    },
+    {
+     "p": "boquilla",
+     "desde": 12.504,
+     "hasta": 12.864
+    },
+    {
+     "p": "rasca",
+     "desde": 12.957,
+     "hasta": 13.259
+    },
+    {
+     "p": "la",
+     "desde": 13.305,
+     "hasta": 13.363
+    },
+    {
+     "p": "cama.",
+     "desde": 13.41,
+     "hasta": 13.862
+    }
+   ]
+  },
+  {
+   "texto": "El truco clásico: pasa un folio por debajo de la boquilla y que roce un poco.",
+   "desde": 14.524,
+   "hasta": 19.691,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 14.524,
+     "hasta": 14.698
+    },
+    {
+     "p": "truco",
+     "desde": 14.779,
+     "hasta": 15.105
+    },
+    {
+     "p": "clásico:",
+     "desde": 15.151,
+     "hasta": 15.952
+    },
+    {
+     "p": "pasa",
+     "desde": 16.266,
+     "hasta": 16.544
+    },
+    {
+     "p": "un",
+     "desde": 16.591,
+     "hasta": 16.637
+    },
+    {
+     "p": "folio",
+     "desde": 16.719,
+     "hasta": 17.044
+    },
+    {
+     "p": "por",
+     "desde": 17.09,
+     "hasta": 17.195
+    },
+    {
+     "p": "debajo",
+     "desde": 17.253,
+     "hasta": 17.566
+    },
+    {
+     "p": "de",
+     "desde": 17.613,
+     "hasta": 17.671
+    },
+    {
+     "p": "la",
+     "desde": 17.705,
+     "hasta": 17.764
+    },
+    {
+     "p": "boquilla",
+     "desde": 17.798,
+     "hasta": 18.228
+    },
+    {
+     "p": "y",
+     "desde": 18.298,
+     "hasta": 18.332
+    },
+    {
+     "p": "que",
+     "desde": 18.449,
+     "hasta": 18.576
+    },
+    {
+     "p": "roce",
+     "desde": 18.692,
+     "hasta": 18.983
+    },
+    {
+     "p": "un",
+     "desde": 19.041,
+     "hasta": 19.099
+    },
+    {
+     "p": "poco.",
+     "desde": 19.168,
+     "hasta": 19.691
+    }
+   ]
+  },
+  {
+   "texto": "Limpia la cama con alcohol isopropílico: la grasa de los dedos impide que se pegue.",
+   "desde": 20.271,
+   "hasta": 25.821,
+   "palabras": [
+    {
+     "p": "Limpia",
+     "desde": 20.271,
+     "hasta": 20.689
+    },
+    {
+     "p": "la",
+     "desde": 20.747,
+     "hasta": 20.817
+    },
+    {
+     "p": "cama",
+     "desde": 20.875,
+     "hasta": 21.154
+    },
+    {
+     "p": "con",
+     "desde": 21.2,
+     "hasta": 21.339
+    },
+    {
+     "p": "alcohol",
+     "desde": 21.397,
+     "hasta": 21.746
+    },
+    {
+     "p": "isopropílico:",
+     "desde": 21.862,
+     "hasta": 23.162
+    },
+    {
+     "p": "la",
+     "desde": 23.522,
+     "hasta": 23.627
+    },
+    {
+     "p": "grasa",
+     "desde": 23.696,
+     "hasta": 24.033
+    },
+    {
+     "p": "de",
+     "desde": 24.091,
+     "hasta": 24.149
+    },
+    {
+     "p": "los",
+     "desde": 24.184,
+     "hasta": 24.3
+    },
+    {
+     "p": "dedos",
+     "desde": 24.358,
+     "hasta": 24.671
+    },
+    {
+     "p": "impide",
+     "desde": 24.753,
+     "hasta": 25.078
+    },
+    {
+     "p": "que",
+     "desde": 25.124,
+     "hasta": 25.194
+    },
+    {
+     "p": "se",
+     "desde": 25.24,
+     "hasta": 25.31
+    },
+    {
+     "p": "pegue.",
+     "desde": 25.368,
+     "hasta": 25.821
+    }
+   ]
+  },
+  {
+   "texto": "Y haz la primera capa más despacio, para que agarre bien.",
+   "desde": 26.181,
+   "hasta": 29.629,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 26.181,
+     "hasta": 26.274
+    },
+    {
+     "p": "haz",
+     "desde": 26.355,
+     "hasta": 26.483
+    },
+    {
+     "p": "la",
+     "desde": 26.599,
+     "hasta": 26.68
+    },
+    {
+     "p": "primera",
+     "desde": 26.715,
+     "hasta": 27.028
+    },
+    {
+     "p": "capa",
+     "desde": 27.075,
+     "hasta": 27.365
+    },
+    {
+     "p": "más",
+     "desde": 27.411,
+     "hasta": 27.586
+    },
+    {
+     "p": "despacio,",
+     "desde": 27.644,
+     "hasta": 28.224
+    },
+    {
+     "p": "para",
+     "desde": 28.259,
+     "hasta": 28.456
+    },
+    {
+     "p": "que",
+     "desde": 28.526,
+     "hasta": 28.63
+    },
+    {
+     "p": "agarre",
+     "desde": 28.677,
+     "hasta": 29.118
+    },
+    {
+     "p": "bien.",
+     "desde": 29.165,
+     "hasta": 29.629
+    }
+   ]
+  },
+  {
+   "texto": "Con una buena base, lo demás va solo. Y en silberg3d.com tienes PETG de un kilo a 7,99 €.",
+   "desde": 30.047,
+   "hasta": 38.975,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 30.047,
+     "hasta": 30.221
+    },
+    {
+     "p": "una",
+     "desde": 30.302,
+     "hasta": 30.442
+    },
+    {
+     "p": "buena",
+     "desde": 30.476,
+     "hasta": 30.685
+    },
+    {
+     "p": "base,",
+     "desde": 30.72,
+     "hasta": 31.15
+    },
+    {
+     "p": "lo",
+     "desde": 31.312,
+     "hasta": 31.428
+    },
+    {
+     "p": "demás",
+     "desde": 31.486,
+     "hasta": 31.777
+    },
+    {
+     "p": "va",
+     "desde": 31.835,
+     "hasta": 31.916
+    },
+    {
+     "p": "solo.",
+     "desde": 31.974,
+     "hasta": 32.473
+    },
+    {
+     "p": "Y",
+     "desde": 32.833,
+     "hasta": 32.915
+    },
+    {
+     "p": "en",
+     "desde": 32.996,
+     "hasta": 33.065
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 33.158,
+     "hasta": 34.761
+    },
+    {
+     "p": "tienes",
+     "desde": 34.993,
+     "hasta": 35.353
+    },
+    {
+     "p": "PETG",
+     "desde": 35.469,
+     "hasta": 36.096
+    },
+    {
+     "p": "de",
+     "desde": 36.235,
+     "hasta": 36.316
+    },
+    {
+     "p": "un",
+     "desde": 36.374,
+     "hasta": 36.444
+    },
+    {
+     "p": "kilo",
+     "desde": 36.514,
+     "hasta": 36.839
+    },
+    {
+     "p": "a",
+     "desde": 37.106,
+     "hasta": 37.222
+    },
+    {
+     "p": "7,99",
+     "desde": 37.338,
+     "hasta": 38.383
+    },
+    {
+     "p": "€.",
+     "desde": 38.545,
+     "hasta": 38.975
+    }
+   ]
+  },
+  {
+   "texto": "Con envío gratis en España desde 79,99 €.",
+   "desde": 39.335,
+   "hasta": 43.422,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 39.335,
+     "hasta": 39.509
+    },
+    {
+     "p": "envío",
+     "desde": 39.567,
+     "hasta": 39.811
+    },
+    {
+     "p": "gratis",
+     "desde": 39.857,
+     "hasta": 40.217
+    },
+    {
+     "p": "en",
+     "desde": 40.287,
+     "hasta": 40.333
+    },
+    {
+     "p": "España",
+     "desde": 40.403,
+     "hasta": 40.821
+    },
+    {
+     "p": "desde",
+     "desde": 40.867,
+     "hasta": 41.146
+    },
+    {
+     "p": "79,99",
+     "desde": 41.216,
+     "hasta": 42.655
+    },
+    {
+     "p": "€.",
+     "desde": 42.771,
+     "hasta": 43.422
+    }
+   ]
+  }
+ ]
+}
