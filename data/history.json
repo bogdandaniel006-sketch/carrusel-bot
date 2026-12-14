@@ -328,5 +328,26 @@
    "shares": 1
   },
   "instagram": {}
+ },
+ {
+  "id": "20261214-1752-video",
+  "local_date": "2026-12-14",
+  "created_at": "2026-12-14T16:52:44+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "mano_impresa",
+  "title": "La mano impresa en 3D que cambió miles de vidas",
+  "caption": "Un carpintero, un artista y una impresora 3D le dieron una mano nueva a un niño 🖐️ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que una impresora 3D le dio una mano nueva a un niño?",
+   "En 2011, Richard, un carpintero sudafricano, perdió varios dedos en un accidente.",
+   "Al otro lado del mundo, Ivan Owen, artista de efectos especiales en Estados Unidos, había creado una mano mecánica."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7719203326172710934",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18092372015301612",
+  "ig_url": "https://www.instagram.com/reel/Dg77gPPv4zh/"
  }
 ]
