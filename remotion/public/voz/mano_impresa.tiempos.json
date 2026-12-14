@@ -1,0 +1,626 @@
+{
+ "duracion": 46.997,
+ "frases": [
+  {
+   "texto": "¿Sabías que una impresora 3D le dio una mano nueva a un niño?",
+   "desde": 0.0,
+   "hasta": 4.319,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.569
+    },
+    {
+     "p": "que",
+     "desde": 0.65,
+     "hasta": 0.755
+    },
+    {
+     "p": "una",
+     "desde": 0.848,
+     "hasta": 0.987
+    },
+    {
+     "p": "impresora",
+     "desde": 1.022,
+     "hasta": 1.579
+    },
+    {
+     "p": "3D",
+     "desde": 1.695,
+     "hasta": 2.043
+    },
+    {
+     "p": "le",
+     "desde": 2.461,
+     "hasta": 2.577
+    },
+    {
+     "p": "dio",
+     "desde": 2.624,
+     "hasta": 2.775
+    },
+    {
+     "p": "una",
+     "desde": 2.821,
+     "hasta": 2.972
+    },
+    {
+     "p": "mano",
+     "desde": 3.019,
+     "hasta": 3.216
+    },
+    {
+     "p": "nueva",
+     "desde": 3.274,
+     "hasta": 3.564
+    },
+    {
+     "p": "a",
+     "desde": 3.587,
+     "hasta": 3.611
+    },
+    {
+     "p": "un",
+     "desde": 3.669,
+     "hasta": 3.762
+    },
+    {
+     "p": "niño?",
+     "desde": 3.796,
+     "hasta": 4.319
+    }
+   ]
+  },
+  {
+   "texto": "En 2011, Richard, un carpintero sudafricano, perdió varios dedos en un accidente.",
+   "desde": 4.679,
+   "hasta": 10.623,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 4.679,
+     "hasta": 4.853
+    },
+    {
+     "p": "2011,",
+     "desde": 4.911,
+     "hasta": 5.724
+    },
+    {
+     "p": "Richard,",
+     "desde": 6.084,
+     "hasta": 6.722
+    },
+    {
+     "p": "un",
+     "desde": 6.92,
+     "hasta": 7.012
+    },
+    {
+     "p": "carpintero",
+     "desde": 7.07,
+     "hasta": 7.651
+    },
+    {
+     "p": "sudafricano,",
+     "desde": 7.697,
+     "hasta": 8.429
+    },
+    {
+     "p": "perdió",
+     "desde": 8.464,
+     "hasta": 8.8
+    },
+    {
+     "p": "varios",
+     "desde": 8.847,
+     "hasta": 9.16
+    },
+    {
+     "p": "dedos",
+     "desde": 9.218,
+     "hasta": 9.497
+    },
+    {
+     "p": "en",
+     "desde": 9.578,
+     "hasta": 9.625
+    },
+    {
+     "p": "un",
+     "desde": 9.718,
+     "hasta": 9.799
+    },
+    {
+     "p": "accidente.",
+     "desde": 9.845,
+     "hasta": 10.623
+    }
+   ]
+  },
+  {
+   "texto": "Al otro lado del mundo, Ivan Owen, artista de efectos especiales en Estados Unidos, había creado una mano mecánica.",
+   "desde": 11.041,
+   "hasta": 19.017,
+   "palabras": [
+    {
+     "p": "Al",
+     "desde": 11.041,
+     "hasta": 11.204
+    },
+    {
+     "p": "otro",
+     "desde": 11.262,
+     "hasta": 11.459
+    },
+    {
+     "p": "lado",
+     "desde": 11.505,
+     "hasta": 11.714
+    },
+    {
+     "p": "del",
+     "desde": 11.761,
+     "hasta": 11.877
+    },
+    {
+     "p": "mundo,",
+     "desde": 11.912,
+     "hasta": 12.341
+    },
+    {
+     "p": "Ivan",
+     "desde": 12.574,
+     "hasta": 12.852
+    },
+    {
+     "p": "Owen,",
+     "desde": 12.945,
+     "hasta": 13.468
+    },
+    {
+     "p": "artista",
+     "desde": 13.7,
+     "hasta": 14.234
+    },
+    {
+     "p": "de",
+     "desde": 14.292,
+     "hasta": 14.362
+    },
+    {
+     "p": "efectos",
+     "desde": 14.385,
+     "hasta": 14.838
+    },
+    {
+     "p": "especiales",
+     "desde": 14.919,
+     "hasta": 15.499
+    },
+    {
+     "p": "en",
+     "desde": 15.557,
+     "hasta": 15.627
+    },
+    {
+     "p": "Estados",
+     "desde": 15.697,
+     "hasta": 16.091
+    },
+    {
+     "p": "Unidos,",
+     "desde": 16.173,
+     "hasta": 16.73
+    },
+    {
+     "p": "había",
+     "desde": 16.927,
+     "hasta": 17.229
+    },
+    {
+     "p": "creado",
+     "desde": 17.264,
+     "hasta": 17.601
+    },
+    {
+     "p": "una",
+     "desde": 17.647,
+     "hasta": 17.821
+    },
+    {
+     "p": "mano",
+     "desde": 17.903,
+     "hasta": 18.205
+    },
+    {
+     "p": "mecánica.",
+     "desde": 18.263,
+     "hasta": 19.017
+    }
+   ]
+  },
+  {
+   "texto": "Juntos, por internet, diseñaron dedos que se cerraban con cables al doblar la muñeca.",
+   "desde": 19.435,
+   "hasta": 24.996,
+   "palabras": [
+    {
+     "p": "Juntos,",
+     "desde": 19.435,
+     "hasta": 19.946
+    },
+    {
+     "p": "por",
+     "desde": 19.969,
+     "hasta": 20.12
+    },
+    {
+     "p": "internet,",
+     "desde": 20.178,
+     "hasta": 20.852
+    },
+    {
+     "p": "diseñaron",
+     "desde": 21.084,
+     "hasta": 21.711
+    },
+    {
+     "p": "dedos",
+     "desde": 21.804,
+     "hasta": 22.152
+    },
+    {
+     "p": "que",
+     "desde": 22.233,
+     "hasta": 22.326
+    },
+    {
+     "p": "se",
+     "desde": 22.384,
+     "hasta": 22.5
+    },
+    {
+     "p": "cerraban",
+     "desde": 22.547,
+     "hasta": 22.988
+    },
+    {
+     "p": "con",
+     "desde": 23.058,
+     "hasta": 23.208
+    },
+    {
+     "p": "cables",
+     "desde": 23.29,
+     "hasta": 23.708
+    },
+    {
+     "p": "al",
+     "desde": 23.777,
+     "hasta": 23.847
+    },
+    {
+     "p": "doblar",
+     "desde": 23.917,
+     "hasta": 24.219
+    },
+    {
+     "p": "la",
+     "desde": 24.288,
+     "hasta": 24.346
+    },
+    {
+     "p": "muñeca.",
+     "desde": 24.393,
+     "hasta": 24.996
+    }
+   ]
+  },
+  {
+   "texto": "En 2012 conocieron a Liam, un niño de cinco años que había nacido sin dedos en una mano.",
+   "desde": 25.774,
+   "hasta": 31.811,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 25.774,
+     "hasta": 25.937
+    },
+    {
+     "p": "2012",
+     "desde": 26.018,
+     "hasta": 26.506
+    },
+    {
+     "p": "conocieron",
+     "desde": 26.645,
+     "hasta": 27.156
+    },
+    {
+     "p": "a",
+     "desde": 27.226,
+     "hasta": 27.249
+    },
+    {
+     "p": "Liam,",
+     "desde": 27.318,
+     "hasta": 27.829
+    },
+    {
+     "p": "un",
+     "desde": 28.247,
+     "hasta": 28.387
+    },
+    {
+     "p": "niño",
+     "desde": 28.421,
+     "hasta": 28.746
+    },
+    {
+     "p": "de",
+     "desde": 28.793,
+     "hasta": 28.874
+    },
+    {
+     "p": "cinco",
+     "desde": 28.909,
+     "hasta": 29.176
+    },
+    {
+     "p": "años",
+     "desde": 29.234,
+     "hasta": 29.501
+    },
+    {
+     "p": "que",
+     "desde": 29.559,
+     "hasta": 29.629
+    },
+    {
+     "p": "había",
+     "desde": 29.652,
+     "hasta": 29.849
+    },
+    {
+     "p": "nacido",
+     "desde": 29.907,
+     "hasta": 30.279
+    },
+    {
+     "p": "sin",
+     "desde": 30.337,
+     "hasta": 30.558
+    },
+    {
+     "p": "dedos",
+     "desde": 30.627,
+     "hasta": 30.976
+    },
+    {
+     "p": "en",
+     "desde": 31.045,
+     "hasta": 31.103
+    },
+    {
+     "p": "una",
+     "desde": 31.185,
+     "hasta": 31.324
+    },
+    {
+     "p": "mano.",
+     "desde": 31.37,
+     "hasta": 31.811
+    }
+   ]
+  },
+  {
+   "texto": "Le imprimieron una mano de plástico, y cuando creciera, bastaría con imprimir otra más grande.",
+   "desde": 32.589,
+   "hasta": 37.512,
+   "palabras": [
+    {
+     "p": "Le",
+     "desde": 32.589,
+     "hasta": 32.705
+    },
+    {
+     "p": "imprimieron",
+     "desde": 32.74,
+     "hasta": 33.286
+    },
+    {
+     "p": "una",
+     "desde": 33.367,
+     "hasta": 33.495
+    },
+    {
+     "p": "mano",
+     "desde": 33.541,
+     "hasta": 33.739
+    },
+    {
+     "p": "de",
+     "desde": 33.797,
+     "hasta": 33.855
+    },
+    {
+     "p": "plástico,",
+     "desde": 33.901,
+     "hasta": 34.412
+    },
+    {
+     "p": "y",
+     "desde": 34.435,
+     "hasta": 34.47
+    },
+    {
+     "p": "cuando",
+     "desde": 34.528,
+     "hasta": 34.795
+    },
+    {
+     "p": "creciera,",
+     "desde": 34.842,
+     "hasta": 35.364
+    },
+    {
+     "p": "bastaría",
+     "desde": 35.399,
+     "hasta": 35.875
+    },
+    {
+     "p": "con",
+     "desde": 35.921,
+     "hasta": 36.037
+    },
+    {
+     "p": "imprimir",
+     "desde": 36.084,
+     "hasta": 36.49
+    },
+    {
+     "p": "otra",
+     "desde": 36.548,
+     "hasta": 36.746
+    },
+    {
+     "p": "más",
+     "desde": 36.792,
+     "hasta": 36.931
+    },
+    {
+     "p": "grande.",
+     "desde": 36.989,
+     "hasta": 37.512
+    }
+   ]
+  },
+  {
+   "texto": "Y compartieron el diseño gratis para que cualquiera pudiera imprimirlo.",
+   "desde": 37.825,
+   "hasta": 41.982,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 37.825,
+     "hasta": 37.907
+    },
+    {
+     "p": "compartieron",
+     "desde": 38.0,
+     "hasta": 38.592
+    },
+    {
+     "p": "el",
+     "desde": 38.661,
+     "hasta": 38.731
+    },
+    {
+     "p": "diseño",
+     "desde": 38.801,
+     "hasta": 39.172
+    },
+    {
+     "p": "gratis",
+     "desde": 39.219,
+     "hasta": 39.729
+    },
+    {
+     "p": "para",
+     "desde": 39.962,
+     "hasta": 40.171
+    },
+    {
+     "p": "que",
+     "desde": 40.229,
+     "hasta": 40.31
+    },
+    {
+     "p": "cualquiera",
+     "desde": 40.38,
+     "hasta": 40.867
+    },
+    {
+     "p": "pudiera",
+     "desde": 40.914,
+     "hasta": 41.239
+    },
+    {
+     "p": "imprimirlo.",
+     "desde": 41.262,
+     "hasta": 41.982
+    }
+   ]
+  },
+  {
+   "texto": "Hoy, miles de voluntarios en todo el mundo imprimen manos para niños.",
+   "desde": 42.4,
+   "hasta": 46.997,
+   "palabras": [
+    {
+     "p": "Hoy,",
+     "desde": 42.4,
+     "hasta": 42.876
+    },
+    {
+     "p": "miles",
+     "desde": 43.143,
+     "hasta": 43.549
+    },
+    {
+     "p": "de",
+     "desde": 43.584,
+     "hasta": 43.642
+    },
+    {
+     "p": "voluntarios",
+     "desde": 43.688,
+     "hasta": 44.28
+    },
+    {
+     "p": "en",
+     "desde": 44.339,
+     "hasta": 44.408
+    },
+    {
+     "p": "todo",
+     "desde": 44.466,
+     "hasta": 44.652
+    },
+    {
+     "p": "el",
+     "desde": 44.675,
+     "hasta": 44.733
+    },
+    {
+     "p": "mundo",
+     "desde": 44.78,
+     "hasta": 45.035
+    },
+    {
+     "p": "imprimen",
+     "desde": 45.082,
+     "hasta": 45.546
+    },
+    {
+     "p": "manos",
+     "desde": 45.639,
+     "hasta": 46.01
+    },
+    {
+     "p": "para",
+     "desde": 46.068,
+     "hasta": 46.266
+    },
+    {
+     "p": "niños.",
+     "desde": 46.312,
+     "hasta": 46.997
+    }
+   ]
+  }
+ ]
+}
