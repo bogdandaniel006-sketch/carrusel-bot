@@ -11,5 +11,6 @@ import { relleno_interior } from "./relleno_interior";
 import { reprap_autorreplicante } from "./reprap_autorreplicante";
 import { primera_capa } from "./primera_capa";
 import { mano_impresa } from "./mano_impresa";
+import { orientacion_pieza } from "./orientacion_pieza";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior, reprap_autorreplicante, primera_capa, mano_impresa];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior, reprap_autorreplicante, primera_capa, mano_impresa, orientacion_pieza];
