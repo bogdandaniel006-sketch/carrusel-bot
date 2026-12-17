@@ -1,0 +1,686 @@
+{
+ "duracion": 47.694,
+ "frases": [
+  {
+   "texto": "¿Sabías que el mismo gancho impreso en 3D puede aguantar o partirse según cómo lo coloques al imprimir?",
+   "desde": 0.0,
+   "hasta": 6.177,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.569
+    },
+    {
+     "p": "que",
+     "desde": 0.639,
+     "hasta": 0.72
+    },
+    {
+     "p": "el",
+     "desde": 0.755,
+     "hasta": 0.836
+    },
+    {
+     "p": "mismo",
+     "desde": 0.917,
+     "hasta": 1.242
+    },
+    {
+     "p": "gancho",
+     "desde": 1.3,
+     "hasta": 1.614
+    },
+    {
+     "p": "impreso",
+     "desde": 1.66,
+     "hasta": 2.113
+    },
+    {
+     "p": "en",
+     "desde": 2.148,
+     "hasta": 2.206
+    },
+    {
+     "p": "3D",
+     "desde": 2.322,
+     "hasta": 2.635
+    },
+    {
+     "p": "puede",
+     "desde": 2.775,
+     "hasta": 3.03
+    },
+    {
+     "p": "aguantar",
+     "desde": 3.065,
+     "hasta": 3.46
+    },
+    {
+     "p": "o",
+     "desde": 3.518,
+     "hasta": 3.541
+    },
+    {
+     "p": "partirse",
+     "desde": 3.587,
+     "hasta": 4.122
+    },
+    {
+     "p": "según",
+     "desde": 4.191,
+     "hasta": 4.505
+    },
+    {
+     "p": "cómo",
+     "desde": 4.598,
+     "hasta": 4.83
+    },
+    {
+     "p": "lo",
+     "desde": 4.865,
+     "hasta": 4.934
+    },
+    {
+     "p": "coloques",
+     "desde": 4.981,
+     "hasta": 5.375
+    },
+    {
+     "p": "al",
+     "desde": 5.445,
+     "hasta": 5.503
+    },
+    {
+     "p": "imprimir?",
+     "desde": 5.561,
+     "hasta": 6.177
+    }
+   ]
+  },
+  {
+   "texto": "Este se imprimió de pie: cuelgas la mochila y, ¡crac!, se parte.",
+   "desde": 6.838,
+   "hasta": 11.494,
+   "palabras": [
+    {
+     "p": "Este",
+     "desde": 6.838,
+     "hasta": 7.187
+    },
+    {
+     "p": "se",
+     "desde": 7.256,
+     "hasta": 7.338
+    },
+    {
+     "p": "imprimió",
+     "desde": 7.384,
+     "hasta": 7.802
+    },
+    {
+     "p": "de",
+     "desde": 7.86,
+     "hasta": 7.918
+    },
+    {
+     "p": "pie:",
+     "desde": 7.964,
+     "hasta": 8.417
+    },
+    {
+     "p": "cuelgas",
+     "desde": 8.731,
+     "hasta": 9.125
+    },
+    {
+     "p": "la",
+     "desde": 9.195,
+     "hasta": 9.265
+    },
+    {
+     "p": "mochila",
+     "desde": 9.311,
+     "hasta": 9.706
+    },
+    {
+     "p": "y,",
+     "desde": 9.752,
+     "hasta": 9.834
+    },
+    {
+     "p": "¡crac!,",
+     "desde": 9.857,
+     "hasta": 10.542
+    },
+    {
+     "p": "se",
+     "desde": 10.658,
+     "hasta": 10.797
+    },
+    {
+     "p": "parte.",
+     "desde": 10.867,
+     "hasta": 11.494
+    }
+   ]
+  },
+  {
+   "texto": "¿Por qué? Porque la pieza está hecha de capas, una encima de otra, como un montón de tortitas.",
+   "desde": 11.61,
+   "hasta": 17.636,
+   "palabras": [
+    {
+     "p": "¿Por",
+     "desde": 11.61,
+     "hasta": 11.9
+    },
+    {
+     "p": "qué?",
+     "desde": 11.981,
+     "hasta": 12.318
+    },
+    {
+     "p": "Porque",
+     "desde": 12.632,
+     "hasta": 12.91
+    },
+    {
+     "p": "la",
+     "desde": 12.957,
+     "hasta": 13.026
+    },
+    {
+     "p": "pieza",
+     "desde": 13.073,
+     "hasta": 13.386
+    },
+    {
+     "p": "está",
+     "desde": 13.433,
+     "hasta": 13.63
+    },
+    {
+     "p": "hecha",
+     "desde": 13.7,
+     "hasta": 13.909
+    },
+    {
+     "p": "de",
+     "desde": 13.955,
+     "hasta": 14.013
+    },
+    {
+     "p": "capas,",
+     "desde": 14.06,
+     "hasta": 14.536
+    },
+    {
+     "p": "una",
+     "desde": 14.675,
+     "hasta": 14.872
+    },
+    {
+     "p": "encima",
+     "desde": 14.896,
+     "hasta": 15.279
+    },
+    {
+     "p": "de",
+     "desde": 15.325,
+     "hasta": 15.383
+    },
+    {
+     "p": "otra,",
+     "desde": 15.442,
+     "hasta": 15.72
+    },
+    {
+     "p": "como",
+     "desde": 15.767,
+     "hasta": 15.999
+    },
+    {
+     "p": "un",
+     "desde": 16.057,
+     "hasta": 16.138
+    },
+    {
+     "p": "montón",
+     "desde": 16.208,
+     "hasta": 16.684
+    },
+    {
+     "p": "de",
+     "desde": 16.742,
+     "hasta": 16.812
+    },
+    {
+     "p": "tortitas.",
+     "desde": 16.87,
+     "hasta": 17.636
+    }
+   ]
+  },
+  {
+   "texto": "El plástico de cada capa es fuerte, pero la unión entre una capa y la siguiente es más débil.",
+   "desde": 17.798,
+   "hasta": 23.778,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 17.798,
+     "hasta": 17.961
+    },
+    {
+     "p": "plástico",
+     "desde": 18.031,
+     "hasta": 18.507
+    },
+    {
+     "p": "de",
+     "desde": 18.553,
+     "hasta": 18.611
+    },
+    {
+     "p": "cada",
+     "desde": 18.646,
+     "hasta": 18.832
+    },
+    {
+     "p": "capa",
+     "desde": 18.878,
+     "hasta": 19.134
+    },
+    {
+     "p": "es",
+     "desde": 19.168,
+     "hasta": 19.238
+    },
+    {
+     "p": "fuerte,",
+     "desde": 19.308,
+     "hasta": 19.969
+    },
+    {
+     "p": "pero",
+     "desde": 20.109,
+     "hasta": 20.341
+    },
+    {
+     "p": "la",
+     "desde": 20.399,
+     "hasta": 20.457
+    },
+    {
+     "p": "unión",
+     "desde": 20.515,
+     "hasta": 20.805
+    },
+    {
+     "p": "entre",
+     "desde": 20.863,
+     "hasta": 21.107
+    },
+    {
+     "p": "una",
+     "desde": 21.165,
+     "hasta": 21.328
+    },
+    {
+     "p": "capa",
+     "desde": 21.386,
+     "hasta": 21.664
+    },
+    {
+     "p": "y",
+     "desde": 21.688,
+     "hasta": 21.711
+    },
+    {
+     "p": "la",
+     "desde": 21.769,
+     "hasta": 21.85
+    },
+    {
+     "p": "siguiente",
+     "desde": 21.897,
+     "hasta": 22.442
+    },
+    {
+     "p": "es",
+     "desde": 22.675,
+     "hasta": 22.872
+    },
+    {
+     "p": "más",
+     "desde": 22.953,
+     "hasta": 23.174
+    },
+    {
+     "p": "débil.",
+     "desde": 23.232,
+     "hasta": 23.778
+    }
+   ]
+  },
+  {
+   "texto": "Con el gancho de pie, el peso tira justo de esas uniones y las separa.",
+   "desde": 24.137,
+   "hasta": 28.549,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 24.137,
+     "hasta": 24.312
+    },
+    {
+     "p": "el",
+     "desde": 24.37,
+     "hasta": 24.439
+    },
+    {
+     "p": "gancho",
+     "desde": 24.497,
+     "hasta": 24.776
+    },
+    {
+     "p": "de",
+     "desde": 24.834,
+     "hasta": 24.904
+    },
+    {
+     "p": "pie,",
+     "desde": 24.95,
+     "hasta": 25.345
+    },
+    {
+     "p": "el",
+     "desde": 25.507,
+     "hasta": 25.647
+    },
+    {
+     "p": "peso",
+     "desde": 25.716,
+     "hasta": 26.018
+    },
+    {
+     "p": "tira",
+     "desde": 26.076,
+     "hasta": 26.274
+    },
+    {
+     "p": "justo",
+     "desde": 26.32,
+     "hasta": 26.657
+    },
+    {
+     "p": "de",
+     "desde": 26.715,
+     "hasta": 26.773
+    },
+    {
+     "p": "esas",
+     "desde": 26.819,
+     "hasta": 27.04
+    },
+    {
+     "p": "uniones",
+     "desde": 27.133,
+     "hasta": 27.562
+    },
+    {
+     "p": "y",
+     "desde": 27.632,
+     "hasta": 27.667
+    },
+    {
+     "p": "las",
+     "desde": 27.725,
+     "hasta": 27.853
+    },
+    {
+     "p": "separa.",
+     "desde": 27.876,
+     "hasta": 28.549
+    }
+   ]
+  },
+  {
+   "texto": "El truco: imprímelo tumbado, para que el peso tire a lo largo de las capas.",
+   "desde": 28.967,
+   "hasta": 33.762,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 28.967,
+     "hasta": 29.13
+    },
+    {
+     "p": "truco:",
+     "desde": 29.188,
+     "hasta": 29.768
+    },
+    {
+     "p": "imprímelo",
+     "desde": 29.908,
+     "hasta": 30.534
+    },
+    {
+     "p": "tumbado,",
+     "desde": 30.581,
+     "hasta": 31.266
+    },
+    {
+     "p": "para",
+     "desde": 31.405,
+     "hasta": 31.614
+    },
+    {
+     "p": "que",
+     "desde": 31.672,
+     "hasta": 31.742
+    },
+    {
+     "p": "el",
+     "desde": 31.765,
+     "hasta": 31.823
+    },
+    {
+     "p": "peso",
+     "desde": 31.893,
+     "hasta": 32.148
+    },
+    {
+     "p": "tire",
+     "desde": 32.206,
+     "hasta": 32.427
+    },
+    {
+     "p": "a",
+     "desde": 32.473,
+     "hasta": 32.497
+    },
+    {
+     "p": "lo",
+     "desde": 32.543,
+     "hasta": 32.636
+    },
+    {
+     "p": "largo",
+     "desde": 32.682,
+     "hasta": 32.949
+    },
+    {
+     "p": "de",
+     "desde": 32.996,
+     "hasta": 33.042
+    },
+    {
+     "p": "las",
+     "desde": 33.089,
+     "hasta": 33.205
+    },
+    {
+     "p": "capas.",
+     "desde": 33.251,
+     "hasta": 33.762
+    }
+   ]
+  },
+  {
+   "texto": "Mismo diseño, mismo plástico, y ahora aguanta mucho más. Y en silberg3d.com tienes PETG de un kilo a 7,99 €.",
+   "desde": 34.029,
+   "hasta": 44.432,
+   "palabras": [
+    {
+     "p": "Mismo",
+     "desde": 34.029,
+     "hasta": 34.354
+    },
+    {
+     "p": "diseño,",
+     "desde": 34.401,
+     "hasta": 34.958
+    },
+    {
+     "p": "mismo",
+     "desde": 35.074,
+     "hasta": 35.399
+    },
+    {
+     "p": "plástico,",
+     "desde": 35.445,
+     "hasta": 36.119
+    },
+    {
+     "p": "y",
+     "desde": 36.316,
+     "hasta": 36.374
+    },
+    {
+     "p": "ahora",
+     "desde": 36.421,
+     "hasta": 36.641
+    },
+    {
+     "p": "aguanta",
+     "desde": 36.665,
+     "hasta": 37.024
+    },
+    {
+     "p": "mucho",
+     "desde": 37.071,
+     "hasta": 37.303
+    },
+    {
+     "p": "más.",
+     "desde": 37.349,
+     "hasta": 37.756
+    },
+    {
+     "p": "Y",
+     "desde": 38.069,
+     "hasta": 38.151
+    },
+    {
+     "p": "en",
+     "desde": 38.22,
+     "hasta": 38.302
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 38.383,
+     "hasta": 40.194
+    },
+    {
+     "p": "tienes",
+     "desde": 40.507,
+     "hasta": 40.867
+    },
+    {
+     "p": "PETG",
+     "desde": 40.949,
+     "hasta": 41.471
+    },
+    {
+     "p": "de",
+     "desde": 41.587,
+     "hasta": 41.645
+    },
+    {
+     "p": "un",
+     "desde": 41.692,
+     "hasta": 41.738
+    },
+    {
+     "p": "kilo",
+     "desde": 41.808,
+     "hasta": 42.098
+    },
+    {
+     "p": "a",
+     "desde": 42.261,
+     "hasta": 42.377
+    },
+    {
+     "p": "7,99",
+     "desde": 42.493,
+     "hasta": 43.677
+    },
+    {
+     "p": "€.",
+     "desde": 43.874,
+     "hasta": 44.432
+    }
+   ]
+  },
+  {
+   "texto": "Y tu pedido sale preparado en 72 horas.",
+   "desde": 44.791,
+   "hasta": 47.694,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 44.791,
+     "hasta": 44.873
+    },
+    {
+     "p": "tu",
+     "desde": 44.954,
+     "hasta": 45.024
+    },
+    {
+     "p": "pedido",
+     "desde": 45.07,
+     "hasta": 45.43
+    },
+    {
+     "p": "sale",
+     "desde": 45.5,
+     "hasta": 45.744
+    },
+    {
+     "p": "preparado",
+     "desde": 45.802,
+     "hasta": 46.301
+    },
+    {
+     "p": "en",
+     "desde": 46.336,
+     "hasta": 46.394
+    },
+    {
+     "p": "72",
+     "desde": 46.475,
+     "hasta": 47.055
+    },
+    {
+     "p": "horas.",
+     "desde": 47.102,
+     "hasta": 47.694
+    }
+   ]
+  }
+ ]
+}
