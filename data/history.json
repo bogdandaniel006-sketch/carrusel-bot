@@ -401,5 +401,26 @@
    "comments": 0,
    "shares": 1
   }
+ },
+ {
+  "id": "20261217-1753-video",
+  "local_date": "2026-12-17",
+  "created_at": "2026-12-17T16:53:10+00:00",
+  "format": "video",
+  "tipo": "tip",
+  "guion": "orientacion_pieza",
+  "title": "Por qué se parten tus piezas impresas",
+  "caption": "¿Se te parten las piezas? Gíralas antes de imprimir 🪝 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que el mismo gancho impreso en 3D puede aguantar o partirse según cómo lo coloques al imprimir?",
+   "Este se imprimió de pie: cuelgas la mochila y, ¡crac!, se parte.",
+   "¿Por qué? Porque la pieza está hecha de capas, una encima de otra, como un montón de tortitas."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7720316981974599702",
+  "status": "PROCESSING_UPLOAD",
+  "modo": "borrador",
+  "ig_id": "18124787387064628",
+  "ig_url": "https://www.instagram.com/reel/DhDq6iCAir7/"
  }
 ]
