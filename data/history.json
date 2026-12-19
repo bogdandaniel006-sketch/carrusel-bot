@@ -423,5 +423,26 @@
   "ig_id": "18124787387064628",
   "ig_url": "https://www.instagram.com/reel/DhDq6iCAir7/",
   "instagram": {}
+ },
+ {
+  "id": "20261219-1753-video",
+  "local_date": "2026-12-19",
+  "created_at": "2026-12-19T16:53:58+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "barco_benchy",
+  "title": "El barquito que todas las impresoras 3D tienen que imprimir",
+  "caption": "El barquito Benchy: la prueba de fuego de cualquier impresora 3D 🚤 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que uno de los objetos más impresos en 3D del mundo es un pequeño barco?",
+   "Se llama 3DBenchy, y lo diseñó en 2015 una empresa sueca.",
+   "No es un juguete: es una prueba para poner a punto tu impresora."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7721058950024448022",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18103210616111406",
+  "ig_url": "https://www.instagram.com/reel/DhIzhWVJE1g/"
  }
 ]
