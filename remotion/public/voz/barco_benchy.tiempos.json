@@ -1,0 +1,631 @@
+{
+ "duracion": 41.796,
+ "frases": [
+  {
+   "texto": "¿Sabías que uno de los objetos más impresos en 3D del mundo es un pequeño barco?",
+   "desde": 0.0,
+   "hasta": 5.515,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.499
+    },
+    {
+     "p": "que",
+     "desde": 0.546,
+     "hasta": 0.627
+    },
+    {
+     "p": "uno",
+     "desde": 0.685,
+     "hasta": 0.824
+    },
+    {
+     "p": "de",
+     "desde": 0.871,
+     "hasta": 0.929
+    },
+    {
+     "p": "los",
+     "desde": 0.975,
+     "hasta": 1.08
+    },
+    {
+     "p": "objetos",
+     "desde": 1.149,
+     "hasta": 1.625
+    },
+    {
+     "p": "más",
+     "desde": 1.718,
+     "hasta": 1.95
+    },
+    {
+     "p": "impresos",
+     "desde": 2.032,
+     "hasta": 2.67
+    },
+    {
+     "p": "en",
+     "desde": 2.752,
+     "hasta": 2.833
+    },
+    {
+     "p": "3D",
+     "desde": 2.972,
+     "hasta": 3.286
+    },
+    {
+     "p": "del",
+     "desde": 3.425,
+     "hasta": 3.541
+    },
+    {
+     "p": "mundo",
+     "desde": 3.587,
+     "hasta": 3.947
+    },
+    {
+     "p": "es",
+     "desde": 4.261,
+     "hasta": 4.412
+    },
+    {
+     "p": "un",
+     "desde": 4.505,
+     "hasta": 4.551
+    },
+    {
+     "p": "pequeño",
+     "desde": 4.598,
+     "hasta": 4.934
+    },
+    {
+     "p": "barco?",
+     "desde": 4.969,
+     "hasta": 5.515
+    }
+   ]
+  },
+  {
+   "texto": "Se llama 3DBenchy, y lo diseñó en 2015 una empresa sueca.",
+   "desde": 6.177,
+   "hasta": 10.519,
+   "palabras": [
+    {
+     "p": "Se",
+     "desde": 6.177,
+     "hasta": 6.362
+    },
+    {
+     "p": "llama",
+     "desde": 6.385,
+     "hasta": 6.676
+    },
+    {
+     "p": "3DBenchy,",
+     "desde": 6.792,
+     "hasta": 7.663
+    },
+    {
+     "p": "y",
+     "desde": 7.825,
+     "hasta": 7.895
+    },
+    {
+     "p": "lo",
+     "desde": 7.976,
+     "hasta": 8.046
+    },
+    {
+     "p": "diseñó",
+     "desde": 8.104,
+     "hasta": 8.452
+    },
+    {
+     "p": "en",
+     "desde": 8.475,
+     "hasta": 8.522
+    },
+    {
+     "p": "2015",
+     "desde": 8.591,
+     "hasta": 9.16
+    },
+    {
+     "p": "una",
+     "desde": 9.276,
+     "hasta": 9.404
+    },
+    {
+     "p": "empresa",
+     "desde": 9.427,
+     "hasta": 9.892
+    },
+    {
+     "p": "sueca.",
+     "desde": 9.938,
+     "hasta": 10.519
+    }
+   ]
+  },
+  {
+   "texto": "No es un juguete: es una prueba para poner a punto tu impresora.",
+   "desde": 11.297,
+   "hasta": 15.035,
+   "palabras": [
+    {
+     "p": "No",
+     "desde": 11.297,
+     "hasta": 11.424
+    },
+    {
+     "p": "es",
+     "desde": 11.459,
+     "hasta": 11.517
+    },
+    {
+     "p": "un",
+     "desde": 11.598,
+     "hasta": 11.645
+    },
+    {
+     "p": "juguete:",
+     "desde": 11.68,
+     "hasta": 12.341
+    },
+    {
+     "p": "es",
+     "desde": 12.481,
+     "hasta": 12.597
+    },
+    {
+     "p": "una",
+     "desde": 12.69,
+     "hasta": 12.841
+    },
+    {
+     "p": "prueba",
+     "desde": 12.91,
+     "hasta": 13.224
+    },
+    {
+     "p": "para",
+     "desde": 13.282,
+     "hasta": 13.456
+    },
+    {
+     "p": "poner",
+     "desde": 13.502,
+     "hasta": 13.735
+    },
+    {
+     "p": "a",
+     "desde": 13.793,
+     "hasta": 13.816
+    },
+    {
+     "p": "punto",
+     "desde": 13.851,
+     "hasta": 14.153
+    },
+    {
+     "p": "tu",
+     "desde": 14.199,
+     "hasta": 14.269
+    },
+    {
+     "p": "impresora.",
+     "desde": 14.327,
+     "hasta": 15.035
+    }
+   ]
+  },
+  {
+   "texto": "Su casco curvo comprueba los voladizos, las partes que cuelgan en el aire.",
+   "desde": 15.302,
+   "hasta": 19.783,
+   "palabras": [
+    {
+     "p": "Su",
+     "desde": 15.302,
+     "hasta": 15.441
+    },
+    {
+     "p": "casco",
+     "desde": 15.499,
+     "hasta": 15.801
+    },
+    {
+     "p": "curvo",
+     "desde": 15.871,
+     "hasta": 16.231
+    },
+    {
+     "p": "comprueba",
+     "desde": 16.3,
+     "hasta": 16.822
+    },
+    {
+     "p": "los",
+     "desde": 16.869,
+     "hasta": 17.008
+    },
+    {
+     "p": "voladizos,",
+     "desde": 17.066,
+     "hasta": 17.844
+    },
+    {
+     "p": "las",
+     "desde": 18.007,
+     "hasta": 18.146
+    },
+    {
+     "p": "partes",
+     "desde": 18.204,
+     "hasta": 18.517
+    },
+    {
+     "p": "que",
+     "desde": 18.564,
+     "hasta": 18.645
+    },
+    {
+     "p": "cuelgan",
+     "desde": 18.692,
+     "hasta": 19.04
+    },
+    {
+     "p": "en",
+     "desde": 19.11,
+     "hasta": 19.179
+    },
+    {
+     "p": "el",
+     "desde": 19.249,
+     "hasta": 19.319
+    },
+    {
+     "p": "aire.",
+     "desde": 19.365,
+     "hasta": 19.783
+    }
+   ]
+  },
+  {
+   "texto": "Las ventanas y el techo de la cabina prueban los puentes: plástico tendido de lado a lado.",
+   "desde": 20.363,
+   "hasta": 25.727,
+   "palabras": [
+    {
+     "p": "Las",
+     "desde": 20.363,
+     "hasta": 20.514
+    },
+    {
+     "p": "ventanas",
+     "desde": 20.561,
+     "hasta": 20.99
+    },
+    {
+     "p": "y",
+     "desde": 21.048,
+     "hasta": 21.083
+    },
+    {
+     "p": "el",
+     "desde": 21.141,
+     "hasta": 21.211
+    },
+    {
+     "p": "techo",
+     "desde": 21.304,
+     "hasta": 21.583
+    },
+    {
+     "p": "de",
+     "desde": 21.641,
+     "hasta": 21.687
+    },
+    {
+     "p": "la",
+     "desde": 21.733,
+     "hasta": 21.78
+    },
+    {
+     "p": "cabina",
+     "desde": 21.826,
+     "hasta": 22.163
+    },
+    {
+     "p": "prueban",
+     "desde": 22.233,
+     "hasta": 22.558
+    },
+    {
+     "p": "los",
+     "desde": 22.593,
+     "hasta": 22.732
+    },
+    {
+     "p": "puentes:",
+     "desde": 22.778,
+     "hasta": 23.394
+    },
+    {
+     "p": "plástico",
+     "desde": 23.707,
+     "hasta": 24.183
+    },
+    {
+     "p": "tendido",
+     "desde": 24.23,
+     "hasta": 24.717
+    },
+    {
+     "p": "de",
+     "desde": 24.787,
+     "hasta": 24.868
+    },
+    {
+     "p": "lado",
+     "desde": 24.938,
+     "hasta": 25.158
+    },
+    {
+     "p": "a",
+     "desde": 25.205,
+     "hasta": 25.228
+    },
+    {
+     "p": "lado.",
+     "desde": 25.263,
+     "hasta": 25.727
+    }
+   ]
+  },
+  {
+   "texto": "Y la chimenea hueca y los detalles pequeños delatan hilos y falta de precisión.",
+   "desde": 26.041,
+   "hasta": 30.708,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 26.041,
+     "hasta": 26.122
+    },
+    {
+     "p": "la",
+     "desde": 26.203,
+     "hasta": 26.273
+    },
+    {
+     "p": "chimenea",
+     "desde": 26.331,
+     "hasta": 26.772
+    },
+    {
+     "p": "hueca",
+     "desde": 26.807,
+     "hasta": 27.155
+    },
+    {
+     "p": "y",
+     "desde": 27.19,
+     "hasta": 27.213
+    },
+    {
+     "p": "los",
+     "desde": 27.271,
+     "hasta": 27.411
+    },
+    {
+     "p": "detalles",
+     "desde": 27.457,
+     "hasta": 27.91
+    },
+    {
+     "p": "pequeños",
+     "desde": 27.968,
+     "hasta": 28.456
+    },
+    {
+     "p": "delatan",
+     "desde": 28.514,
+     "hasta": 28.978
+    },
+    {
+     "p": "hilos",
+     "desde": 29.036,
+     "hasta": 29.326
+    },
+    {
+     "p": "y",
+     "desde": 29.396,
+     "hasta": 29.431
+    },
+    {
+     "p": "falta",
+     "desde": 29.512,
+     "hasta": 29.826
+    },
+    {
+     "p": "de",
+     "desde": 29.884,
+     "hasta": 29.942
+    },
+    {
+     "p": "precisión.",
+     "desde": 29.988,
+     "hasta": 30.708
+    }
+   ]
+  },
+  {
+   "texto": "Como es gratis y se imprime rápido, makers de todo el mundo lo usan para comparar.",
+   "desde": 31.196,
+   "hasta": 36.687,
+   "palabras": [
+    {
+     "p": "Como",
+     "desde": 31.196,
+     "hasta": 31.451
+    },
+    {
+     "p": "es",
+     "desde": 31.509,
+     "hasta": 31.579
+    },
+    {
+     "p": "gratis",
+     "desde": 31.625,
+     "hasta": 32.09
+    },
+    {
+     "p": "y",
+     "desde": 32.322,
+     "hasta": 32.403
+    },
+    {
+     "p": "se",
+     "desde": 32.485,
+     "hasta": 32.566
+    },
+    {
+     "p": "imprime",
+     "desde": 32.601,
+     "hasta": 32.995
+    },
+    {
+     "p": "rápido,",
+     "desde": 33.077,
+     "hasta": 33.68
+    },
+    {
+     "p": "makers",
+     "desde": 33.994,
+     "hasta": 34.435
+    },
+    {
+     "p": "de",
+     "desde": 34.505,
+     "hasta": 34.609
+    },
+    {
+     "p": "todo",
+     "desde": 34.725,
+     "hasta": 35.039
+    },
+    {
+     "p": "el",
+     "desde": 35.074,
+     "hasta": 35.12
+    },
+    {
+     "p": "mundo",
+     "desde": 35.19,
+     "hasta": 35.434
+    },
+    {
+     "p": "lo",
+     "desde": 35.492,
+     "hasta": 35.561
+    },
+    {
+     "p": "usan",
+     "desde": 35.608,
+     "hasta": 35.828
+    },
+    {
+     "p": "para",
+     "desde": 35.875,
+     "hasta": 36.014
+    },
+    {
+     "p": "comparar.",
+     "desde": 36.06,
+     "hasta": 36.687
+    }
+   ]
+  },
+  {
+   "texto": "Por eso, si tu impresora saca un Benchy perfecto, está lista para casi todo.",
+   "desde": 37.105,
+   "hasta": 41.796,
+   "palabras": [
+    {
+     "p": "Por",
+     "desde": 37.105,
+     "hasta": 37.279
+    },
+    {
+     "p": "eso,",
+     "desde": 37.338,
+     "hasta": 37.558
+    },
+    {
+     "p": "si",
+     "desde": 37.593,
+     "hasta": 37.697
+    },
+    {
+     "p": "tu",
+     "desde": 37.756,
+     "hasta": 37.814
+    },
+    {
+     "p": "impresora",
+     "desde": 37.86,
+     "hasta": 38.348
+    },
+    {
+     "p": "saca",
+     "desde": 38.394,
+     "hasta": 38.603
+    },
+    {
+     "p": "un",
+     "desde": 38.638,
+     "hasta": 38.684
+    },
+    {
+     "p": "Benchy",
+     "desde": 38.742,
+     "hasta": 39.033
+    },
+    {
+     "p": "perfecto,",
+     "desde": 39.079,
+     "hasta": 39.764
+    },
+    {
+     "p": "está",
+     "desde": 39.961,
+     "hasta": 40.286
+    },
+    {
+     "p": "lista",
+     "desde": 40.356,
+     "hasta": 40.658
+    },
+    {
+     "p": "para",
+     "desde": 40.704,
+     "hasta": 40.867
+    },
+    {
+     "p": "casi",
+     "desde": 40.913,
+     "hasta": 41.169
+    },
+    {
+     "p": "todo.",
+     "desde": 41.215,
+     "hasta": 41.796
+    }
+   ]
+  }
+ ]
+}
