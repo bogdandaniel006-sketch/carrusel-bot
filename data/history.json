@@ -460,5 +460,25 @@
   "ig_id": "18103210616111406",
   "ig_url": "https://www.instagram.com/reel/DhIzhWVJE1g/",
   "instagram": {}
+ },
+ {
+  "id": "20261220-1748",
+  "local_date": "2026-12-20",
+  "created_at": "2026-12-20T16:48:46+00:00",
+  "texts": [
+   "¿Usas PLA para todo por pura pereza? 💀",
+   "PLA a 8,99 €: facilísimo para figuras y prototipos. Cuidado: se ablanda con calor. 🎯",
+   "PETG a 7,99 €: piezas mecánicas resistentes al calor. Consigue ambos en silberg3d.com 🛠️"
+  ],
+  "title": "¿PLA o PETG para tus piezas? 🧠🔥",
+  "caption": "Deja de romper piezas funcionales usando el filamento equivocado. Tienes PLA y PETG listos en silberg3d.com al mejor precio. #impresion3d #filamento #maker #pla #petg",
+  "format": "pla_vs_petg",
+  "scene": "mesa_piezas",
+  "hook": "humor",
+  "metrics": null,
+  "publish_id": "p_inbox_url~v2.7721429149404366870",
+  "status": "SEND_TO_USER_INBOX",
+  "ig_id": "18119766536146054",
+  "ig_url": "https://www.instagram.com/p/DhLXwCeHgFe/"
  }
 ]
