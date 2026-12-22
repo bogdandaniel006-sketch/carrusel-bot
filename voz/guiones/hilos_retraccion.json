@@ -1,0 +1,18 @@
+{
+  "titulo": "Adiós a los hilos en tus impresiones 3D",
+  "tipo": "tip",
+  "descripcion_tiktok": "¿Te salen telarañas entre las piezas? El truco de la retracción 🕸️ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "producto": true,
+  "frases": [
+    "¿Sabías que esos pelitos que quedan entre tus piezas, como telas de araña, tienen solución?",
+    "Se llaman hilos y salen cuando la boquilla viaja de una pieza a otra.",
+    "El plástico fundido sigue goteando y deja un hilo fino por el camino.",
+    "El truco es la retracción: antes de viajar, la impresora tira del filamento hacia atrás.",
+    "Así baja la presión dentro de la boquilla y deja de gotear.",
+    "Si aún salen hilos, baja la temperatura unos grados y comprueba que el filamento está seco.",
+    "Y tus piezas salen limpias. En silberg3d.com tienes PETG negro de un kilo a 7,99 €.",
+    "Con envío gratis en España desde 79,99 €."
+  ]
+}
