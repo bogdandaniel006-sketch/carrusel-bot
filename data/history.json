@@ -496,5 +496,26 @@
   "ig_id": "18119766536146054",
   "ig_url": "https://www.instagram.com/p/DhLXwCeHgFe/",
   "instagram": {}
+ },
+ {
+  "id": "20261222-1754-video",
+  "local_date": "2026-12-22",
+  "created_at": "2026-12-22T16:54:53+00:00",
+  "format": "video",
+  "tipo": "tip",
+  "guion": "hilos_retraccion",
+  "title": "Adiós a los hilos en tus impresiones 3D",
+  "caption": "¿Te salen telarañas entre las piezas? El truco de la retracción 🕸️ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que esos pelitos que quedan entre tus piezas, como telas de araña, tienen solución?",
+   "Se llaman hilos y salen cuando la boquilla viaja de una pieza a otra.",
+   "El plástico fundido sigue goteando y deja un hilo fino por el camino."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7722172493247301654",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18105545015077223",
+  "ig_url": "https://www.instagram.com/reel/DhQiLD_hR4g/"
  }
 ]
