@@ -1,0 +1,606 @@
+{
+ "duracion": 45.0,
+ "frases": [
+  {
+   "texto": "¿Sabías que esos pelitos que quedan entre tus piezas, como telas de araña, tienen solución?",
+   "desde": 0.0,
+   "hasta": 4.899,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.476
+    },
+    {
+     "p": "que",
+     "desde": 0.534,
+     "hasta": 0.615
+    },
+    {
+     "p": "esos",
+     "desde": 0.65,
+     "hasta": 0.848
+    },
+    {
+     "p": "pelitos",
+     "desde": 0.894,
+     "hasta": 1.265
+    },
+    {
+     "p": "que",
+     "desde": 1.312,
+     "hasta": 1.382
+    },
+    {
+     "p": "quedan",
+     "desde": 1.44,
+     "hasta": 1.695
+    },
+    {
+     "p": "entre",
+     "desde": 1.753,
+     "hasta": 1.974
+    },
+    {
+     "p": "tus",
+     "desde": 2.02,
+     "hasta": 2.159
+    },
+    {
+     "p": "piezas,",
+     "desde": 2.218,
+     "hasta": 2.647
+    },
+    {
+     "p": "como",
+     "desde": 2.694,
+     "hasta": 2.914
+    },
+    {
+     "p": "telas",
+     "desde": 2.961,
+     "hasta": 3.228
+    },
+    {
+     "p": "de",
+     "desde": 3.274,
+     "hasta": 3.332
+    },
+    {
+     "p": "araña,",
+     "desde": 3.367,
+     "hasta": 3.785
+    },
+    {
+     "p": "tienen",
+     "desde": 3.843,
+     "hasta": 4.168
+    },
+    {
+     "p": "solución?",
+     "desde": 4.214,
+     "hasta": 4.899
+    }
+   ]
+  },
+  {
+   "texto": "Se llaman hilos y salen cuando la boquilla viaja de una pieza a otra.",
+   "desde": 5.48,
+   "hasta": 9.938,
+   "palabras": [
+    {
+     "p": "Se",
+     "desde": 5.48,
+     "hasta": 5.654
+    },
+    {
+     "p": "llaman",
+     "desde": 5.677,
+     "hasta": 6.014
+    },
+    {
+     "p": "hilos",
+     "desde": 6.13,
+     "hasta": 6.583
+    },
+    {
+     "p": "y",
+     "desde": 6.85,
+     "hasta": 6.966
+    },
+    {
+     "p": "salen",
+     "desde": 7.059,
+     "hasta": 7.384
+    },
+    {
+     "p": "cuando",
+     "desde": 7.442,
+     "hasta": 7.697
+    },
+    {
+     "p": "la",
+     "desde": 7.732,
+     "hasta": 7.779
+    },
+    {
+     "p": "boquilla",
+     "desde": 7.825,
+     "hasta": 8.185
+    },
+    {
+     "p": "viaja",
+     "desde": 8.243,
+     "hasta": 8.58
+    },
+    {
+     "p": "de",
+     "desde": 8.638,
+     "hasta": 8.696
+    },
+    {
+     "p": "una",
+     "desde": 8.754,
+     "hasta": 8.905
+    },
+    {
+     "p": "pieza",
+     "desde": 8.951,
+     "hasta": 9.253
+    },
+    {
+     "p": "a",
+     "desde": 9.288,
+     "hasta": 9.311
+    },
+    {
+     "p": "otra.",
+     "desde": 9.404,
+     "hasta": 9.938
+    }
+   ]
+  },
+  {
+   "texto": "El plástico fundido sigue goteando y deja un hilo fino por el camino.",
+   "desde": 10.6,
+   "hasta": 14.664,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 10.6,
+     "hasta": 10.762
+    },
+    {
+     "p": "plástico",
+     "desde": 10.82,
+     "hasta": 11.262
+    },
+    {
+     "p": "fundido",
+     "desde": 11.308,
+     "hasta": 11.726
+    },
+    {
+     "p": "sigue",
+     "desde": 11.784,
+     "hasta": 12.063
+    },
+    {
+     "p": "goteando",
+     "desde": 12.109,
+     "hasta": 12.585
+    },
+    {
+     "p": "y",
+     "desde": 12.632,
+     "hasta": 12.666
+    },
+    {
+     "p": "deja",
+     "desde": 12.736,
+     "hasta": 12.98
+    },
+    {
+     "p": "un",
+     "desde": 13.026,
+     "hasta": 13.108
+    },
+    {
+     "p": "hilo",
+     "desde": 13.166,
+     "hasta": 13.375
+    },
+    {
+     "p": "fino",
+     "desde": 13.433,
+     "hasta": 13.7
+    },
+    {
+     "p": "por",
+     "desde": 13.746,
+     "hasta": 13.886
+    },
+    {
+     "p": "el",
+     "desde": 13.944,
+     "hasta": 14.002
+    },
+    {
+     "p": "camino.",
+     "desde": 14.06,
+     "hasta": 14.664
+    }
+   ]
+  },
+  {
+   "texto": "El truco es la retracción: antes de viajar, la impresora tira del filamento hacia atrás.",
+   "desde": 15.244,
+   "hasta": 21.49,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 15.244,
+     "hasta": 15.407
+    },
+    {
+     "p": "truco",
+     "desde": 15.465,
+     "hasta": 15.941
+    },
+    {
+     "p": "es",
+     "desde": 16.254,
+     "hasta": 16.452
+    },
+    {
+     "p": "la",
+     "desde": 16.568,
+     "hasta": 16.661
+    },
+    {
+     "p": "retracción:",
+     "desde": 16.777,
+     "hasta": 17.682
+    },
+    {
+     "p": "antes",
+     "desde": 18.042,
+     "hasta": 18.356
+    },
+    {
+     "p": "de",
+     "desde": 18.39,
+     "hasta": 18.437
+    },
+    {
+     "p": "viajar,",
+     "desde": 18.483,
+     "hasta": 18.924
+    },
+    {
+     "p": "la",
+     "desde": 18.959,
+     "hasta": 19.029
+    },
+    {
+     "p": "impresora",
+     "desde": 19.064,
+     "hasta": 19.586
+    },
+    {
+     "p": "tira",
+     "desde": 19.679,
+     "hasta": 19.981
+    },
+    {
+     "p": "del",
+     "desde": 20.039,
+     "hasta": 20.167
+    },
+    {
+     "p": "filamento",
+     "desde": 20.225,
+     "hasta": 20.689
+    },
+    {
+     "p": "hacia",
+     "desde": 20.712,
+     "hasta": 20.921
+    },
+    {
+     "p": "atrás.",
+     "desde": 20.945,
+     "hasta": 21.49
+    }
+   ]
+  },
+  {
+   "texto": "Así baja la presión dentro de la boquilla y deja de gotear.",
+   "desde": 21.85,
+   "hasta": 25.6,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 21.85,
+     "hasta": 22.175
+    },
+    {
+     "p": "baja",
+     "desde": 22.245,
+     "hasta": 22.512
+    },
+    {
+     "p": "la",
+     "desde": 22.547,
+     "hasta": 22.616
+    },
+    {
+     "p": "presión",
+     "desde": 22.663,
+     "hasta": 23.034
+    },
+    {
+     "p": "dentro",
+     "desde": 23.104,
+     "hasta": 23.429
+    },
+    {
+     "p": "de",
+     "desde": 23.476,
+     "hasta": 23.522
+    },
+    {
+     "p": "la",
+     "desde": 23.557,
+     "hasta": 23.603
+    },
+    {
+     "p": "boquilla",
+     "desde": 23.638,
+     "hasta": 24.068
+    },
+    {
+     "p": "y",
+     "desde": 24.381,
+     "hasta": 24.497
+    },
+    {
+     "p": "deja",
+     "desde": 24.59,
+     "hasta": 24.857
+    },
+    {
+     "p": "de",
+     "desde": 24.904,
+     "hasta": 24.973
+    },
+    {
+     "p": "gotear.",
+     "desde": 25.008,
+     "hasta": 25.6
+    }
+   ]
+  },
+  {
+   "texto": "Si aún salen hilos, baja la temperatura unos grados y comprueba que el filamento está seco.",
+   "desde": 26.262,
+   "hasta": 31.393,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 26.262,
+     "hasta": 26.425
+    },
+    {
+     "p": "aún",
+     "desde": 26.459,
+     "hasta": 26.587
+    },
+    {
+     "p": "salen",
+     "desde": 26.645,
+     "hasta": 26.912
+    },
+    {
+     "p": "hilos,",
+     "desde": 26.959,
+     "hasta": 27.481
+    },
+    {
+     "p": "baja",
+     "desde": 27.644,
+     "hasta": 27.887
+    },
+    {
+     "p": "la",
+     "desde": 27.911,
+     "hasta": 27.98
+    },
+    {
+     "p": "temperatura",
+     "desde": 28.027,
+     "hasta": 28.561
+    },
+    {
+     "p": "unos",
+     "desde": 28.596,
+     "hasta": 28.781
+    },
+    {
+     "p": "grados",
+     "desde": 28.828,
+     "hasta": 29.164
+    },
+    {
+     "p": "y",
+     "desde": 29.222,
+     "hasta": 29.246
+    },
+    {
+     "p": "comprueba",
+     "desde": 29.304,
+     "hasta": 29.745
+    },
+    {
+     "p": "que",
+     "desde": 29.803,
+     "hasta": 29.884
+    },
+    {
+     "p": "el",
+     "desde": 29.907,
+     "hasta": 29.977
+    },
+    {
+     "p": "filamento",
+     "desde": 30.035,
+     "hasta": 30.511
+    },
+    {
+     "p": "está",
+     "desde": 30.557,
+     "hasta": 30.79
+    },
+    {
+     "p": "seco.",
+     "desde": 30.859,
+     "hasta": 31.393
+    }
+   ]
+  },
+  {
+   "texto": "Y tus piezas salen limpias. En silberg3d.com tienes PETG negro de un kilo a 7,99 €.",
+   "desde": 31.753,
+   "hasta": 39.985,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 31.753,
+     "hasta": 31.869
+    },
+    {
+     "p": "tus",
+     "desde": 31.939,
+     "hasta": 32.09
+    },
+    {
+     "p": "piezas",
+     "desde": 32.125,
+     "hasta": 32.461
+    },
+    {
+     "p": "salen",
+     "desde": 32.485,
+     "hasta": 32.786
+    },
+    {
+     "p": "limpias.",
+     "desde": 32.844,
+     "hasta": 33.471
+    },
+    {
+     "p": "En",
+     "desde": 33.785,
+     "hasta": 33.959
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 34.029,
+     "hasta": 36.026
+    },
+    {
+     "p": "tienes",
+     "desde": 36.223,
+     "hasta": 36.595
+    },
+    {
+     "p": "PETG",
+     "desde": 36.664,
+     "hasta": 37.163
+    },
+    {
+     "p": "negro",
+     "desde": 37.326,
+     "hasta": 37.605
+    },
+    {
+     "p": "de",
+     "desde": 37.651,
+     "hasta": 37.709
+    },
+    {
+     "p": "un",
+     "desde": 37.744,
+     "hasta": 37.79
+    },
+    {
+     "p": "kilo",
+     "desde": 37.86,
+     "hasta": 38.15
+    },
+    {
+     "p": "a",
+     "desde": 38.208,
+     "hasta": 38.243
+    },
+    {
+     "p": "7,99",
+     "desde": 38.382,
+     "hasta": 39.485
+    },
+    {
+     "p": "€.",
+     "desde": 39.625,
+     "hasta": 39.985
+    }
+   ]
+  },
+  {
+   "texto": "Con envío gratis en España desde 79,99 €.",
+   "desde": 40.646,
+   "hasta": 45.0,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 40.646,
+     "hasta": 40.821
+    },
+    {
+     "p": "envío",
+     "desde": 40.879,
+     "hasta": 41.146
+    },
+    {
+     "p": "gratis",
+     "desde": 41.204,
+     "hasta": 41.575
+    },
+    {
+     "p": "en",
+     "desde": 41.633,
+     "hasta": 41.691
+    },
+    {
+     "p": "España",
+     "desde": 41.761,
+     "hasta": 42.132
+    },
+    {
+     "p": "desde",
+     "desde": 42.191,
+     "hasta": 42.469
+    },
+    {
+     "p": "79,99",
+     "desde": 42.562,
+     "hasta": 44.327
+    },
+    {
+     "p": "€.",
+     "desde": 44.443,
+     "hasta": 45.0
+    }
+   ]
+  }
+ ]
+}
