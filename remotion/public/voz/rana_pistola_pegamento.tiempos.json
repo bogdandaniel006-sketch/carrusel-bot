@@ -1,0 +1,596 @@
+{
+ "duracion": 40.543,
+ "frases": [
+  {
+   "texto": "¿Sabías que la impresora 3D de filamento nació de una pistola de pegamento y una rana?",
+   "desde": 0.0,
+   "hasta": 5.631,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.511
+    },
+    {
+     "p": "que",
+     "desde": 0.569,
+     "hasta": 0.65
+    },
+    {
+     "p": "la",
+     "desde": 0.697,
+     "hasta": 0.743
+    },
+    {
+     "p": "impresora",
+     "desde": 0.778,
+     "hasta": 1.242
+    },
+    {
+     "p": "3D",
+     "desde": 1.358,
+     "hasta": 1.637
+    },
+    {
+     "p": "de",
+     "desde": 1.8,
+     "hasta": 1.881
+    },
+    {
+     "p": "filamento",
+     "desde": 1.927,
+     "hasta": 2.438
+    },
+    {
+     "p": "nació",
+     "desde": 2.496,
+     "hasta": 2.81
+    },
+    {
+     "p": "de",
+     "desde": 2.879,
+     "hasta": 2.937
+    },
+    {
+     "p": "una",
+     "desde": 3.019,
+     "hasta": 3.193
+    },
+    {
+     "p": "pistola",
+     "desde": 3.262,
+     "hasta": 3.796
+    },
+    {
+     "p": "de",
+     "desde": 3.843,
+     "hasta": 3.913
+    },
+    {
+     "p": "pegamento",
+     "desde": 3.971,
+     "hasta": 4.563
+    },
+    {
+     "p": "y",
+     "desde": 4.725,
+     "hasta": 4.795
+    },
+    {
+     "p": "una",
+     "desde": 4.876,
+     "hasta": 5.027
+    },
+    {
+     "p": "rana?",
+     "desde": 5.097,
+     "hasta": 5.631
+    }
+   ]
+  },
+  {
+   "texto": "En 1988, el ingeniero Scott Crump quería hacerle una ranita de juguete a su hija.",
+   "desde": 6.049,
+   "hasta": 12.864,
+   "palabras": [
+    {
+     "p": "En",
+     "desde": 6.049,
+     "hasta": 6.177
+    },
+    {
+     "p": "1988,",
+     "desde": 6.235,
+     "hasta": 7.964
+    },
+    {
+     "p": "el",
+     "desde": 8.104,
+     "hasta": 8.243
+    },
+    {
+     "p": "ingeniero",
+     "desde": 8.313,
+     "hasta": 8.87
+    },
+    {
+     "p": "Scott",
+     "desde": 9.102,
+     "hasta": 9.462
+    },
+    {
+     "p": "Crump",
+     "desde": 9.578,
+     "hasta": 9.973
+    },
+    {
+     "p": "quería",
+     "desde": 10.286,
+     "hasta": 10.6
+    },
+    {
+     "p": "hacerle",
+     "desde": 10.623,
+     "hasta": 11.006
+    },
+    {
+     "p": "una",
+     "desde": 11.053,
+     "hasta": 11.215
+    },
+    {
+     "p": "ranita",
+     "desde": 11.285,
+     "hasta": 11.633
+    },
+    {
+     "p": "de",
+     "desde": 11.68,
+     "hasta": 11.738
+    },
+    {
+     "p": "juguete",
+     "desde": 11.784,
+     "hasta": 12.144
+    },
+    {
+     "p": "a",
+     "desde": 12.179,
+     "hasta": 12.202
+    },
+    {
+     "p": "su",
+     "desde": 12.237,
+     "hasta": 12.341
+    },
+    {
+     "p": "hija.",
+     "desde": 12.388,
+     "hasta": 12.864
+    }
+   ]
+  },
+  {
+   "texto": "Así que llenó una pistola de pegamento con plástico y cera de vela.",
+   "desde": 13.224,
+   "hasta": 16.997,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 13.224,
+     "hasta": 13.514
+    },
+    {
+     "p": "que",
+     "desde": 13.595,
+     "hasta": 13.688
+    },
+    {
+     "p": "llenó",
+     "desde": 13.723,
+     "hasta": 13.967
+    },
+    {
+     "p": "una",
+     "desde": 14.002,
+     "hasta": 14.141
+    },
+    {
+     "p": "pistola",
+     "desde": 14.187,
+     "hasta": 14.571
+    },
+    {
+     "p": "de",
+     "desde": 14.629,
+     "hasta": 14.698
+    },
+    {
+     "p": "pegamento",
+     "desde": 14.745,
+     "hasta": 15.244
+    },
+    {
+     "p": "con",
+     "desde": 15.302,
+     "hasta": 15.43
+    },
+    {
+     "p": "plástico",
+     "desde": 15.488,
+     "hasta": 15.987
+    },
+    {
+     "p": "y",
+     "desde": 16.022,
+     "hasta": 16.057
+    },
+    {
+     "p": "cera",
+     "desde": 16.126,
+     "hasta": 16.417
+    },
+    {
+     "p": "de",
+     "desde": 16.475,
+     "hasta": 16.533
+    },
+    {
+     "p": "vela.",
+     "desde": 16.579,
+     "hasta": 16.997
+    }
+   ]
+  },
+  {
+   "texto": "Y fue formando la rana capa a capa, cada una sobre la anterior.",
+   "desde": 17.311,
+   "hasta": 21.606,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 17.311,
+     "hasta": 17.38
+    },
+    {
+     "p": "fue",
+     "desde": 17.462,
+     "hasta": 17.613
+    },
+    {
+     "p": "formando",
+     "desde": 17.671,
+     "hasta": 18.112
+    },
+    {
+     "p": "la",
+     "desde": 18.17,
+     "hasta": 18.24
+    },
+    {
+     "p": "rana",
+     "desde": 18.356,
+     "hasta": 18.611
+    },
+    {
+     "p": "capa",
+     "desde": 18.681,
+     "hasta": 19.006
+    },
+    {
+     "p": "a",
+     "desde": 19.041,
+     "hasta": 19.076
+    },
+    {
+     "p": "capa,",
+     "desde": 19.134,
+     "hasta": 19.679
+    },
+    {
+     "p": "cada",
+     "desde": 19.877,
+     "hasta": 20.12
+    },
+    {
+     "p": "una",
+     "desde": 20.202,
+     "hasta": 20.445
+    },
+    {
+     "p": "sobre",
+     "desde": 20.515,
+     "hasta": 20.817
+    },
+    {
+     "p": "la",
+     "desde": 20.863,
+     "hasta": 20.922
+    },
+    {
+     "p": "anterior.",
+     "desde": 20.956,
+     "hasta": 21.606
+    }
+   ]
+  },
+  {
+   "texto": "Funcionó tan bien que pensó: ¿y si una máquina moviera la boquilla sola?",
+   "desde": 22.094,
+   "hasta": 26.761,
+   "palabras": [
+    {
+     "p": "Funcionó",
+     "desde": 22.094,
+     "hasta": 22.593
+    },
+    {
+     "p": "tan",
+     "desde": 22.663,
+     "hasta": 22.814
+    },
+    {
+     "p": "bien",
+     "desde": 22.884,
+     "hasta": 23.093
+    },
+    {
+     "p": "que",
+     "desde": 23.185,
+     "hasta": 23.278
+    },
+    {
+     "p": "pensó:",
+     "desde": 23.325,
+     "hasta": 23.928
+    },
+    {
+     "p": "¿y",
+     "desde": 24.242,
+     "hasta": 24.555
+    },
+    {
+     "p": "si",
+     "desde": 24.637,
+     "hasta": 24.741
+    },
+    {
+     "p": "una",
+     "desde": 24.799,
+     "hasta": 24.939
+    },
+    {
+     "p": "máquina",
+     "desde": 24.985,
+     "hasta": 25.31
+    },
+    {
+     "p": "moviera",
+     "desde": 25.357,
+     "hasta": 25.705
+    },
+    {
+     "p": "la",
+     "desde": 25.751,
+     "hasta": 25.809
+    },
+    {
+     "p": "boquilla",
+     "desde": 25.844,
+     "hasta": 26.227
+    },
+    {
+     "p": "sola?",
+     "desde": 26.274,
+     "hasta": 26.761
+    }
+   ]
+  },
+  {
+   "texto": "Al año siguiente patentó la idea: el modelado por deposición fundida.",
+   "desde": 27.423,
+   "hasta": 31.788,
+   "palabras": [
+    {
+     "p": "Al",
+     "desde": 27.423,
+     "hasta": 27.574
+    },
+    {
+     "p": "año",
+     "desde": 27.597,
+     "hasta": 27.783
+    },
+    {
+     "p": "siguiente",
+     "desde": 27.829,
+     "hasta": 28.247
+    },
+    {
+     "p": "patentó",
+     "desde": 28.294,
+     "hasta": 28.7
+    },
+    {
+     "p": "la",
+     "desde": 28.758,
+     "hasta": 28.828
+    },
+    {
+     "p": "idea:",
+     "desde": 28.863,
+     "hasta": 29.327
+    },
+    {
+     "p": "el",
+     "desde": 29.641,
+     "hasta": 29.757
+    },
+    {
+     "p": "modelado",
+     "desde": 29.838,
+     "hasta": 30.291
+    },
+    {
+     "p": "por",
+     "desde": 30.349,
+     "hasta": 30.477
+    },
+    {
+     "p": "deposición",
+     "desde": 30.546,
+     "hasta": 31.103
+    },
+    {
+     "p": "fundida.",
+     "desde": 31.15,
+     "hasta": 31.788
+    }
+   ]
+  },
+  {
+   "texto": "Un hilo de plástico se funde en una boquilla y se deposita capa a capa.",
+   "desde": 32.148,
+   "hasta": 36.607,
+   "palabras": [
+    {
+     "p": "Un",
+     "desde": 32.148,
+     "hasta": 32.334
+    },
+    {
+     "p": "hilo",
+     "desde": 32.369,
+     "hasta": 32.555
+    },
+    {
+     "p": "de",
+     "desde": 32.613,
+     "hasta": 32.683
+    },
+    {
+     "p": "plástico",
+     "desde": 32.729,
+     "hasta": 33.182
+    },
+    {
+     "p": "se",
+     "desde": 33.228,
+     "hasta": 33.31
+    },
+    {
+     "p": "funde",
+     "desde": 33.368,
+     "hasta": 33.646
+    },
+    {
+     "p": "en",
+     "desde": 33.67,
+     "hasta": 33.728
+    },
+    {
+     "p": "una",
+     "desde": 33.809,
+     "hasta": 33.925
+    },
+    {
+     "p": "boquilla",
+     "desde": 33.972,
+     "hasta": 34.401
+    },
+    {
+     "p": "y",
+     "desde": 34.633,
+     "hasta": 34.715
+    },
+    {
+     "p": "se",
+     "desde": 34.796,
+     "hasta": 34.9
+    },
+    {
+     "p": "deposita",
+     "desde": 34.958,
+     "hasta": 35.527
+    },
+    {
+     "p": "capa",
+     "desde": 35.609,
+     "hasta": 35.957
+    },
+    {
+     "p": "a",
+     "desde": 35.992,
+     "hasta": 36.015
+    },
+    {
+     "p": "capa.",
+     "desde": 36.085,
+     "hasta": 36.607
+    }
+   ]
+  },
+  {
+   "texto": "Es justo lo que hace hoy cualquier impresora 3D de filamento.",
+   "desde": 36.967,
+   "hasta": 40.543,
+   "palabras": [
+    {
+     "p": "Es",
+     "desde": 36.967,
+     "hasta": 37.164
+    },
+    {
+     "p": "justo",
+     "desde": 37.199,
+     "hasta": 37.489
+    },
+    {
+     "p": "lo",
+     "desde": 37.536,
+     "hasta": 37.605
+    },
+    {
+     "p": "que",
+     "desde": 37.652,
+     "hasta": 37.733
+    },
+    {
+     "p": "hace",
+     "desde": 37.768,
+     "hasta": 37.942
+    },
+    {
+     "p": "hoy",
+     "desde": 37.989,
+     "hasta": 38.128
+    },
+    {
+     "p": "cualquier",
+     "desde": 38.186,
+     "hasta": 38.534
+    },
+    {
+     "p": "impresora",
+     "desde": 38.592,
+     "hasta": 39.092
+    },
+    {
+     "p": "3D",
+     "desde": 39.208,
+     "hasta": 39.486
+    },
+    {
+     "p": "de",
+     "desde": 39.602,
+     "hasta": 39.66
+    },
+    {
+     "p": "filamento.",
+     "desde": 39.695,
+     "hasta": 40.543
+    }
+   ]
+  }
+ ]
+}
