@@ -1,0 +1,18 @@
+{
+  "titulo": "Por qué se levantan las esquinas de tus impresiones 3D",
+  "tipo": "tip",
+  "descripcion_tiktok": "¿Se te despegan las esquinas de la pieza? Así se evita el warping 📐 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "producto": true,
+  "frases": [
+    "¿Sabías que el plástico encoge al enfriarse? Por eso a veces se levantan las esquinas de tu pieza.",
+    "Se llama warping, y pasa sobre todo en piezas largas y planas.",
+    "Cada capa se enfría, encoge y tira de las de abajo, hasta despegar las esquinas.",
+    "Primer truco: limpia la cama y caliéntala; para PLA, unos 60 grados.",
+    "Segundo: añade un brim, un borde fino que agarra la pieza a la cama.",
+    "Y aleja la impresora de ventanas y corrientes de aire.",
+    "Así tus piezas salen planas. En silberg3d.com tienes PLA negro y blanco de un kilo a 8,99 €.",
+    "Y preparamos tus pedidos en 72 horas, con envío desde España."
+  ]
+}
