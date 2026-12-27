@@ -1,0 +1,611 @@
+{
+ "duracion": 44.536,
+ "frases": [
+  {
+   "texto": "¿Sabías que el plástico encoge al enfriarse? Por eso a veces se levantan las esquinas de tu pieza.",
+   "desde": 0.0,
+   "hasta": 6.095,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.522
+    },
+    {
+     "p": "que",
+     "desde": 0.569,
+     "hasta": 0.639
+    },
+    {
+     "p": "el",
+     "desde": 0.662,
+     "hasta": 0.72
+    },
+    {
+     "p": "plástico",
+     "desde": 0.789,
+     "hasta": 1.254
+    },
+    {
+     "p": "encoge",
+     "desde": 1.289,
+     "hasta": 1.695
+    },
+    {
+     "p": "al",
+     "desde": 1.741,
+     "hasta": 1.811
+    },
+    {
+     "p": "enfriarse?",
+     "desde": 1.881,
+     "hasta": 2.763
+    },
+    {
+     "p": "Por",
+     "desde": 3.251,
+     "hasta": 3.425
+    },
+    {
+     "p": "eso",
+     "desde": 3.483,
+     "hasta": 3.646
+    },
+    {
+     "p": "a",
+     "desde": 3.669,
+     "hasta": 3.692
+    },
+    {
+     "p": "veces",
+     "desde": 3.727,
+     "hasta": 4.087
+    },
+    {
+     "p": "se",
+     "desde": 4.11,
+     "hasta": 4.191
+    },
+    {
+     "p": "levantan",
+     "desde": 4.238,
+     "hasta": 4.644
+    },
+    {
+     "p": "las",
+     "desde": 4.69,
+     "hasta": 4.818
+    },
+    {
+     "p": "esquinas",
+     "desde": 4.888,
+     "hasta": 5.294
+    },
+    {
+     "p": "de",
+     "desde": 5.341,
+     "hasta": 5.399
+    },
+    {
+     "p": "tu",
+     "desde": 5.445,
+     "hasta": 5.526
+    },
+    {
+     "p": "pieza.",
+     "desde": 5.561,
+     "hasta": 6.095
+    }
+   ]
+  },
+  {
+   "texto": "Se llama warping, y pasa sobre todo en piezas largas y planas.",
+   "desde": 6.757,
+   "hasta": 10.809,
+   "palabras": [
+    {
+     "p": "Se",
+     "desde": 6.757,
+     "hasta": 6.908
+    },
+    {
+     "p": "llama",
+     "desde": 6.943,
+     "hasta": 7.221
+    },
+    {
+     "p": "warping,",
+     "desde": 7.314,
+     "hasta": 7.999
+    },
+    {
+     "p": "y",
+     "desde": 8.197,
+     "hasta": 8.278
+    },
+    {
+     "p": "pasa",
+     "desde": 8.371,
+     "hasta": 8.615
+    },
+    {
+     "p": "sobre",
+     "desde": 8.661,
+     "hasta": 8.893
+    },
+    {
+     "p": "todo",
+     "desde": 8.94,
+     "hasta": 9.137
+    },
+    {
+     "p": "en",
+     "desde": 9.183,
+     "hasta": 9.242
+    },
+    {
+     "p": "piezas",
+     "desde": 9.3,
+     "hasta": 9.636
+    },
+    {
+     "p": "largas",
+     "desde": 9.729,
+     "hasta": 10.066
+    },
+    {
+     "p": "y",
+     "desde": 10.112,
+     "hasta": 10.136
+    },
+    {
+     "p": "planas.",
+     "desde": 10.182,
+     "hasta": 10.809
+    }
+   ]
+  },
+  {
+   "texto": "Cada capa se enfría, encoge y tira de las de abajo, hasta despegar las esquinas.",
+   "desde": 11.297,
+   "hasta": 16.962,
+   "palabras": [
+    {
+     "p": "Cada",
+     "desde": 11.297,
+     "hasta": 11.54
+    },
+    {
+     "p": "capa",
+     "desde": 11.587,
+     "hasta": 11.842
+    },
+    {
+     "p": "se",
+     "desde": 11.9,
+     "hasta": 12.005
+    },
+    {
+     "p": "enfría,",
+     "desde": 12.051,
+     "hasta": 12.736
+    },
+    {
+     "p": "encoge",
+     "desde": 12.934,
+     "hasta": 13.526
+    },
+    {
+     "p": "y",
+     "desde": 13.723,
+     "hasta": 13.839
+    },
+    {
+     "p": "tira",
+     "desde": 13.955,
+     "hasta": 14.199
+    },
+    {
+     "p": "de",
+     "desde": 14.257,
+     "hasta": 14.327
+    },
+    {
+     "p": "las",
+     "desde": 14.373,
+     "hasta": 14.489
+    },
+    {
+     "p": "de",
+     "desde": 14.536,
+     "hasta": 14.594
+    },
+    {
+     "p": "abajo,",
+     "desde": 14.629,
+     "hasta": 15.116
+    },
+    {
+     "p": "hasta",
+     "desde": 15.186,
+     "hasta": 15.464
+    },
+    {
+     "p": "despegar",
+     "desde": 15.511,
+     "hasta": 15.975
+    },
+    {
+     "p": "las",
+     "desde": 16.056,
+     "hasta": 16.196
+    },
+    {
+     "p": "esquinas.",
+     "desde": 16.265,
+     "hasta": 16.962
+    }
+   ]
+  },
+  {
+   "texto": "Primer truco: limpia la cama y caliéntala; para PLA, unos 60 grados.",
+   "desde": 17.74,
+   "hasta": 23.115,
+   "palabras": [
+    {
+     "p": "Primer",
+     "desde": 17.74,
+     "hasta": 18.053
+    },
+    {
+     "p": "truco:",
+     "desde": 18.123,
+     "hasta": 18.657
+    },
+    {
+     "p": "limpia",
+     "desde": 18.924,
+     "hasta": 19.272
+    },
+    {
+     "p": "la",
+     "desde": 19.307,
+     "hasta": 19.365
+    },
+    {
+     "p": "cama",
+     "desde": 19.423,
+     "hasta": 19.679
+    },
+    {
+     "p": "y",
+     "desde": 19.713,
+     "hasta": 19.748
+    },
+    {
+     "p": "caliéntala;",
+     "desde": 19.806,
+     "hasta": 20.596
+    },
+    {
+     "p": "para",
+     "desde": 20.956,
+     "hasta": 21.176
+    },
+    {
+     "p": "PLA,",
+     "desde": 21.234,
+     "hasta": 21.606
+    },
+    {
+     "p": "unos",
+     "desde": 21.768,
+     "hasta": 22.035
+    },
+    {
+     "p": "60",
+     "desde": 22.093,
+     "hasta": 22.453
+    },
+    {
+     "p": "grados.",
+     "desde": 22.535,
+     "hasta": 23.115
+    }
+   ]
+  },
+  {
+   "texto": "Segundo: añade un brim, un borde fino que agarra la pieza a la cama.",
+   "desde": 23.696,
+   "hasta": 28.363,
+   "palabras": [
+    {
+     "p": "Segundo:",
+     "desde": 23.696,
+     "hasta": 24.485
+    },
+    {
+     "p": "añade",
+     "desde": 24.752,
+     "hasta": 25.124
+    },
+    {
+     "p": "un",
+     "desde": 25.182,
+     "hasta": 25.24
+    },
+    {
+     "p": "brim,",
+     "desde": 25.286,
+     "hasta": 25.681
+    },
+    {
+     "p": "un",
+     "desde": 25.913,
+     "hasta": 26.006
+    },
+    {
+     "p": "borde",
+     "desde": 26.052,
+     "hasta": 26.331
+    },
+    {
+     "p": "fino",
+     "desde": 26.401,
+     "hasta": 26.703
+    },
+    {
+     "p": "que",
+     "desde": 26.772,
+     "hasta": 26.877
+    },
+    {
+     "p": "agarra",
+     "desde": 26.912,
+     "hasta": 27.26
+    },
+    {
+     "p": "la",
+     "desde": 27.318,
+     "hasta": 27.376
+    },
+    {
+     "p": "pieza",
+     "desde": 27.422,
+     "hasta": 27.689
+    },
+    {
+     "p": "a",
+     "desde": 27.713,
+     "hasta": 27.736
+    },
+    {
+     "p": "la",
+     "desde": 27.794,
+     "hasta": 27.864
+    },
+    {
+     "p": "cama.",
+     "desde": 27.922,
+     "hasta": 28.363
+    }
+   ]
+  },
+  {
+   "texto": "Y aleja la impresora de ventanas y corrientes de aire.",
+   "desde": 28.63,
+   "hasta": 31.602,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 28.63,
+     "hasta": 28.723
+    },
+    {
+     "p": "aleja",
+     "desde": 28.792,
+     "hasta": 29.071
+    },
+    {
+     "p": "la",
+     "desde": 29.117,
+     "hasta": 29.176
+    },
+    {
+     "p": "impresora",
+     "desde": 29.21,
+     "hasta": 29.733
+    },
+    {
+     "p": "de",
+     "desde": 29.779,
+     "hasta": 29.837
+    },
+    {
+     "p": "ventanas",
+     "desde": 29.884,
+     "hasta": 30.348
+    },
+    {
+     "p": "y",
+     "desde": 30.406,
+     "hasta": 30.429
+    },
+    {
+     "p": "corrientes",
+     "desde": 30.487,
+     "hasta": 30.998
+    },
+    {
+     "p": "de",
+     "desde": 31.045,
+     "hasta": 31.126
+    },
+    {
+     "p": "aire.",
+     "desde": 31.184,
+     "hasta": 31.602
+    }
+   ]
+  },
+  {
+   "texto": "Así tus piezas salen planas. En silberg3d.com tienes PLA negro y blanco de un kilo a 8,99 €.",
+   "desde": 31.916,
+   "hasta": 40.171,
+   "palabras": [
+    {
+     "p": "Así",
+     "desde": 31.916,
+     "hasta": 32.218
+    },
+    {
+     "p": "tus",
+     "desde": 32.299,
+     "hasta": 32.462
+    },
+    {
+     "p": "piezas",
+     "desde": 32.52,
+     "hasta": 32.891
+    },
+    {
+     "p": "salen",
+     "desde": 32.914,
+     "hasta": 33.216
+    },
+    {
+     "p": "planas.",
+     "desde": 33.274,
+     "hasta": 33.855
+    },
+    {
+     "p": "En",
+     "desde": 34.168,
+     "hasta": 34.331
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 34.389,
+     "hasta": 36.177
+    },
+    {
+     "p": "tienes",
+     "desde": 36.246,
+     "hasta": 36.537
+    },
+    {
+     "p": "PLA",
+     "desde": 36.618,
+     "hasta": 36.792
+    },
+    {
+     "p": "negro",
+     "desde": 36.85,
+     "hasta": 37.164
+    },
+    {
+     "p": "y",
+     "desde": 37.198,
+     "hasta": 37.222
+    },
+    {
+     "p": "blanco",
+     "desde": 37.28,
+     "hasta": 37.628
+    },
+    {
+     "p": "de",
+     "desde": 37.674,
+     "hasta": 37.733
+    },
+    {
+     "p": "un",
+     "desde": 37.791,
+     "hasta": 37.849
+    },
+    {
+     "p": "kilo",
+     "desde": 37.907,
+     "hasta": 38.185
+    },
+    {
+     "p": "a",
+     "desde": 38.383,
+     "hasta": 38.499
+    },
+    {
+     "p": "8,99",
+     "desde": 38.568,
+     "hasta": 39.625
+    },
+    {
+     "p": "€.",
+     "desde": 39.741,
+     "hasta": 40.171
+    }
+   ]
+  },
+  {
+   "texto": "Y preparamos tus pedidos en 72 horas, con envío desde España.",
+   "desde": 40.658,
+   "hasta": 44.536,
+   "palabras": [
+    {
+     "p": "Y",
+     "desde": 40.658,
+     "hasta": 40.74
+    },
+    {
+     "p": "preparamos",
+     "desde": 40.821,
+     "hasta": 41.32
+    },
+    {
+     "p": "tus",
+     "desde": 41.366,
+     "hasta": 41.506
+    },
+    {
+     "p": "pedidos",
+     "desde": 41.564,
+     "hasta": 41.97
+    },
+    {
+     "p": "en",
+     "desde": 42.028,
+     "hasta": 42.086
+    },
+    {
+     "p": "72",
+     "desde": 42.156,
+     "hasta": 42.702
+    },
+    {
+     "p": "horas,",
+     "desde": 42.771,
+     "hasta": 43.061
+    },
+    {
+     "p": "con",
+     "desde": 43.096,
+     "hasta": 43.224
+    },
+    {
+     "p": "envío",
+     "desde": 43.282,
+     "hasta": 43.549
+    },
+    {
+     "p": "desde",
+     "desde": 43.607,
+     "hasta": 43.839
+    },
+    {
+     "p": "España.",
+     "desde": 43.874,
+     "hasta": 44.536
+    }
+   ]
+  }
+ ]
+}
