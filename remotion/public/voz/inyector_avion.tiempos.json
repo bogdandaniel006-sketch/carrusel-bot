@@ -1,0 +1,591 @@
+{
+ "duracion": 42.585,
+ "frases": [
+  {
+   "texto": "¿Sabías que dentro de muchos motores de avión vuela una pieza impresa en 3D?",
+   "desde": 0.0,
+   "hasta": 4.795,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.453
+    },
+    {
+     "p": "que",
+     "desde": 0.511,
+     "hasta": 0.615
+    },
+    {
+     "p": "dentro",
+     "desde": 0.697,
+     "hasta": 1.022
+    },
+    {
+     "p": "de",
+     "desde": 1.068,
+     "hasta": 1.115
+    },
+    {
+     "p": "muchos",
+     "desde": 1.161,
+     "hasta": 1.451
+    },
+    {
+     "p": "motores",
+     "desde": 1.509,
+     "hasta": 1.892
+    },
+    {
+     "p": "de",
+     "desde": 1.939,
+     "hasta": 1.997
+    },
+    {
+     "p": "avión",
+     "desde": 2.043,
+     "hasta": 2.392
+    },
+    {
+     "p": "vuela",
+     "desde": 2.659,
+     "hasta": 2.949
+    },
+    {
+     "p": "una",
+     "desde": 2.995,
+     "hasta": 3.135
+    },
+    {
+     "p": "pieza",
+     "desde": 3.181,
+     "hasta": 3.437
+    },
+    {
+     "p": "impresa",
+     "desde": 3.483,
+     "hasta": 3.994
+    },
+    {
+     "p": "en",
+     "desde": 4.029,
+     "hasta": 4.087
+    },
+    {
+     "p": "3D?",
+     "desde": 4.203,
+     "hasta": 4.795
+    }
+   ]
+  },
+  {
+   "texto": "Es la punta del inyector, la que rocía el combustible dentro del motor.",
+   "desde": 5.213,
+   "hasta": 9.718,
+   "palabras": [
+    {
+     "p": "Es",
+     "desde": 5.213,
+     "hasta": 5.457
+    },
+    {
+     "p": "la",
+     "desde": 5.573,
+     "hasta": 5.677
+    },
+    {
+     "p": "punta",
+     "desde": 5.735,
+     "hasta": 6.118
+    },
+    {
+     "p": "del",
+     "desde": 6.165,
+     "hasta": 6.281
+    },
+    {
+     "p": "inyector,",
+     "desde": 6.339,
+     "hasta": 7.14
+    },
+    {
+     "p": "la",
+     "desde": 7.303,
+     "hasta": 7.396
+    },
+    {
+     "p": "que",
+     "desde": 7.442,
+     "hasta": 7.512
+    },
+    {
+     "p": "rocía",
+     "desde": 7.57,
+     "hasta": 7.872
+    },
+    {
+     "p": "el",
+     "desde": 7.895,
+     "hasta": 7.964
+    },
+    {
+     "p": "combustible",
+     "desde": 8.034,
+     "hasta": 8.638
+    },
+    {
+     "p": "dentro",
+     "desde": 8.696,
+     "hasta": 8.986
+    },
+    {
+     "p": "del",
+     "desde": 9.033,
+     "hasta": 9.137
+    },
+    {
+     "p": "motor.",
+     "desde": 9.172,
+     "hasta": 9.718
+    }
+   ]
+  },
+  {
+   "texto": "Antes se fabricaba uniendo veinte piezas distintas, soldadas una a una.",
+   "desde": 10.379,
+   "hasta": 15.023,
+   "palabras": [
+    {
+     "p": "Antes",
+     "desde": 10.379,
+     "hasta": 10.751
+    },
+    {
+     "p": "se",
+     "desde": 10.774,
+     "hasta": 10.867
+    },
+    {
+     "p": "fabricaba",
+     "desde": 10.925,
+     "hasta": 11.424
+    },
+    {
+     "p": "uniendo",
+     "desde": 11.482,
+     "hasta": 11.819
+    },
+    {
+     "p": "veinte",
+     "desde": 11.877,
+     "hasta": 12.179
+    },
+    {
+     "p": "piezas",
+     "desde": 12.225,
+     "hasta": 12.608
+    },
+    {
+     "p": "distintas,",
+     "desde": 12.666,
+     "hasta": 13.479
+    },
+    {
+     "p": "soldadas",
+     "desde": 13.677,
+     "hasta": 14.257
+    },
+    {
+     "p": "una",
+     "desde": 14.35,
+     "hasta": 14.489
+    },
+    {
+     "p": "a",
+     "desde": 14.512,
+     "hasta": 14.536
+    },
+    {
+     "p": "una.",
+     "desde": 14.617,
+     "hasta": 15.023
+    }
+   ]
+  },
+  {
+   "texto": "Pero los ingenieros de General Electric decidieron imprimirla de golpe, en metal.",
+   "desde": 15.441,
+   "hasta": 20.967,
+   "palabras": [
+    {
+     "p": "Pero",
+     "desde": 15.441,
+     "hasta": 15.685
+    },
+    {
+     "p": "los",
+     "desde": 15.731,
+     "hasta": 15.871
+    },
+    {
+     "p": "ingenieros",
+     "desde": 15.94,
+     "hasta": 16.509
+    },
+    {
+     "p": "de",
+     "desde": 16.567,
+     "hasta": 16.648
+    },
+    {
+     "p": "General",
+     "desde": 16.765,
+     "hasta": 17.206
+    },
+    {
+     "p": "Electric",
+     "desde": 17.275,
+     "hasta": 17.821
+    },
+    {
+     "p": "decidieron",
+     "desde": 18.239,
+     "hasta": 18.808
+    },
+    {
+     "p": "imprimirla",
+     "desde": 18.866,
+     "hasta": 19.412
+    },
+    {
+     "p": "de",
+     "desde": 19.458,
+     "hasta": 19.516
+    },
+    {
+     "p": "golpe,",
+     "desde": 19.563,
+     "hasta": 20.073
+    },
+    {
+     "p": "en",
+     "desde": 20.236,
+     "hasta": 20.387
+    },
+    {
+     "p": "metal.",
+     "desde": 20.445,
+     "hasta": 20.967
+    }
+   ]
+  },
+  {
+   "texto": "Un láser funde polvo metálico capa a capa, y las veinte piezas se convierten en una sola.",
+   "desde": 21.281,
+   "hasta": 27.26,
+   "palabras": [
+    {
+     "p": "Un",
+     "desde": 21.281,
+     "hasta": 21.42
+    },
+    {
+     "p": "láser",
+     "desde": 21.478,
+     "hasta": 21.838
+    },
+    {
+     "p": "funde",
+     "desde": 21.908,
+     "hasta": 22.21
+    },
+    {
+     "p": "polvo",
+     "desde": 22.268,
+     "hasta": 22.546
+    },
+    {
+     "p": "metálico",
+     "desde": 22.604,
+     "hasta": 23.162
+    },
+    {
+     "p": "capa",
+     "desde": 23.231,
+     "hasta": 23.591
+    },
+    {
+     "p": "a",
+     "desde": 23.614,
+     "hasta": 23.638
+    },
+    {
+     "p": "capa,",
+     "desde": 23.696,
+     "hasta": 24.195
+    },
+    {
+     "p": "y",
+     "desde": 24.311,
+     "hasta": 24.381
+    },
+    {
+     "p": "las",
+     "desde": 24.462,
+     "hasta": 24.601
+    },
+    {
+     "p": "veinte",
+     "desde": 24.659,
+     "hasta": 24.926
+    },
+    {
+     "p": "piezas",
+     "desde": 24.973,
+     "hasta": 25.309
+    },
+    {
+     "p": "se",
+     "desde": 25.333,
+     "hasta": 25.426
+    },
+    {
+     "p": "convierten",
+     "desde": 25.484,
+     "hasta": 26.064
+    },
+    {
+     "p": "en",
+     "desde": 26.296,
+     "hasta": 26.436
+    },
+    {
+     "p": "una",
+     "desde": 26.552,
+     "hasta": 26.714
+    },
+    {
+     "p": "sola.",
+     "desde": 26.772,
+     "hasta": 27.26
+    }
+   ]
+  },
+  {
+   "texto": "El resultado pesa un veinticinco por ciento menos y dura cinco veces más.",
+   "desde": 27.748,
+   "hasta": 32.078,
+   "palabras": [
+    {
+     "p": "El",
+     "desde": 27.748,
+     "hasta": 27.899
+    },
+    {
+     "p": "resultado",
+     "desde": 27.991,
+     "hasta": 28.502
+    },
+    {
+     "p": "pesa",
+     "desde": 28.56,
+     "hasta": 28.816
+    },
+    {
+     "p": "un",
+     "desde": 28.874,
+     "hasta": 28.955
+    },
+    {
+     "p": "veinticinco",
+     "desde": 29.025,
+     "hasta": 29.733
+    },
+    {
+     "p": "por",
+     "desde": 29.779,
+     "hasta": 29.907
+    },
+    {
+     "p": "ciento",
+     "desde": 29.953,
+     "hasta": 30.221
+    },
+    {
+     "p": "menos",
+     "desde": 30.279,
+     "hasta": 30.546
+    },
+    {
+     "p": "y",
+     "desde": 30.615,
+     "hasta": 30.65
+    },
+    {
+     "p": "dura",
+     "desde": 30.697,
+     "hasta": 30.917
+    },
+    {
+     "p": "cinco",
+     "desde": 30.964,
+     "hasta": 31.243
+    },
+    {
+     "p": "veces",
+     "desde": 31.277,
+     "hasta": 31.556
+    },
+    {
+     "p": "más.",
+     "desde": 31.614,
+     "hasta": 32.078
+    }
+   ]
+  },
+  {
+   "texto": "Cada motor lleva diecinueve, y desde 2016 vuelan en aviones de pasajeros.",
+   "desde": 32.392,
+   "hasta": 37.732,
+   "palabras": [
+    {
+     "p": "Cada",
+     "desde": 32.392,
+     "hasta": 32.647
+    },
+    {
+     "p": "motor",
+     "desde": 32.694,
+     "hasta": 33.007
+    },
+    {
+     "p": "lleva",
+     "desde": 33.065,
+     "hasta": 33.297
+    },
+    {
+     "p": "diecinueve,",
+     "desde": 33.344,
+     "hasta": 34.099
+    },
+    {
+     "p": "y",
+     "desde": 34.261,
+     "hasta": 34.342
+    },
+    {
+     "p": "desde",
+     "desde": 34.424,
+     "hasta": 34.702
+    },
+    {
+     "p": "2016",
+     "desde": 34.818,
+     "hasta": 35.782
+    },
+    {
+     "p": "vuelan",
+     "desde": 35.863,
+     "hasta": 36.2
+    },
+    {
+     "p": "en",
+     "desde": 36.27,
+     "hasta": 36.328
+    },
+    {
+     "p": "aviones",
+     "desde": 36.386,
+     "hasta": 36.792
+    },
+    {
+     "p": "de",
+     "desde": 36.839,
+     "hasta": 36.897
+    },
+    {
+     "p": "pasajeros.",
+     "desde": 36.955,
+     "hasta": 37.732
+    }
+   ]
+  },
+  {
+   "texto": "Lo que empezó para hacer prototipos hoy viaja a diez mil metros de altura.",
+   "desde": 38.22,
+   "hasta": 42.585,
+   "palabras": [
+    {
+     "p": "Lo",
+     "desde": 38.22,
+     "hasta": 38.359
+    },
+    {
+     "p": "que",
+     "desde": 38.394,
+     "hasta": 38.464
+    },
+    {
+     "p": "empezó",
+     "desde": 38.487,
+     "hasta": 38.87
+    },
+    {
+     "p": "para",
+     "desde": 38.928,
+     "hasta": 39.079
+    },
+    {
+     "p": "hacer",
+     "desde": 39.102,
+     "hasta": 39.323
+    },
+    {
+     "p": "prototipos",
+     "desde": 39.404,
+     "hasta": 40.054
+    },
+    {
+     "p": "hoy",
+     "desde": 40.113,
+     "hasta": 40.322
+    },
+    {
+     "p": "viaja",
+     "desde": 40.484,
+     "hasta": 40.856
+    },
+    {
+     "p": "a",
+     "desde": 40.879,
+     "hasta": 40.902
+    },
+    {
+     "p": "diez",
+     "desde": 40.96,
+     "hasta": 41.169
+    },
+    {
+     "p": "mil",
+     "desde": 41.239,
+     "hasta": 41.413
+    },
+    {
+     "p": "metros",
+     "desde": 41.483,
+     "hasta": 41.842
+    },
+    {
+     "p": "de",
+     "desde": 41.877,
+     "hasta": 41.924
+    },
+    {
+     "p": "altura.",
+     "desde": 41.959,
+     "hasta": 42.585
+    }
+   ]
+  }
+ ]
+}
