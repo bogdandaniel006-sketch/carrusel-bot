@@ -643,5 +643,26 @@
   "ig_id": "18044466068903164",
   "ig_url": "https://www.instagram.com/reel/DhdZ18lOvE3/",
   "instagram": {}
+ },
+ {
+  "id": "20261229-1753-video",
+  "local_date": "2026-12-29",
+  "created_at": "2026-12-29T16:53:04+00:00",
+  "format": "video",
+  "tipo": "dato",
+  "guion": "inyector_avion",
+  "title": "La pieza impresa en 3D que vuela dentro de los motores de avión",
+  "caption": "Veinte piezas soldadas convertidas en una sola, impresa en metal… y volando a diez mil metros ✈️ #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que dentro de muchos motores de avión vuela una pieza impresa en 3D?",
+   "Es la punta del inyector, la que rocía el combustible dentro del motor.",
+   "Antes se fabricaba uniendo veinte piezas distintas, soldadas una a una."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7724769770029139990",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18251852536314675",
+  "ig_url": "https://www.instagram.com/reel/DhijZK9prHv/"
  }
 ]
