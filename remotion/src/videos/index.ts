@@ -17,5 +17,6 @@ import { hilos_retraccion } from "./hilos_retraccion";
 import { rana_pistola_pegamento } from "./rana_pistola_pegamento";
 import { esquinas_warping } from "./esquinas_warping";
 import { inyector_avion } from "./inyector_avion";
+import { soportes_45_grados } from "./soportes_45_grados";
 
-export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior, reprap_autorreplicante, primera_capa, mano_impresa, orientacion_pieza, barco_benchy, hilos_retraccion, rana_pistola_pegamento, esquinas_warping, inyector_avion];
+export const VIDEOS: DefVideo[] = [tales_piramide, torre_eiffel, abejas_hexagono, eratostenes_tierra, impresion_espacio, secar_filamento, primera_impresion_3d, relleno_interior, reprap_autorreplicante, primera_capa, mano_impresa, orientacion_pieza, barco_benchy, hilos_retraccion, rana_pistola_pegamento, esquinas_warping, inyector_avion, soportes_45_grados];

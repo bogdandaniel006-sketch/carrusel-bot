@@ -1,0 +1,18 @@
+{
+  "titulo": "La regla de los 45 grados en impresión 3D",
+  "tipo": "tip",
+  "descripcion_tiktok": "¿Cuándo necesita soportes tu pieza? La regla de los 45 grados 📐 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "voz": "tPj27q4aRdkqwcZ2tKGY",
+  "modelo": "eleven_multilingual_v2",
+  "producto": true,
+  "frases": [
+    "¿Sabías que tu impresora 3D no puede imprimir en el aire? Cada capa tiene que apoyarse en la de abajo.",
+    "Por eso existe la regla de los 45 grados.",
+    "Si una pared se inclina hasta unos 45 grados, cada capa se apoya en la mitad de la anterior y sale bien.",
+    "Si se inclina más, el plástico caliente cuelga y se cae.",
+    "La solución son los soportes: columnas de plástico que sujetan la pieza y luego se quitan.",
+    "Truco: gira la pieza o cambia los voladizos por chaflanes, y no los necesitarás.",
+    "Menos soportes es menos plástico y menos tiempo. En silberg3d.com tienes PETG negro de un kilo a 7,99 €.",
+    "Con envío desde España, gratis a partir de 79,99 €."
+  ]
+}
