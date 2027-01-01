@@ -1,0 +1,666 @@
+{
+ "duracion": 50.944,
+ "frases": [
+  {
+   "texto": "¿Sabías que tu impresora 3D no puede imprimir en el aire? Cada capa tiene que apoyarse en la de abajo.",
+   "desde": 0.0,
+   "hasta": 6.699,
+   "palabras": [
+    {
+     "p": "¿Sabías",
+     "desde": 0.0,
+     "hasta": 0.441
+    },
+    {
+     "p": "que",
+     "desde": 0.488,
+     "hasta": 0.569
+    },
+    {
+     "p": "tu",
+     "desde": 0.615,
+     "hasta": 0.697
+    },
+    {
+     "p": "impresora",
+     "desde": 0.766,
+     "hasta": 1.312
+    },
+    {
+     "p": "3D",
+     "desde": 1.428,
+     "hasta": 1.73
+    },
+    {
+     "p": "no",
+     "desde": 1.927,
+     "hasta": 2.02
+    },
+    {
+     "p": "puede",
+     "desde": 2.078,
+     "hasta": 2.299
+    },
+    {
+     "p": "imprimir",
+     "desde": 2.345,
+     "hasta": 2.81
+    },
+    {
+     "p": "en",
+     "desde": 2.868,
+     "hasta": 2.926
+    },
+    {
+     "p": "el",
+     "desde": 3.007,
+     "hasta": 3.077
+    },
+    {
+     "p": "aire?",
+     "desde": 3.123,
+     "hasta": 3.564
+    },
+    {
+     "p": "Cada",
+     "desde": 4.226,
+     "hasta": 4.47
+    },
+    {
+     "p": "capa",
+     "desde": 4.528,
+     "hasta": 4.795
+    },
+    {
+     "p": "tiene",
+     "desde": 4.841,
+     "hasta": 5.108
+    },
+    {
+     "p": "que",
+     "desde": 5.155,
+     "hasta": 5.224
+    },
+    {
+     "p": "apoyarse",
+     "desde": 5.259,
+     "hasta": 5.735
+    },
+    {
+     "p": "en",
+     "desde": 5.759,
+     "hasta": 5.805
+    },
+    {
+     "p": "la",
+     "desde": 5.886,
+     "hasta": 5.956
+    },
+    {
+     "p": "de",
+     "desde": 6.026,
+     "hasta": 6.095
+    },
+    {
+     "p": "abajo.",
+     "desde": 6.142,
+     "hasta": 6.699
+    }
+   ]
+  },
+  {
+   "texto": "Por eso existe la regla de los 45 grados.",
+   "desde": 7.279,
+   "hasta": 10.344,
+   "palabras": [
+    {
+     "p": "Por",
+     "desde": 7.279,
+     "hasta": 7.454
+    },
+    {
+     "p": "eso",
+     "desde": 7.512,
+     "hasta": 7.697
+    },
+    {
+     "p": "existe",
+     "desde": 7.732,
+     "hasta": 8.197
+    },
+    {
+     "p": "la",
+     "desde": 8.255,
+     "hasta": 8.324
+    },
+    {
+     "p": "regla",
+     "desde": 8.406,
+     "hasta": 8.684
+    },
+    {
+     "p": "de",
+     "desde": 8.731,
+     "hasta": 8.789
+    },
+    {
+     "p": "los",
+     "desde": 8.824,
+     "hasta": 8.951
+    },
+    {
+     "p": "45",
+     "desde": 9.033,
+     "hasta": 9.636
+    },
+    {
+     "p": "grados.",
+     "desde": 9.752,
+     "hasta": 10.344
+    }
+   ]
+  },
+  {
+   "texto": "Si una pared se inclina hasta unos 45 grados, cada capa se apoya en la mitad de la anterior y sale bien.",
+   "desde": 10.762,
+   "hasta": 17.322,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 10.762,
+     "hasta": 10.879
+    },
+    {
+     "p": "una",
+     "desde": 10.937,
+     "hasta": 11.076
+    },
+    {
+     "p": "pared",
+     "desde": 11.111,
+     "hasta": 11.389
+    },
+    {
+     "p": "se",
+     "desde": 11.505,
+     "hasta": 11.633
+    },
+    {
+     "p": "inclina",
+     "desde": 11.668,
+     "hasta": 12.005
+    },
+    {
+     "p": "hasta",
+     "desde": 12.028,
+     "hasta": 12.225
+    },
+    {
+     "p": "unos",
+     "desde": 12.295,
+     "hasta": 12.504
+    },
+    {
+     "p": "45",
+     "desde": 12.62,
+     "hasta": 13.224
+    },
+    {
+     "p": "grados,",
+     "desde": 13.34,
+     "hasta": 13.92
+    },
+    {
+     "p": "cada",
+     "desde": 14.153,
+     "hasta": 14.385
+    },
+    {
+     "p": "capa",
+     "desde": 14.431,
+     "hasta": 14.745
+    },
+    {
+     "p": "se",
+     "desde": 14.814,
+     "hasta": 14.907
+    },
+    {
+     "p": "apoya",
+     "desde": 14.965,
+     "hasta": 15.29
+    },
+    {
+     "p": "en",
+     "desde": 15.314,
+     "hasta": 15.36
+    },
+    {
+     "p": "la",
+     "desde": 15.43,
+     "hasta": 15.488
+    },
+    {
+     "p": "mitad",
+     "desde": 15.534,
+     "hasta": 15.801
+    },
+    {
+     "p": "de",
+     "desde": 15.824,
+     "hasta": 15.882
+    },
+    {
+     "p": "la",
+     "desde": 15.929,
+     "hasta": 15.975
+    },
+    {
+     "p": "anterior",
+     "desde": 15.998,
+     "hasta": 16.439
+    },
+    {
+     "p": "y",
+     "desde": 16.497,
+     "hasta": 16.521
+    },
+    {
+     "p": "sale",
+     "desde": 16.59,
+     "hasta": 16.811
+    },
+    {
+     "p": "bien.",
+     "desde": 16.857,
+     "hasta": 17.322
+    }
+   ]
+  },
+  {
+   "texto": "Si se inclina más, el plástico caliente cuelga y se cae.",
+   "desde": 17.984,
+   "hasta": 21.919,
+   "palabras": [
+    {
+     "p": "Si",
+     "desde": 17.984,
+     "hasta": 18.134
+    },
+    {
+     "p": "se",
+     "desde": 18.193,
+     "hasta": 18.285
+    },
+    {
+     "p": "inclina",
+     "desde": 18.32,
+     "hasta": 18.703
+    },
+    {
+     "p": "más,",
+     "desde": 18.75,
+     "hasta": 19.168
+    },
+    {
+     "p": "el",
+     "desde": 19.307,
+     "hasta": 19.435
+    },
+    {
+     "p": "plástico",
+     "desde": 19.504,
+     "hasta": 20.004
+    },
+    {
+     "p": "caliente",
+     "desde": 20.05,
+     "hasta": 20.491
+    },
+    {
+     "p": "cuelga",
+     "desde": 20.549,
+     "hasta": 20.979
+    },
+    {
+     "p": "y",
+     "desde": 21.095,
+     "hasta": 21.211
+    },
+    {
+     "p": "se",
+     "desde": 21.281,
+     "hasta": 21.385
+    },
+    {
+     "p": "cae.",
+     "desde": 21.432,
+     "hasta": 21.919
+    }
+   ]
+  },
+  {
+   "texto": "La solución son los soportes: columnas de plástico que sujetan la pieza y luego se quitan.",
+   "desde": 22.5,
+   "hasta": 28.107,
+   "palabras": [
+    {
+     "p": "La",
+     "desde": 22.5,
+     "hasta": 22.639
+    },
+    {
+     "p": "solución",
+     "desde": 22.686,
+     "hasta": 23.162
+    },
+    {
+     "p": "son",
+     "desde": 23.231,
+     "hasta": 23.405
+    },
+    {
+     "p": "los",
+     "desde": 23.463,
+     "hasta": 23.591
+    },
+    {
+     "p": "soportes:",
+     "desde": 23.614,
+     "hasta": 24.334
+    },
+    {
+     "p": "columnas",
+     "desde": 24.566,
+     "hasta": 25.054
+    },
+    {
+     "p": "de",
+     "desde": 25.1,
+     "hasta": 25.158
+    },
+    {
+     "p": "plástico",
+     "desde": 25.217,
+     "hasta": 25.693
+    },
+    {
+     "p": "que",
+     "desde": 25.751,
+     "hasta": 25.832
+    },
+    {
+     "p": "sujetan",
+     "desde": 25.867,
+     "hasta": 26.273
+    },
+    {
+     "p": "la",
+     "desde": 26.319,
+     "hasta": 26.378
+    },
+    {
+     "p": "pieza",
+     "desde": 26.424,
+     "hasta": 26.772
+    },
+    {
+     "p": "y",
+     "desde": 26.935,
+     "hasta": 27.028
+    },
+    {
+     "p": "luego",
+     "desde": 27.109,
+     "hasta": 27.388
+    },
+    {
+     "p": "se",
+     "desde": 27.434,
+     "hasta": 27.515
+    },
+    {
+     "p": "quitan.",
+     "desde": 27.562,
+     "hasta": 28.107
+    }
+   ]
+  },
+  {
+   "texto": "Truco: gira la pieza o cambia los voladizos por chaflanes, y no los necesitarás.",
+   "desde": 28.769,
+   "hasta": 34.191,
+   "palabras": [
+    {
+     "p": "Truco:",
+     "desde": 28.769,
+     "hasta": 29.419
+    },
+    {
+     "p": "gira",
+     "desde": 29.559,
+     "hasta": 29.837
+    },
+    {
+     "p": "la",
+     "desde": 29.895,
+     "hasta": 29.965
+    },
+    {
+     "p": "pieza",
+     "desde": 30.023,
+     "hasta": 30.267
+    },
+    {
+     "p": "o",
+     "desde": 30.313,
+     "hasta": 30.36
+    },
+    {
+     "p": "cambia",
+     "desde": 30.418,
+     "hasta": 30.72
+    },
+    {
+     "p": "los",
+     "desde": 30.754,
+     "hasta": 30.894
+    },
+    {
+     "p": "voladizos",
+     "desde": 30.952,
+     "hasta": 31.521
+    },
+    {
+     "p": "por",
+     "desde": 31.579,
+     "hasta": 31.707
+    },
+    {
+     "p": "chaflanes,",
+     "desde": 31.776,
+     "hasta": 32.519
+    },
+    {
+     "p": "y",
+     "desde": 32.659,
+     "hasta": 32.751
+    },
+    {
+     "p": "no",
+     "desde": 32.833,
+     "hasta": 32.937
+    },
+    {
+     "p": "los",
+     "desde": 32.995,
+     "hasta": 33.146
+    },
+    {
+     "p": "necesitarás.",
+     "desde": 33.216,
+     "hasta": 34.191
+    }
+   ]
+  },
+  {
+   "texto": "Menos soportes es menos plástico y menos tiempo. En silberg3d.com tienes PETG negro de un kilo a 7,99 €.",
+   "desde": 35.097,
+   "hasta": 45.174,
+   "palabras": [
+    {
+     "p": "Menos",
+     "desde": 35.097,
+     "hasta": 35.399
+    },
+    {
+     "p": "soportes",
+     "desde": 35.422,
+     "hasta": 35.921
+    },
+    {
+     "p": "es",
+     "desde": 35.991,
+     "hasta": 36.06
+    },
+    {
+     "p": "menos",
+     "desde": 36.142,
+     "hasta": 36.42
+    },
+    {
+     "p": "plástico",
+     "desde": 36.478,
+     "hasta": 36.966
+    },
+    {
+     "p": "y",
+     "desde": 37.001,
+     "hasta": 37.024
+    },
+    {
+     "p": "menos",
+     "desde": 37.082,
+     "hasta": 37.326
+    },
+    {
+     "p": "tiempo.",
+     "desde": 37.372,
+     "hasta": 37.941
+    },
+    {
+     "p": "En",
+     "desde": 38.719,
+     "hasta": 38.893
+    },
+    {
+     "p": "silberg3d.com",
+     "desde": 38.963,
+     "hasta": 40.89
+    },
+    {
+     "p": "tienes",
+     "desde": 41.122,
+     "hasta": 41.621
+    },
+    {
+     "p": "PETG",
+     "desde": 41.854,
+     "hasta": 42.295
+    },
+    {
+     "p": "negro",
+     "desde": 42.411,
+     "hasta": 42.713
+    },
+    {
+     "p": "de",
+     "desde": 42.771,
+     "hasta": 42.829
+    },
+    {
+     "p": "un",
+     "desde": 42.899,
+     "hasta": 42.945
+    },
+    {
+     "p": "kilo",
+     "desde": 43.015,
+     "hasta": 43.258
+    },
+    {
+     "p": "a",
+     "desde": 43.317,
+     "hasta": 43.34
+    },
+    {
+     "p": "7,99",
+     "desde": 43.456,
+     "hasta": 44.559
+    },
+    {
+     "p": "€.",
+     "desde": 44.698,
+     "hasta": 45.174
+    }
+   ]
+  },
+  {
+   "texto": "Con envío desde España, gratis a partir de 79,99 €.",
+   "desde": 45.534,
+   "hasta": 50.944,
+   "palabras": [
+    {
+     "p": "Con",
+     "desde": 45.534,
+     "hasta": 45.731
+    },
+    {
+     "p": "envío",
+     "desde": 45.801,
+     "hasta": 46.091
+    },
+    {
+     "p": "desde",
+     "desde": 46.138,
+     "hasta": 46.405
+    },
+    {
+     "p": "España,",
+     "desde": 46.428,
+     "hasta": 47.043
+    },
+    {
+     "p": "gratis",
+     "desde": 47.206,
+     "hasta": 47.659
+    },
+    {
+     "p": "a",
+     "desde": 47.74,
+     "hasta": 47.763
+    },
+    {
+     "p": "partir",
+     "desde": 47.821,
+     "hasta": 48.193
+    },
+    {
+     "p": "de",
+     "desde": 48.262,
+     "hasta": 48.344
+    },
+    {
+     "p": "79,99",
+     "desde": 48.437,
+     "hasta": 50.329
+    },
+    {
+     "p": "€.",
+     "desde": 50.387,
+     "hasta": 50.944
+    }
+   ]
+  }
+ ]
+}
