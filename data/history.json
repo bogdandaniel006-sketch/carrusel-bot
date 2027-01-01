@@ -716,5 +716,26 @@
   "ig_id": "18209144932377275",
   "ig_url": "https://www.instagram.com/p/DhlHxpGnJ2q/",
   "instagram": {}
+ },
+ {
+  "id": "20270101-1754-video",
+  "local_date": "2027-01-01",
+  "created_at": "2027-01-01T16:54:08+00:00",
+  "format": "video",
+  "tipo": "tip",
+  "guion": "soportes_45_grados",
+  "title": "La regla de los 45 grados en impresión 3D",
+  "caption": "¿Cuándo necesita soportes tu pieza? La regla de los 45 grados 📐 #impresion3d #impresora3d #filamento #3dprinting #maker",
+  "texts": [
+   "¿Sabías que tu impresora 3D no puede imprimir en el aire? Cada capa tiene que apoyarse en la de abajo.",
+   "Por eso existe la regla de los 45 grados.",
+   "Si una pared se inclina hasta unos 45 grados, cada capa se apoya en la mitad de la anterior y sale bien."
+  ],
+  "metrics": null,
+  "publish_id": "v_inbox_file~v2.7725883295644452886",
+  "status": "SEND_TO_USER_INBOX",
+  "modo": "borrador",
+  "ig_id": "18207751465375740",
+  "ig_url": "https://www.instagram.com/reel/DhqR5oqxu-4/"
  }
 ]
